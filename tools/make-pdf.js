@@ -1,10 +1,10 @@
 // Builds columbia/vision.pdf from columbia/index.html in print ("brief") mode.
-// Usage: node tools/make-pdf.js [link-to-print]   (default: stevevassallo.com/columbia)
+// Usage: node tools/make-pdf.js [link-to-print]   (default: sjvassallo.com/columbia)
 const { chromium } = require('playwright');
 const path = require('path');
 const { pathToFileURL } = require('url');
 (async () => {
-  const link = process.argv[2] || 'stevevassallo.com/columbia';
+  const link = process.argv[2] || 'sjvassallo.com/columbia';
   const page = path.resolve(__dirname, '../columbia/index.html');
   const out = path.resolve(__dirname, '../columbia/vision.pdf');
   const b = await chromium.launch();
