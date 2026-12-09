@@ -1,0 +1,1026 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Budget and Financial Planning at Columbia: A Vision</title>
+<meta name="description" content="An independent vision for Columbia's Vice President of Budget and Financial Planning: where the risks are, how to manage them, where to grow, and how to run the team. By Steve Vassallo.">
+<meta name="theme-color" content="#0D2236">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Budget and Financial Planning at Columbia: A Vision">
+<meta property="og:description" content="Protect the surplus. Fund Columbia's ambitions. Build the team that does both. An independent vision by Steve Vassallo.">
+<meta property="og:url" content="https://stevevassallo.com/columbia/">
+<meta property="og:image" content="https://stevevassallo.com/columbia/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D2236'/%3E%3Cpath d='M14 44h36' stroke='%23B9D9EB' stroke-width='4'/%3E%3Crect x='14' y='20' width='26' height='14' rx='2' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F5F7F6; --panel:#FFFFFF; --ink:#14212B; --muted:#5B6B76; --rule:#D5DCDF; --faint:#E9EEEF;
+  --cobalt:#1F4E96; --research:#2F5EA8; --grad:#6E55A3; --intl:#23818E; --patient:#B9871A; --endow:#5B6B76;
+  --up:#2F7D5B; --deficit:#A33B2C; --navy:#0D2236; --navy2:#16324C; --sky:#B9D9EB;
+  --h1:clamp(2rem,4.2vw,3.25rem); --h2:clamp(1.55rem,2.6vw,2.1rem);
+  --serif:'Newsreader',Georgia,serif; --sans:'IBM Plex Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+::selection{background:var(--sky);color:var(--ink)}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--serif);font-optical-sizing:auto}
+.sans{font-family:var(--sans)}
+a{color:var(--cobalt)}
+:focus-visible{outline:2px solid var(--cobalt);outline-offset:2px;border-radius:2px}
+.num{font-family:var(--sans);font-variant-numeric:tabular-nums}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:rgba(245,247,246,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--rule)}
+.progress{position:absolute;left:0;right:0;bottom:-1px;height:2px;pointer-events:none}
+.progress i{display:block;height:100%;width:0;background:var(--navy);transform-origin:left}
+.top-in{max-width:1180px;margin:0 auto;padding:10px 24px;display:flex;gap:20px;align-items:center;justify-content:space-between;font:500 13.5px/1.3 var(--sans)}
+.brand{font:600 15px/1.2 var(--serif);letter-spacing:.005em;white-space:nowrap;color:var(--ink);text-decoration:none}
+.brand .by{font:400 12.5px/1.2 var(--sans);color:var(--muted);margin-left:10px}
+@media (max-width:1180px){.brand .by{display:none}}
+.nav{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{color:var(--muted);text-decoration:none;white-space:nowrap;padding:4px 0;border-bottom:2px solid transparent}
+.nav a.on,.nav a:hover{color:var(--ink);border-bottom-color:var(--cobalt)}
+
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.prose{max-width:66ch}
+section{padding:72px 0 24px;scroll-margin-top:56px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;margin:0}
+h1{font-size:var(--h1);line-height:1.12;max-width:21ch}
+h2{font-size:var(--h2);line-height:1.18;margin-bottom:14px;max-width:28ch}
+h3{font-size:1.2rem;line-height:1.3;margin:0 0 6px}
+p{margin:0 0 14px}
+.lede{font-size:1.18rem;line-height:1.55;color:#2B3A45}
+.note{font:400 13.5px/1.5 var(--sans);color:var(--muted)}
+.indep{font:400 13px/1.45 var(--sans);color:var(--muted)}
+
+/* hero */
+.hero{padding:0 0 28px}
+.hero-top{position:relative;isolation:isolate;padding:76px 0 0;color:#fff}
+.hero-top::before{content:"";position:absolute;z-index:-1;left:50%;width:100vw;transform:translateX(-50%);top:0;bottom:150px;
+  background:radial-gradient(120% 90% at 85% 0%,#1B3F63 0%,rgba(27,63,99,0) 60%),var(--navy)}
+.hero-top::after{content:"";position:absolute;z-index:-1;left:50%;width:100vw;transform:translateX(-50%);bottom:150px;height:1px;background:rgba(185,217,235,.35)}
+.hero-top h1{color:#fff}
+.hero-top .lede{color:#C7D5E0}
+.hero-top .indep{color:#8EA5B7}
+.hero-top .facts{color:#A9BDCB}
+.hero-top .facts div{border-top-color:rgba(255,255,255,.14)}
+.hero-top .facts b{color:#fff}
+.hero-top .facts div:first-child{border-top:2px solid var(--sky)}
+.kicker{font:500 14px/1.3 var(--sans);color:var(--sky);margin:0 0 18px;letter-spacing:.01em}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:56px;align-items:end}
+.hero h1{max-width:none;font-size:clamp(2rem,3.6vw,2.95rem)}
+.hero .lede{margin-top:20px;max-width:60ch}
+.facts{display:flex;flex-direction:column;gap:0;margin:0;font:400 14.5px/1.4 var(--sans);color:var(--muted)}
+.facts div{padding:12px 0;border-top:1px solid var(--rule);display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.facts b{font:500 1.45rem/1.2 var(--serif);color:var(--ink);font-variant-numeric:lining-nums;order:2}
+
+/* buffer */
+.buffer{margin-top:52px;background:var(--panel);color:var(--ink);border:1px solid rgba(13,34,54,.08);border-radius:14px;padding:26px 28px 20px;box-shadow:0 1px 2px rgba(13,34,54,.06),0 30px 60px -28px rgba(13,34,54,.45)}
+.buffer-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:10px 24px}
+.buffer-head h3{font-size:1.05rem;font-family:var(--sans);font-weight:500}
+.result{font:500 2.6rem/1 var(--serif);font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.01em}
+.result small{font:400 14px/1.3 var(--sans);color:var(--muted);display:block;margin-top:6px;text-align:right}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chip{font:500 13.5px/1 var(--sans);padding:9px 13px;border-radius:999px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);cursor:pointer}
+.chip{transition:background .2s,border-color .2s,color .2s}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip:hover{border-color:var(--ink)}
+#bufferSvg{width:100%;height:auto;display:block;margin-top:10px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font:400 13px/1.4 var(--sans);color:var(--muted);margin-top:8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+
+/* composition */
+.compo{margin-top:22px}
+.compo svg{width:100%;height:auto;display:block}
+
+/* matrix */
+.matrix{margin-top:26px;overflow-x:auto}
+.matrix table{border-collapse:separate;border-spacing:4px;min-width:720px;width:100%;font:400 13.5px/1.35 var(--sans)}
+.matrix th{font-weight:500;text-align:left;color:var(--muted);padding:4px 6px;vertical-align:bottom}
+.matrix th.row{color:var(--ink);font:500 15px/1.3 var(--serif);min-width:190px}
+.matrix th.row button{all:unset;cursor:pointer;border-bottom:1px dotted var(--muted)}
+.matrix th.row button:hover{color:var(--cobalt);border-bottom-color:var(--cobalt)}
+.matrix th.row button:focus-visible{outline:2px solid var(--cobalt)}
+.mx-list{display:none}
+.mx-list .mx-item{padding:14px 0;border-bottom:1px solid var(--rule)}
+.mx-list h4{font:500 1.05rem/1.3 var(--serif);margin:0 0 8px}
+.mx-list .pills{display:flex;flex-wrap:wrap;gap:6px}
+.mx-list .pill{font:500 12.5px/1 var(--sans);padding:7px 9px;border-radius:5px}
+.cell{border-radius:6px;height:46px;text-align:center;font-weight:500;color:var(--ink)}
+.l0{background:var(--faint);color:#9AA7AE}.l1{background:#D6E2F2}.l2{background:#9DB9E2}.l3{background:#4E7FC4;color:#fff}.l4{background:#1F4E96;color:#fff}
+.mx-key{display:flex;gap:16px;flex-wrap:wrap;align-items:center;font:400 13px/1.4 var(--sans);color:var(--muted);margin-top:10px}
+.mx-key span{display:inline-flex;align-items:center;gap:6px}
+.mx-key i{width:22px;height:14px;border-radius:3px;display:inline-block}
+
+.exposures{margin-top:30px;border-top:1px solid var(--rule)}
+details.exp{border-bottom:1px solid var(--rule)}
+details.exp summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:14px 1fr auto;gap:14px;align-items:baseline;padding:16px 4px}
+details.exp summary::-webkit-details-marker{display:none}
+details.exp summary .sw{width:12px;height:12px;border-radius:3px;align-self:center}
+details.exp summary .t{font:500 1.15rem/1.3 var(--serif)}
+details.exp summary .s{font:400 14px/1.3 var(--sans);color:var(--muted);text-align:right}
+details.exp[open] summary .t{color:var(--cobalt)}
+.exp-body{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px 28px;padding:4px 4px 22px 32px;font:400 14.5px/1.55 var(--sans);color:#2B3A45}
+.exp-body h4{font:500 13px/1.3 var(--sans);color:var(--muted);margin:0 0 4px}
+.exp-body p{margin:0}
+
+/* lab */
+.lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:36px;margin-top:26px;align-items:start}
+.controls{display:flex;flex-direction:column;gap:6px}
+.ctl{padding:14px 0;border-bottom:1px solid var(--rule)}
+.ctl label,.ctl .lbl{display:flex;justify-content:space-between;gap:12px;font:500 14.5px/1.35 var(--sans)}
+.ctl output{font:500 14.5px/1.35 var(--sans);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ctl .why{font:400 13px/1.45 var(--sans);color:var(--muted);margin:3px 0 8px}
+.ctl .sw{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:8px;vertical-align:1px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px;margin:0;background:transparent;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:var(--rule);border-radius:2px}
+input[type=range]::-moz-range-track{height:4px;background:var(--rule);border-radius:2px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:var(--ink);border:3px solid var(--panel);box-shadow:0 0 0 1px var(--ink);margin-top:-8px}
+input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--ink);border:3px solid var(--panel);box-shadow:0 0 0 1px var(--ink)}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{font:500 13px/1 var(--sans);padding:8px 11px;border-radius:6px;border:1px solid var(--rule);background:var(--panel);cursor:pointer;color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.wf-box{position:sticky;top:76px;background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:20px 22px}
+#wfSvg{width:100%;height:auto;display:block}
+.limits{font:400 13px/1.5 var(--sans);color:var(--muted);margin-top:12px;border-top:1px solid var(--rule);padding-top:10px}
+
+/* schools */
+.sch{margin-top:22px;overflow-x:auto}
+.sch table{width:100%;min-width:780px;border-collapse:collapse;font:400 14px/1.35 var(--sans)}
+.sch th{font-weight:500;color:var(--muted);text-align:left;padding:10px 8px;border-bottom:1px solid var(--ink);white-space:nowrap}
+.sch th button{all:unset;cursor:pointer}
+.sch th button:focus-visible{outline:2px solid var(--cobalt)}
+.sch th[aria-sort] button::after{content:"";display:inline-block;margin-left:6px;border:4px solid transparent;border-top-color:var(--muted);vertical-align:-1px}
+.sch th[aria-sort=ascending] button::after{border-top-color:transparent;border-bottom-color:var(--muted);vertical-align:3px}
+.sch td{padding:9px 8px;border-bottom:1px solid var(--faint);vertical-align:middle}
+.sch td.name{font:500 15px/1.3 var(--serif)}
+.sch td.r{text-align:right;font-variant-numeric:tabular-nums}
+.bar{position:relative;height:10px;background:var(--faint);border-radius:5px;min-width:90px}
+.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:var(--grad)}
+.tier{display:inline-block;font:500 12px/1 var(--sans);padding:5px 8px;border-radius:4px}
+.t-High{background:#1F4E96;color:#fff}.t-Medium{background:#9DB9E2}.t-Low{background:var(--faint);color:var(--muted)}.t-Shared{background:var(--faint);color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.sch tbody tr{transition:background .15s}
+.sch tbody tr:hover{background:rgba(185,217,235,.18)}
+.tag{font:400 12px/1 var(--sans);padding:5px 7px;border-radius:4px;border:1px solid var(--rule);white-space:nowrap}
+
+/* plan */
+.cadence{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px 36px;margin-top:24px}
+.cadence h3{font-size:1.15rem}
+.cadence p{font:400 15px/1.55 var(--sans);color:#2B3A45}
+.mine{font:400 13.5px/1.5 var(--sans);color:var(--muted);border-left:3px solid var(--rule);padding-left:10px;margin-top:8px}
+.finder{margin-top:40px;background:var(--ink);color:#EAF0F4;border-radius:12px;padding:30px 30px 26px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:30px}
+.finder h3{font-size:1.6rem;line-height:1.2;color:#fff;margin-bottom:10px}
+.finder p{font:400 15px/1.6 var(--sans);color:#C8D3DA}
+.finder ol{margin:0;padding:0;list-style:none;counter-reset:f}
+.finder li{counter-increment:f;display:grid;grid-template-columns:30px 1fr;gap:8px;padding:10px 0;border-top:1px solid #2C3B47;font:400 14.5px/1.5 var(--sans);color:#DCE4EA}
+.finder li::before{content:counter(f);font:500 1.1rem/1.3 var(--serif);color:#8FB0E0}
+.finder li b{color:#fff;font-weight:500}
+.timeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:26px;border-top:2px solid var(--ink)}
+.tl{padding:16px 22px 6px 0}
+.tl .when{font:500 1.5rem/1.1 var(--serif);margin-bottom:8px}
+.tl ul{margin:0;padding-left:18px;font:400 14.5px/1.55 var(--sans);color:#2B3A45}
+.tl li{margin-bottom:6px}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px 30px;margin-top:18px}
+.team div{border-top:3px solid var(--cobalt);padding-top:10px}
+.team h4{font:500 1.08rem/1.3 var(--serif);margin:0 0 4px}
+.team p{font:400 14.5px/1.5 var(--sans);color:#2B3A45;margin:0}
+
+
+.acos{margin-top:48px}
+.acos .teamhead{font-size:clamp(1.35rem,2.2vw,1.7rem);line-height:1.25;max-width:32ch;margin-bottom:12px}
+.loops{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:26px;border-top:2px solid var(--ink)}
+.loop{padding:18px 28px 8px 0}
+.loop+.loop{padding-left:28px;border-left:1px solid var(--rule)}
+.loop h4{font:500 1.35rem/1.25 var(--serif);margin:0 0 6px}
+.loop .goal{font:italic 400 1.02rem/1.5 var(--serif);color:#2B3A45;margin-bottom:14px}
+.loop h5{font:600 13.5px/1.3 var(--sans);color:var(--cobalt);margin:14px 0 6px}
+.loop ul{margin:0;padding-left:18px;font:400 14.5px/1.55 var(--sans);color:#2B3A45}
+.loop li{margin-bottom:5px}
+.loop p{font:400 14.5px/1.55 var(--sans);color:#2B3A45}
+/* mobile result bar */
+.mobibar{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;background:var(--navy);color:#fff;border-radius:14px;padding:12px 16px;display:none;align-items:center;gap:14px;box-shadow:0 18px 40px -14px rgba(13,34,54,.6);transform:translateY(130%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.mobibar.show{transform:none}
+.mobibar .mv{font:500 1.5rem/1 var(--serif);font-variant-numeric:lining-nums tabular-nums;min-width:96px}
+.mobibar .ml{font:400 12px/1.3 var(--sans);color:#A9BDCB}
+.mobibar svg{flex:1;height:18px}
+
+/* vision layer */
+h3.sub{font:500 clamp(1.3rem,2vw,1.6rem)/1.25 var(--serif);margin:56px 0 14px;scroll-margin-top:70px;max-width:34ch}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:52px;background:var(--panel);border-radius:14px;box-shadow:0 1px 2px rgba(13,34,54,.06),0 30px 60px -28px rgba(13,34,54,.45);overflow:hidden}
+.pillar{display:flex;flex-direction:column;gap:10px;padding:26px 28px 24px;text-decoration:none;color:var(--ink);transition:background .2s}
+.pillar+.pillar{border-left:1px solid var(--faint)}
+.pillar:hover{background:#F2F7FA}
+.pillar .pk{font:500 1.9rem/1 var(--serif);letter-spacing:-.01em}
+.pillar .pt{font:400 15px/1.55 var(--sans);color:#2B3A45;flex:1}
+.pillar .pl{font:500 13.5px/1.3 var(--sans);color:var(--cobalt)}
+.pillar:hover .pl{text-decoration:underline}
+.charges{margin-top:26px;border-top:2px solid var(--ink)}
+.charge{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr);gap:26px;padding:18px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.charge h3{font:500 1.12rem/1.35 var(--serif);margin:0}
+.charge .at{font:400 14.5px/1.55 var(--sans);color:#2B3A45;margin:0}
+.charge .me{font:italic 400 1.02rem/1.5 var(--serif);color:var(--cobalt);margin:0}
+.orgmap{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:18px;align-items:stretch}
+.og{border:1px solid var(--rule);border-radius:12px;padding:20px 22px;background:var(--panel)}
+.og h4{font:600 13px/1.3 var(--sans);color:var(--muted);margin:0 0 8px}
+.og h4+ul+h4{margin-top:16px}
+.og ul{list-style:none;margin:0;padding:0;font:400 14.5px/1.45 var(--sans)}
+.og li{padding:6px 0;border-top:1px solid var(--faint)}
+.og li:first-child{border-top:0}
+.og-core{background:var(--navy);color:#fff;border-color:var(--navy)}
+.og-core h4{font:500 1.25rem/1.3 var(--serif);color:#fff;margin-bottom:2px}
+.og-core .ogsub{font:400 12.5px/1.4 var(--sans);color:#A9BDCB;margin:0 0 10px}
+.og-core li{border-top-color:rgba(255,255,255,.12);color:#E3ECF2}
+.og-core .ogsub:last-child{margin:12px 0 0}
+.open{display:inline-block;font:500 11.5px/1 var(--sans);padding:4px 6px;border-radius:4px;background:var(--sky);color:var(--navy);margin-left:6px;vertical-align:1px}
+.byear{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));counter-reset:b;border-top:2px solid var(--ink)}
+.byear li{counter-increment:b;padding:16px 16px 6px 0;font:400 14px/1.5 var(--sans);color:#2B3A45}
+.byear li::before{content:counter(b);display:block;font:500 1.5rem/1 var(--serif);color:var(--cobalt);margin-bottom:8px}
+.byear b{display:block;font-weight:600;color:var(--ink);margin-bottom:4px}
+.insight{margin-top:22px;max-width:78ch;background:#EAF3F8;border-left:3px solid var(--cobalt);padding:16px 20px;border-radius:0 8px 8px 0;font:400 15px/1.6 var(--sans);color:#1E3242}
+.insight b{font-weight:600}
+.cadence2{margin-top:30px;padding-top:26px;border-top:1px solid var(--rule)}
+.growth{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 40px;margin-top:34px}
+.growth h3{font-size:1.2rem}
+.growth p{font:400 15px/1.6 var(--sans);color:#2B3A45}
+.orient-wrap{overflow-x:auto}
+.orient{width:100%;border-collapse:collapse;font:400 14.5px/1.5 var(--sans)}
+.orient th{text-align:left;color:var(--muted);font-weight:500;padding:10px 12px 10px 0;border-bottom:2px solid var(--ink)}
+.orient td{padding:13px 12px 13px 0;border-bottom:1px solid var(--rule);vertical-align:top;color:#2B3A45}
+.orient td:first-child{font:500 15.5px/1.35 var(--serif);color:var(--ink);width:34%}
+.rhythm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
+.rhythm div{padding:16px 20px 8px 0}
+.rhythm div+div{padding-left:20px;border-left:1px solid var(--rule)}
+.rhythm h4{font:500 1.3rem/1.2 var(--serif);margin:0 0 8px}
+.rhythm p{font:400 14.5px/1.55 var(--sans);color:#2B3A45;margin:0}
+.setuphead{margin-top:56px}
+/* methods */
+.assume{width:100%;border-collapse:collapse;font:400 14px/1.45 var(--sans);margin-top:16px}
+.assume th,.assume td{padding:9px 8px;border-bottom:1px solid var(--faint);text-align:left;vertical-align:top}
+.assume th{color:var(--muted);font-weight:500;border-bottom:1px solid var(--ink)}
+.assume td.v{white-space:nowrap;font-variant-numeric:tabular-nums}
+.sources{font:400 14px/1.55 var(--sans);columns:2 340px;column-gap:40px;margin-top:14px;padding-left:18px}
+.sources li{break-inside:avoid;margin-bottom:8px}
+footer{margin-top:60px;border-top:1px solid var(--rule);padding:26px 0 50px;font:400 13.5px/1.6 var(--sans);color:var(--muted)}
+footer b{color:var(--ink);font-weight:500}
+
+@media (max-width:700px){
+  .orient thead{display:none}.orient,.orient tbody,.orient tr,.orient td{display:block;width:100%}.orient tr{padding:12px 0;border-bottom:1px solid var(--rule)}.orient td{border:0;padding:2px 0}
+  .byear{grid-template-columns:1fr}
+  .matrix{display:none}.mx-key{display:none}.mx-list{display:block;margin-top:18px;border-top:1px solid var(--rule)}
+  .sch table{min-width:0}
+  .sch thead{display:none}
+  .sch table,.sch tbody,.sch tr,.sch td{display:block;width:100%}
+  .sch tr{padding:14px 0;border-bottom:1px solid var(--rule)}
+  .sch td{border:0;padding:3px 0}
+  .sch td.name{font-size:1.1rem;margin-bottom:4px}
+  .sch td.r{text-align:left}
+  .sch td[data-l]::before{content:attr(data-l);display:inline-block;width:132px;font:400 12.5px/1.4 var(--sans);color:var(--muted)}
+  .sch td.msh{display:flex;align-items:center}
+  .sch td.msh .bar{max-width:160px}
+  .sch caption{display:block}
+}
+@media (max-width:860px){
+  .pillars{grid-template-columns:1fr;margin-top:36px}.pillar+.pillar{border-left:0;border-top:1px solid var(--faint)}
+  .charge{grid-template-columns:1fr;gap:6px}
+  .orgmap{grid-template-columns:1fr}
+  .byear{grid-template-columns:1fr 1fr}
+  .growth{grid-template-columns:1fr}
+  .rhythm{grid-template-columns:1fr 1fr}.rhythm div+div{padding-left:0;border-left:0}.rhythm div{border-bottom:1px solid var(--rule);padding-right:14px}
+  .orient td:first-child{width:auto}
+  h3.sub{margin-top:44px}
+  .mobibar{display:flex}
+  .hero-top{padding-top:44px}
+  .hero-top::before,.hero-top::after{bottom:120px}
+  .buffer{padding:20px 18px 16px;border-radius:12px;margin-top:36px}
+  .result{font-size:2.2rem}
+  .result small{text-align:left}
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .loops{grid-template-columns:1fr}.loop+.loop{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
+  .lab{grid-template-columns:1fr}.wf-box{position:static}
+  .finder{grid-template-columns:1fr;padding:24px 20px}
+  .timeline{grid-template-columns:1fr}.tl{border-bottom:1px solid var(--rule)}
+  .top-in{padding:8px 16px}.brand{display:none}
+  .wrap{padding:0 16px}
+  details.exp summary{grid-template-columns:14px 1fr}details.exp summary .s{grid-column:2;text-align:left}
+  .exp-body{padding-left:4px}
+}
+body.brief .top,body.brief .controls,body.brief .exposures,body.brief #presetsLab,body.brief .limits,body.brief .sch,body.brief #schools,body.brief #schools + .prose,body.brief #methods,body.brief .pillar .pl,body.brief footer{display:none}
+body.brief .lab{grid-template-columns:1fr;margin-top:10px}
+body.brief .wf-box{max-width:820px}
+body.brief .hero-top{color:var(--ink);padding-top:10px}
+body.brief .hero-top::before,body.brief .hero-top::after,body.brief .kicker,body.brief .mobibar,body.brief .mx-key{display:none}
+body.brief .hero-top h1,body.brief .hero-top .facts b{color:var(--ink)}
+body.brief .hero-top .facts,body.brief .hero-top .indep{color:var(--muted)}
+body.brief .hero-top .facts div{border-top-color:var(--rule)}
+body.brief .buffer,body.brief .pillars{box-shadow:none;border:1px solid var(--rule);margin-top:22px}
+body.brief section{padding:26px 0 6px;break-inside:auto}
+body.brief h3.sub{margin-top:30px;break-after:avoid}
+body.brief #team{break-before:page}
+body.brief .hero-top .lede{color:#2B3A45}
+body.brief .charge,body.brief .og,body.brief .loop,body.brief .rhythm > div,body.brief .orient tr,body.brief .growth > div,body.brief .cadence > div,body.brief .tl,body.brief .finder,body.brief .wf-box,body.brief .buffer,body.brief .team > div,body.brief .byear li{break-inside:avoid}
+body.brief .finder li{text-align:left}
+.finder li span{text-align:left}
+body.brief .pdflink{display:block}
+.pdflink{display:none;margin:18px 0 0;padding:14px 18px;border:1.5px solid var(--cobalt);border-radius:8px;font:500 15px/1.45 var(--sans);color:var(--ink)}
+.pdflink a{font-weight:600}
+@media print{
+  .top,.presets,.controls .seg,.chip{display:none}
+  body{background:#fff;font-size:12pt}
+  section{padding-top:24px;break-inside:avoid-page}
+  .lab{grid-template-columns:1fr 1fr}.wf-box{position:static}
+  details.exp .exp-body{display:grid}
+  .finder{background:#fff;color:var(--ink);border:1px solid var(--rule)}.finder p,.finder li{color:var(--ink)}.finder h3,.finder li b{color:var(--ink)}.finder li::before{color:var(--cobalt)}.finder li{border-top-color:var(--rule)}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#top">Budget and Financial Planning at Columbia <span class="by">A vision by Steve Vassallo</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#vision">Vision</a>
+      <a href="#role">The role</a>
+      <a href="#risks">Risks</a>
+      <a href="#manage">Managing risk</a>
+      <a href="#growth">Growth</a>
+      <a href="#team">The team</a>
+      <a href="#methods">Sources</a>
+    </nav>
+  </div>
+  <div class="progress" aria-hidden="true"><i id="prog"></i></div>
+</header>
+
+<main id="top">
+<div class="wrap">
+
+<!-- VISION -->
+<section class="hero" id="vision" aria-labelledby="h-hero">
+  <div class="hero-top">
+  <div class="hero-grid"><div>
+  <p class="kicker">An independent vision for the Vice President of Budget and Financial Planning</p>
+  <h1 id="h-hero">Protect the surplus. Fund Columbia&rsquo;s ambitions. Build the team that does both.</h1>
+  <p class="lede">Columbia closed FY26 with a $259 million operating surplus on roughly $7 billion of revenue, a AAA rating and a new President setting priorities. The next Vice President of Budget and Financial Planning has to do all three jobs at once. This page shows how I would approach each one. It is built from public sources and meant to be tested with the people who do the work.</p>
+  <p class="indep">Independent analysis from public sources by Steve Vassallo, prepared as part of his candidacy for Vice President of Budget and Financial Planning. Not affiliated with or endorsed by Columbia University.</p>
+  </div>
+  <div class="facts">
+    <div><b>$6.7B</b>FY26 operating expenses</div>
+    <div><b>$259M</b>FY26 operating surplus</div>
+    <div><b>$17.9B</b>Endowment, June 30, 2026</div>
+    <div><b>AAA</b>S&amp;P rating, affirmed May 2026</div>
+  </div>
+  </div>
+  <p class="pdflink">The interactive version, with every driver adjustable and all sources, is at <a id="pdfUrl" href="#">LINK</a></p>
+  <div class="pillars">
+    <a class="pillar" href="#risks"><span class="pk">Protect</span><span class="pt">Know where the risks are, see them early and decide before they arrive.</span><span class="pl">Risks and how to manage them</span></a>
+    <a class="pillar" href="#growth"><span class="pk">Fund</span><span class="pt">Find the growth and the efficiencies that pay for the President&rsquo;s and Provost&rsquo;s priorities.</span><span class="pl">Growth opportunities</span></a>
+    <a class="pillar" href="#team"><span class="pk">Build</span><span class="pt">Run the Office of Management and Budget on an agent-centered operating system, with people in every loop.</span><span class="pl">How I would run the team</span></a>
+  </div>
+  </div>
+</section>
+
+<!-- ROLE -->
+<section id="role" aria-labelledby="h-role">
+  <h2 id="h-role">The role, and the office it leads</h2>
+  <p class="prose">The Vice President reports jointly to the Provost and the Executive Vice President for Finance, leads the Office of Management and Budget, and serves as a principal financial advisor to University leadership and the Trustees. The position profile names five charges. Here is how I read each one, and where I would start.</p>
+  <div class="charges">
+    <div class="charge"><h3>Lead University budget planning and forecasting</h3><p class="at">Run the Consolidated Operating Budget from the Budget Year Calendar to Trustee approval each June, the Current Estimates through the year, the long-range plan and, with the Treasurer, the rolling five-year capital plan.</p><p class="me">One shared model and one set of scenarios behind all four.</p></div>
+    <div class="charge"><h3>Provide financial leadership and partnership</h3><p class="at">Advise the Provost, the EVP, deans, administrative heads, the CUIMC CFO and the Trustees, across 17 schools that keep the revenue they generate.</p><p class="me">A named partner for every school, early conversations and no surprises.</p></div>
+    <div class="charge"><h3>Promote data-informed leadership and decision support</h3><p class="at">The Budget Tool in FinSys consolidates and approves budgets but, by design, is not built for modeling, so schools keep their own models for scenarios.</p><p class="me">A shared modeling and insight layer on top of FinSys and ARC, so the schools and the center work from the same numbers.</p></div>
+    <div class="charge"><h3>Drive efficiencies and resource optimization</h3><p class="at">Balance strategic investment with immediate operating needs, with accountability and long-term sustainability.</p><p class="me">Efficiencies found by the data, and reinvested in priorities rather than simply cut.</p></div>
+    <div class="charge"><h3>Develop and lead the Office of Management and Budget</h3><p class="at">A team of eight, an open Budget Director role after two retirements, and an EVP who welcomes a vision for the team.</p><p class="me">An agent-centered operating system, designed with the team.</p></div>
+  </div>
+
+  <h3 class="sub">Who the role works with</h3>
+  <div class="orgmap">
+    <div class="og og-up"><h4>Reports to</h4><ul><li>Angela Olinto, Provost</li><li>Anne Sullivan, Executive Vice President for Finance</li></ul><h4>Advises</h4><ul><li>The President and senior leadership</li><li>The Board of Trustees</li></ul></div>
+    <div class="og og-core"><h4>Vice President, Budget and Financial Planning</h4><p class="ogsub">Office of Management and Budget</p><ul><li>Director, Capital</li><li>Assistant Vice President, Endowment Compliance and Budget Planning</li><li>Associate Director, Budget Information Systems</li><li>Budget Director <span class="open">open</span></li><li>Assistant Directors</li><li>Executive Assistant and Operations Manager</li></ul><p class="ogsub">Titles from the University&rsquo;s public organizational chart</p></div>
+    <div class="og og-side"><h4>Works most closely with</h4><ul><li>Vice President of Finance and Treasurer</li><li>Controller, including Student Financial Services and post-award finance</li><li>Investment Management Company</li><li>Senior business officers of the 17 schools</li><li>Heads of administrative units</li><li>CUIMC CFO and the Medical Center Office of Budget and Finance</li></ul></div>
+  </div>
+
+  <h3 class="sub">The budget year at Columbia</h3>
+  <ol class="byear">
+    <li><b>Budget Year Calendar</b><span>The Office of Management and Budget sets the schedule and deadlines.</span></li>
+    <li><b>Submissions</b><span>Vice presidents, deans and chairs enter budgets in the Budget Tool in FinSys.</span></li>
+    <li><b>Review and consolidation</b><span>The office reviews and builds the Consolidated Operating Budget.</span></li>
+    <li><b>Trustee approval</b><span>The Original Budget goes to the Trustees at the June annual meeting.</span></li>
+    <li><b>Current Estimates</b><span>Full-year projections are updated through the year, and variances explained.</span></li>
+    <li><b>Final results</b><span>Results feed the audited financial statements, and the cycle repeats.</span></li>
+  </ol>
+  <p class="insight"><b>Where I see the opening.</b> The Budget Tool automates consolidation and approval, while scenario work lives in separate school spreadsheets. A shared modeling layer, built on the FinSys Data Warehouse and ARC, is the foundation for everything else on this page: the risk map, the growth cases and the way the team works.</p>
+</section>
+
+<!-- RISKS -->
+<section id="risks" aria-labelledby="h-risks">
+  <h2 id="h-risks">Where the risks are</h2>
+  <p class="prose">The surplus is the cushion that funds capital and new academic investment, and a meaningful share of the revenue beneath it now depends on decisions made in Washington, in consulates and in markets. Choose a scenario to see how far the cushion stretches.</p>
+  <div class="buffer" aria-labelledby="h-buffer">
+    <div class="buffer-head">
+      <div>
+        <h3 id="h-buffer">The surplus under a scenario</h3>
+        <div class="presets" role="group" aria-label="Scenario presets" id="presetsTop"></div>
+      </div>
+      <div class="result" aria-live="polite"><span id="resultBig" class="num">$259M</span><small id="resultSub">FY26 baseline</small></div>
+    </div>
+    <svg id="bufferSvg" viewBox="0 0 1000 150" role="img" aria-label="Bar showing the FY26 surplus and how the selected scenario changes it"></svg>
+    <div class="legend" id="legendTop"></div>
+    <p class="note" style="margin-top:10px">Annual run-rate effect against the FY26 surplus, central estimate. Adjust every driver in the <a href="#lab">scenario lab</a>.</p>
+  </div>
+  <div class="compo">
+    <h3 style="margin-top:44px">Where the revenue comes from</h3>
+    <p class="note">FY25 audited operating revenue of $6.74B (the most recent full statements), colored to match the exposure that touches each source most.</p>
+    <svg id="compoSvg" viewBox="0 0 1000 108" role="img" aria-label="Stacked bar of FY25 operating revenue by source"></svg>
+  </div>
+  <p class="prose" style="margin-top:22px">Columbia runs a decentralized model: schools keep the revenue they generate and contribute to shared costs through a common-cost allocation. So exposure lands school by school, not only at the center.</p>
+
+  <h3 class="sub" id="map">Five exposures, and the revenue each one touches</h3>
+  
+  <p class="prose">Each cell estimates how much of a revenue source a given exposure puts at stake over the next three to five years. Darker means more dollars in play. These are hypotheses to test with the Office of Management and Budget and the schools, not conclusions.</p>
+  <div class="matrix" id="matrix"></div>
+  <div class="mx-key" aria-hidden="true">
+    <span><i class="l1"></i>Limited</span><span><i class="l2"></i>Moderate</span><span><i class="l3"></i>Significant</span><span><i class="l4"></i>Major</span><span><i class="l0"></i>Little or none</span>
+  </div>
+  <div class="exposures" id="exposures"></div>
+
+
+  <h3 class="sub" id="lab">Scenario lab</h3>
+  
+  <p class="prose">Move any driver and the waterfall updates. Every calculation is the same simple chain, revenue base times share exposed times shock times pass-through, with each assumption listed in <a href="#methods">Methods and sources</a>.</p>
+  <div class="presets" role="group" aria-label="Scenario presets" id="presetsLab"></div>
+  <div class="lab">
+    <div class="controls" id="controls"></div>
+    <div class="wf-box">
+      <h3 style="font:500 1rem/1.3 var(--sans);margin-bottom:4px">From the FY26 surplus to the scenario</h3>
+      <p class="note" style="margin-bottom:6px">Annual run-rate effect, central estimate</p>
+      <svg id="wfSvg" viewBox="0 0 560 420" role="img" aria-label="Waterfall from the FY26 surplus to the scenario result"></svg>
+      <p class="limits" id="rangeNote"></p>
+      <p class="limits">What this leaves out: cost responses such as hiring pauses, the timing of multi-year effects, philanthropy, and the ways shocks interact. A real model would add those. This one is built to frame the conversation, not to forecast.</p>
+    </div>
+  </div>
+
+
+  <h3 class="sub" id="schools">Seventeen schools, seventeen exposure profiles</h3>
+  
+  <p class="prose">Because schools keep their own revenue, the same shock hits them very differently. A school that depends on master&rsquo;s tuition feels the loan caps and visa policy. A school that runs on federal research feels indirect cost policy. Enrollment comes from Columbia&rsquo;s Fall 2025 census; research and clinical tiers are indicative, drawn from public information, and are the first thing I would check with each school&rsquo;s senior business officer.</p>
+  <div class="sch" id="schoolTable"></div>
+
+</section>
+
+<!-- MANAGE -->
+<section id="manage" aria-labelledby="h-manage">
+  <h2 id="h-manage">How I would manage them</h2>
+  <p class="prose">A map only matters if it changes decisions. These are the standing practices I would build with the team, the schools and the CUIMC finance leadership, so that risk is managed as routine work rather than as a series of emergencies.</p>
+  <div class="cadence">
+    <div>
+      <h3>A quarterly exposure review</h3>
+      <p>Refresh the map every quarter for the Provost and EVP, with a short set of leading indicators: award notices and terminations, deposits and visa issuance, payer mix, and market returns against the spending rule.</p>
+      <p class="mine">From my own work: at Syracuse I managed the annual enrollment projection process and presented it to the Chancellor and the Board of Trustees.</p>
+    </div>
+    <div>
+      <h3>One model for budget, forecast and capital</h3>
+      <p>Run the rolling five-year forecast and the five-year capital plan on the same scenarios, so capital sequencing is tested against the downside cases before projects are committed.</p>
+      <p class="mine">From my own work: at NYU Stern I led the annual budget process, helped turn the school&rsquo;s goals into five- and ten-year financial plans, and reported its fiscal position to its board.</p>
+    </div>
+    <div>
+      <h3>A fair look at the common-cost allocation</h3>
+      <p>Work with the decanal senior business officers to test whether the common-cost allocation still funds shared priorities fairly when individual schools come under stress, and bring options to the Provost and EVP.</p>
+      <p class="mine">From my own work: I supported NYU&rsquo;s RCM budget model, and at CU Boulder led the design of an enrollment-based funding model and won its adoption with the Deans&rsquo; Council and faculty committees.</p>
+    </div>
+  </div>
+  <div class="cadence cadence2">
+    <div>
+      <h3>Bridge funding rules agreed in advance</h3>
+      <p>Set clear rules with the EVP for Research and the schools on who covers what, and for how long, when awards end, so researchers and staff are not left waiting while decisions are made case by case.</p>
+    </div>
+    <div>
+      <h3>Downside tests for the capital plan</h3>
+      <p>With the Treasurer, test every major project against the compound stress case before it is committed, and track the metrics behind the AAA rating alongside the plan.</p>
+    </div>
+    <div>
+      <h3>Liquidity for known obligations</h3>
+      <p>Plan cash for scheduled commitments, such as the payments under the 2025 federal resolution agreement, so they never compete with the operating budget at the last minute.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GROWTH -->
+<section id="growth" aria-labelledby="h-growth">
+  <h2 id="h-growth">Where Columbia can grow</h2>
+  <p class="prose">Managing risk protects the base. The bigger opportunity is funding the ambitions in the President&rsquo;s and Provost&rsquo;s agendas: research strength, access and affordability, cross-disciplinary work, and Columbia&rsquo;s place in New York City. The budget office can help find the money for them.</p>
+  <div class="finder">
+    <div>
+      <h3>Grow the research line with a research funding finder</h3>
+      <p>Defending indirect cost recovery is necessary but not sufficient. The bigger lever is helping faculty pursue more funding. I have long wanted to build a research funding finder: an AI-assisted service that multiplies how many strong proposals each faculty member can submit. It would be built with the Office of the Executive Vice President for Research and Sponsored Projects Administration, never around them.</p>
+      <p>Each additional dollar of federal research brings roughly 26 cents of indirect cost recovery at Columbia&rsquo;s current mix, so even modest growth in proposal volume moves the operating result. Try it with the research growth driver in the scenario lab.</p>
+    </div>
+    <ol>
+      <li><span><b>Scan daily.</b> Search federal, foundation and industry opportunities every day and match them to faculty by their publications and past awards.</span></li>
+      <li><span><b>Draft the routine parts.</b> Prepare the boilerplate, budgets and compliance sections so faculty spend their time on the science.</span></li>
+      <li><span><b>Learn what wins.</b> Use past outcomes to flag the approaches and sponsors most likely to fund each idea.</span></li>
+      <li><span><b>Measure it.</b> Pilot in two schools and track proposals per faculty member, win rates and new indirect cost recovery.</span></li>
+    </ol>
+  </div>
+  <div class="growth">
+    <div><h3>Program portfolio economics, with the Provost</h3><p>Show demand, price, aid and margin for every master&rsquo;s program, so the new loan caps become a reason to sharpen the portfolio: grow what students want, redesign aid where access is at stake, and launch formats that serve working New Yorkers.</p><p class="mine">From my own work: at NYU Stern I advised on tuition and financial aid rates, and at CU Boulder I led the design of an enrollment-based funding model.</p></div>
+    <div><h3>A reinvestment pool</h3><p>Put efficiencies found in the data into a visible pool for the Provost&rsquo;s cross-disciplinary initiatives and faculty recruitment, so savings fund ambition and people can see where they went.</p></div>
+    <div><h3>Philanthropy aimed where it unlocks most</h3><p>Work with Development to show where a gift changes the operating picture most: aid that protects access, bridge funds for research, and endowed support for priority programs.</p></div>
+    <div><h3>Capital ranked by what it unlocks</h3><p>Rank capital projects by the academic, research and revenue capacity they create, and sequence them against the same scenarios as the operating budget.</p><p class="mine">From my own work: at Columbia&rsquo;s College of Physicians &amp; Surgeons, I worked with the Dean on the research financial model for the Mortimer B. Zuckerman Mind Brain Behavior Institute.</p></div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" aria-labelledby="h-team">
+  <h2 id="h-team">How I would run the team</h2>
+  <p class="prose">The EVP has invited candidates to discuss a vision for the team, with two recent retirements opening the chance to rethink roles. Mine is an approach I call an agent-centered operating system. AI agents take on the repetitive, high-volume work of gathering, reconciling, monitoring and modeling, around the clock. People stay in every loop: they set the questions, judge what matters, own the relationships with the schools, and make and explain every decision. The office moves with far more speed and accuracy and achieves more, while carrying less risk.</p>
+
+  <h3 class="sub">The office today, and how I would orient it</h3>
+  <div class="orient-wrap">
+  <table class="orient">
+    <thead><tr><th scope="col">Role today</th><th scope="col">Orientation under the new model</th></tr></thead>
+    <tbody>
+      <tr><td>Budget Director <span class="open">open</span></td><td>Recast as Director of Planning and School Partnership: owns the Consolidated Operating Budget, the Current Estimates and a named partner relationship with every school and CUIMC.</td></tr>
+      <tr><td>Associate Director, Budget Information Systems</td><td>The hub of the operating system: builds and runs the shared modeling layer and the agent workflows on FinSys and ARC data, with University IT.</td></tr>
+      <tr><td>Director, Capital</td><td>Owns the rolling five-year capital plan with the Treasurer, with every project tested against the downside scenarios before commitment.</td></tr>
+      <tr><td>Assistant Vice President, Endowment Compliance and Budget Planning</td><td>Owns payout forecasting under the spending rule, restricted fund compliance and the endowment excise tax watch.</td></tr>
+      <tr><td>Assistant Directors</td><td>Each owns a portfolio of schools or exposures end to end, including the agents that serve it, and grows toward the next leadership role.</td></tr>
+      <tr><td>Executive Assistant and Operations Manager</td><td>Runs the operating rhythm, the Budget Year Calendar and the office&rsquo;s service commitments to the schools.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note" style="margin-top:8px">A first sketch from the public organizational chart, to be shaped with the team before anything changes.</p>
+
+  <h3 class="sub">Two loops: risk mitigation and outcome optimization</h3>
+  <div class="loops">
+    <div class="loop">
+      <h4>Risk mitigation optimization</h4>
+      <p class="goal">No surprises for the Provost, the EVP or the Trustees, and the long-term financial sustainability behind Columbia&rsquo;s AAA rating.</p>
+      <h5>Agents, continuously</h5>
+      <ul>
+        <li>Watch the leading indicators for all five exposures: award notices and terminations, policy changes, deposits and visa data, payer mix, and market value against the spending rule.</li>
+        <li>Compare actual results with budget for every school and unit each week, not each month, and flag variances above thresholds the team sets.</li>
+        <li>Check every school&rsquo;s budget submission against central data and prior years before review, so quality control covers every line, not a sample.</li>
+        <li>Re-run the exposure model whenever an input changes, and draft a one-page note on what moved and why.</li>
+      </ul>
+      <h5>People decide</h5>
+      <ul>
+        <li>Set the thresholds and judge which flags are material.</li>
+        <li>Call the senior business officer, learn the story behind the number and agree on a response.</li>
+        <li>Decide what goes to the Provost, EVP and Trustees, and when.</li>
+      </ul>
+      <h5>What Columbia gets</h5>
+      <p>Problems surfaced in days instead of at quarter close; consistent, transparent numbers across 17 schools; and bridge funding and capital decisions tested against the downside before it arrives.</p>
+    </div>
+    <div class="loop">
+      <h4>Outcome optimization</h4>
+      <p class="goal">Every dollar aligned with the President&rsquo;s and Provost&rsquo;s priorities, with efficiencies that are reinvested, not just cut.</p>
+      <h5>Agents, continuously</h5>
+      <ul>
+        <li>Model every budget option and investment request the same way, in hours: its payoff to the mission, its margin, its risk and how it interacts with other choices.</li>
+        <li>Scan spending patterns across schools and units for efficiencies and duplicated services.</li>
+        <li>Run the research funding finder and track proposals, wins and new indirect cost recovery.</li>
+        <li>Draft budget narratives and briefing materials in plain language for deans and Trustees.</li>
+      </ul>
+      <h5>People decide</h5>
+      <ul>
+        <li>Choose among options with the Provost, EVP and deans, weighing what models cannot: academic quality, culture and fairness.</li>
+        <li>Negotiate allocations and explain the reasoning, so changes last.</li>
+        <li>Decide which efficiencies to pursue and where the savings are reinvested.</li>
+      </ul>
+      <h5>What Columbia gets</h5>
+      <p>More options, better tested, in every budget cycle; resources moving toward strategic priorities; and a research line that grows instead of only being defended.</p>
+    </div>
+  </div>
+
+  <h3 class="sub">The operating rhythm</h3>
+  <div class="rhythm">
+    <div><h4>Weekly</h4><p>Agents flag variances and indicator changes; the team triages them, and school partners follow up within the week.</p></div>
+    <div><h4>Monthly</h4><p>Current Estimates refreshed with the schools, with a one-page note to the Provost and EVP on what moved and why.</p></div>
+    <div><h4>Quarterly</h4><p>The exposure review with the Provost and EVP, and updates to the Trustees on actual results against budget.</p></div>
+    <div><h4>Annually</h4><p>The Budget Year Calendar, the Original Budget to the Trustees in June, and refreshed long-range and capital plans.</p></div>
+  </div>
+
+  <h3 class="sub setuphead">How the team is set up for both</h3>
+  <div class="team">
+    <div><h4>Everyone owns workflows</h4><p>Each professional owns a set of agent workflows end to end, checks their output and answers for the result. Capital owns the capital plan scenarios, Budget Information Systems builds and maintains the agents and the data, and the school partnership team owns submission review and variance follow-up.</p></div>
+    <div><h4>Bench strength built in</h4><p>Because every workflow is documented and runs the same way each cycle, knowledge lives in the system and not in one person. That is the succession readiness the role asks for, and it makes continuous improvement routine.</p></div>
+    <div><h4>Guardrails first</h4><p>A person approves every number that leaves the office. Every agent action is logged and auditable. Agents work only on approved University data inside University systems, set up with IT and security. Each workflow starts internal and low-risk, and scales only after it beats the manual process on accuracy.</p></div>
+  </div>
+  <div class="team" style="margin-top:22px">
+    <div><h4>Schools as clients</h4><p>A named partner for every school, answers within an agreed time, and a short annual survey of senior business officers on the office&rsquo;s service. The role calls for excellent customer service; this makes it measurable.</p></div>
+    <div><h4>Growing the people</h4><p>Each person trains a backup on their workflows, learns the new tools as part of the job, and has a development plan toward the next role, so the office builds its own leaders.</p></div>
+  </div>
+  <p class="mine" style="max-width:66ch;margin-top:22px">From my own work: I developed this approach while leading the build of Foundation Housing&rsquo;s data platform and automating core workflows such as lease-to-invoice with AI tools. I use Claude Code every day.</p>
+
+  <h3 class="sub">The first year</h3>
+  <div class="timeline">
+    <div class="tl"><div class="when">First 90 days</div><ul><li>Meet every member of the team, each senior business officer and the CUIMC CFO</li><li>Inventory the current models, tools and definitions</li><li>Agree with the Provost and EVP on the questions that matter most</li></ul></div>
+    <div class="tl"><div class="when">By day 180</div><ul><li>First integrated exposure model, built with the schools</li><li>First quarterly exposure review</li><li>Team roles settled and open positions filled</li><li>First two agent workflows live, measured against the manual process</li></ul></div>
+    <div class="tl"><div class="when">By day 365</div><ul><li>Long-range plan and capital plan run on shared scenarios</li><li>Common-cost allocation options to the Provost and EVP</li><li>Research funding finder pilot results</li><li>Agent-centered workflows across the full budget cycle</li></ul></div>
+  </div>
+</section>
+
+<!-- METHODS -->
+<section id="methods" aria-labelledby="h-methods">
+  <h2 id="h-methods">Methods and sources</h2>
+  <p class="prose">Every figure and description on this page comes from a public source. Where Columbia does not publish a number, I used a labeled assumption you can see and question. The model is deliberately simple so anyone can follow a number back to its inputs.</p>
+  <div style="overflow-x:auto">
+  <table class="assume" id="assumeTable"></table>
+  </div>
+  <h3 style="margin-top:34px">What would change this view</h3>
+  <p class="prose" style="font:400 15px/1.6 var(--sans)">Columbia&rsquo;s own data would replace every assumption above: the indirect cost share by sponsor, borrowing by program, international enrollment and net tuition by school, the CUIMC payer mix, and the taxable investment income base. If loan-dependent enrollment turns out to be small, the graduate financing exposure shrinks. If international students are concentrated in a few programs, the school view matters more than the University total. Testing these is the first job, not the last.</p>
+  <h3 style="margin-top:34px">Sources</h3>
+  <ol class="sources">
+    <li>Isaacson, Miller, position profile, Vice President of Budget and Financial Planning, Columbia University (2026): FY26 operating expenses, surplus, revenue sources, endowment, ratings, OMB team.</li>
+    <li><a href="https://www.finance.columbia.edu/sites/www.finance.columbia.edu/files/content/Finance%20Documents/Financial%20Reports/Columbia%20University%20FY25%20Financial%20Statements_signed%2010.23.2025.pdf">Columbia University, Consolidated Financial Statements, FY2025</a>: revenue composition, $341.0M indirect cost recoveries, 4.5% spending rule.</li>
+    <li><a href="https://opir.columbia.edu/sites/default/files/content/Statistical%20Abstract/opir_enrollment_degree_level.pdf">Columbia Office of Planning and Institutional Research, enrollment by degree level, Fall 2025</a>.</li>
+    <li><a href="https://isso.columbia.edu/sites/isso.columbia.edu/files/content/annual%20reports/isso-annual-report-2025-2026.pdf">Columbia International Students and Scholars Office, Annual Report 2025&ndash;2026</a>: 13,729 enrolled international students, 11,550 graduate.</li>
+    <li><a href="https://www.finance.columbia.edu/sites/www.finance.columbia.edu/files/content/Finance%20Documents/Accounting%20Operations/Rate%20Agreement_2026.pdf">Columbia F&amp;A rate agreement (2026)</a>: 64.5% on-campus research rate.</li>
+    <li><a href="https://www.beckershospitalreview.com/rankings-and-ratings/25-medical-schools-that-received-most-nih-funding-in-2025/">Blue Ridge Institute for Medical Research, via Becker&rsquo;s (2026)</a>: Columbia health sciences, about $503M in FY2025 NIH funding.</li>
+    <li><a href="https://www.thetaxadviser.com/issues/2026/jan/effects-of-the-obbba-on-higher-education/">The Tax Adviser, &ldquo;Effects of the OBBBA on higher education&rdquo; (Jan 2026)</a>: endowment tax tiers, Grad PLUS and loan limits.</li>
+    <li><a href="https://www.iie.org/?p=50451">Institute of International Education, Fall 2025 Snapshot</a>: new international enrollment down 17%, graduate down 12%.</li>
+    <li><a href="https://www.hklaw.com/en/insights/publications/2026/01/the-nih-proposed-15-percent-indirect-cost-rate-cap-is-out-for-now">Holland &amp; Knight, &ldquo;The NIH proposed 15 percent indirect cost rate cap is out, for now&rdquo; (Jan 2026)</a>.</li>
+    <li><a href="https://www.columbia.edu/content/federal-resolution-agreement">Columbia University, Federal Resolution Agreement (July 23, 2025)</a>: $200M over three years and $21M EEOC settlement.</li>
+    <li><a href="https://www.finance.columbia.edu/node/996">Columbia Finance, Office of Management and Budget</a>: the office&rsquo;s mission and responsibilities.</li>
+    <li><a href="https://universitypolicies.columbia.edu/node/676">Columbia University, Annual Operating Budget Policy</a>: Budget Year Calendar, Consolidated Operating Budget, Trustee approval in June, Current Estimates.</li>
+    <li><a href="https://www.finance.columbia.edu/node/1048">Columbia Finance, &ldquo;Learn About the Budget Tool&rdquo;</a>: the Budget Tool in FinSys consolidates and approves budgets and is not intended for modeling.</li>
+    <li><a href="https://www.finance.columbia.edu/sites/default/files/content/Organizational%20Charts/OMB.pdf">Columbia Finance, Office of Management and Budget organizational chart (December 2026)</a>: titles used in the team section.</li>
+    <li><a href="https://president.columbia.edu/news/our-financial-results-fy-2025">Office of the President, &ldquo;Our Financial Results for FY 2025&rdquo;</a>: risks named by University leadership.</li>
+  </ol>
+</section>
+
+<footer>
+  <p><b>Independent analysis from public sources by Steve Vassallo.</b> Not affiliated with or endorsed by Columbia University. Prepared in December 2026 as part of my candidacy for Vice President of Budget and Financial Planning. All figures should be validated with University data.</p>
+  <p>Designed and built with Claude Code. Steve Vassallo, Manlius, NY, 315-430-3823, steve.vassallo@foundationhousing.co, <a href="https://www.linkedin.com/in/steve-vassallo-1895247/">LinkedIn</a>.</p>
+</footer>
+</div>
+</main>
+
+<div class="mobibar" id="mobibar" aria-hidden="true"><div><div class="mv" id="mbv">$259M</div><div class="ml">Scenario result</div></div><svg id="mbs" viewBox="0 0 200 18" preserveAspectRatio="none"></svg></div>
+
+<script>
+(function(){
+"use strict";
+/* ---------- Inputs (all sourced or labeled assumptions) ---------- */
+const A={
+  surplus:259,          // FY26 operating surplus, $M (position profile)
+  gov:1000,             // FY26 government grants and contracts, $M ("just over $1.0B", position profile)
+  idc:0.26,             // indirect share of government grants (FY25: $341.0M of $1,313.7M)
+  stranded:0.10,        // share of lost direct costs the University absorbs (assumption)
+  fa:64.5,              // negotiated on-campus research F&A rate
+  capShare:0.50,        // share of federal awards subject to an NIH-style cap (assumption; ~$503M NIH health sciences)
+  msTuition:935,        // master's share of net tuition, $M (assumption: ~55% of ~$1.7B)
+  domShare:0.50,        // domestic share of master's enrollment (assumption from ISSO and OPIR)
+  loanDep:0.35,         // share of domestic master's students who borrow above the new caps (assumption)
+  intlGrad:11550,       // enrolled international graduate students (ISSO 2025-26)
+  intlNet:0.055,        // average net tuition per international graduate student, $M (assumption)
+  patient:2000,         // FY26 patient care revenue, $M (position profile)
+  payout:900,           // investment income utilized for operations, $M (FY25: $863M)
+  mvWeight:0.40,        // market-value weight in the spending rule
+  nii:1000,             // taxable net investment income, $M (assumption)
+};
+const EXPO=[
+ {k:"research",name:"Federal research and indirect costs",color:"var(--research)",hex:"#2F5EA8"},
+ {k:"grad",name:"Graduate student financing",color:"var(--grad)",hex:"#6E55A3"},
+ {k:"intl",name:"International enrollment",color:"var(--intl)",hex:"#23818E"},
+ {k:"patient",name:"Patient care and health policy",color:"var(--patient)",hex:"#B9871A"},
+ {k:"endow",name:"Endowment, taxes and markets",color:"var(--endow)",hex:"#5B6B76"},
+];
+const CTRLS=[
+ {id:"award",k:"research",label:"Federal research awards",min:-25,max:10,step:1,fmt:v=>(v>0?"+":"")+v+"%",why:"Change in annual federal award volume. Losses take the indirect recovery and leave about 10% of direct costs stranded."},
+ {id:"cap",k:"research",type:"seg",label:"Limit on indirect cost rate, NIH-type awards",opts:[["none","No limit"],[40,"40%"],[26,"26%"],[15,"15%"]],why:"Columbia's negotiated research rate is 64.5%. A 15% cap was proposed in 2025 and blocked in court; versions of it may return."},
+ {id:"growth",k:"research",label:"Research growth from new funding",min:0,max:10,step:1,fmt:v=>"+"+v+"%",why:"Upside from more proposals, for example through a research funding finder. Counts the indirect recovery only."},
+ {id:"gradd",k:"grad",label:"Loan-dependent master's enrollment",min:-30,max:0,step:1,fmt:v=>v+"%",why:"Grad PLUS ended for new borrowers in July 2026 and graduate loans are capped at $20,500 a year. Applies to the estimated domestic, loan-dependent share."},
+ {id:"intl",k:"intl",label:"International graduate enrollment",min:-30,max:10,step:1,fmt:v=>(v>0?"+":"")+v+"%",why:"New international enrollment fell 17% nationally in Fall 2025, with graduate enrollment down 12%."},
+ {id:"pc",k:"patient",label:"Patient care margin",min:-5,max:2,step:0.5,fmt:v=>(v>0?"+":"")+v+" pts",why:"Margin points on about $2.0B of patient care revenue, reflecting Medicaid and payer mix changes."},
+ {id:"ret",k:"endow",label:"Endowment return versus plan",min:-20,max:15,step:1,fmt:v=>(v>0?"+":"")+v+"%",why:"Flows through the spending rule's 40% market-value weight into next year's payout."},
+ {id:"tax",k:"endow",type:"seg",label:"Endowment excise tax tier",opts:[[1.4,"1.4%"],[4,"4%"]],why:"Columbia appears to sit in the 1.4% tier ($500K to $750K per student). Crossing $750K would mean 4%."},
+];
+const PRESETS={
+ "Baseline":{},
+ "Watch case":{award:-5,gradd:-10,intl:-5,pc:-1},
+ "Federal squeeze":{award:-15,cap:15},
+ "Enrollment shock":{gradd:-20,intl:-20},
+ "Compound stress":{award:-15,cap:15,gradd:-20,intl:-20,pc:-3,ret:-15,tax:4},
+ "Upside":{award:3,intl:5,ret:10,growth:5},
+};
+const DEFAULTS={award:0,cap:"none",growth:0,gradd:0,intl:0,pc:0,ret:0,tax:1.4};
+let S=Object.assign({},DEFAULTS), current="Baseline";
+
+function impacts(s){
+  const a=s.award/100, r={};
+  let research = a<0 ? A.gov*(-a)*(A.idc + A.stranded*(1-A.idc)) : -A.gov*a*A.idc;
+  if(s.cap!=="none") research += A.gov*(1+a)*A.capShare*A.idc*(1-Number(s.cap)/A.fa);
+  research -= A.gov*(s.growth/100)*A.idc;
+  r.research=research;
+  r.grad = A.msTuition*A.domShare*A.loanDep*(-s.gradd/100);
+  r.intl = -A.intlGrad*A.intlNet*(s.intl/100);
+  r.patient = -A.patient*s.pc/100;
+  r.endow = -A.payout*A.mvWeight*(s.ret/100) + (Number(s.tax)===4 ? A.nii*0.026 : 0);
+  return r; // positive = reduces surplus
+}
+const money=v=>{const n=Math.round(v);return (n<0?"−":"")+"$"+Math.abs(n)+"M"};
+
+/* ---------- Presets ---------- */
+function buildPresets(el){
+  el.innerHTML="";
+  Object.keys(PRESETS).forEach(name=>{
+    const b=document.createElement("button");b.className="chip";b.type="button";b.textContent=name;
+    b.setAttribute("aria-pressed",String(name===current));
+    b.addEventListener("click",()=>applyPreset(name));el.appendChild(b);
+  });
+}
+function applyPreset(name){current=name;S=Object.assign({},DEFAULTS,PRESETS[name]);syncControls();render();}
+
+/* ---------- Controls ---------- */
+const ctlEl=document.getElementById("controls");
+CTRLS.forEach(c=>{
+  const e=EXPO.find(x=>x.k===c.k);
+  const d=document.createElement("div");d.className="ctl";
+  if(c.type==="seg"){
+    d.innerHTML=`<div class="lbl"><span><span class="sw" style="background:${e.color}"></span>${c.label}</span></div><p class="why">${c.why}</p><div class="seg" role="group" aria-label="${c.label}"></div>`;
+    const seg=d.querySelector(".seg");
+    c.opts.forEach(([v,t])=>{const b=document.createElement("button");b.type="button";b.textContent=t;b.dataset.v=v;
+      b.addEventListener("click",()=>{S[c.id]=(v==="none"?"none":Number(v));current=null;syncControls();render();});seg.appendChild(b);});
+  } else {
+    d.innerHTML=`<label for="c-${c.id}"><span><span class="sw" style="background:${e.color}"></span>${c.label}</span><output id="o-${c.id}"></output></label><p class="why">${c.why}</p><input type="range" id="c-${c.id}" min="${c.min}" max="${c.max}" step="${c.step}">`;
+    d.querySelector("input").addEventListener("input",ev=>{S[c.id]=Number(ev.target.value);current=null;syncControls(true);render();});
+  }
+  ctlEl.appendChild(d);
+});
+function syncControls(skipRanges){
+  CTRLS.forEach(c=>{
+    if(c.type==="seg"){document.querySelectorAll(`[aria-label="${c.label}"] button`).forEach(b=>b.setAttribute("aria-pressed",String(String(S[c.id])===b.dataset.v)));}
+    else{const i=document.getElementById("c-"+c.id);if(!skipRanges)i.value=S[c.id];document.getElementById("o-"+c.id).textContent=c.fmt(S[c.id]);}
+  });
+  ["presetsTop","presetsLab"].forEach(id=>document.querySelectorAll("#"+id+" .chip").forEach(b=>b.setAttribute("aria-pressed",String(b.textContent===current))));
+}
+
+/* ---------- SVG helpers ---------- */
+const NS="http://www.w3.org/2000/svg";
+function el(tag,attrs,parent,text){const n=document.createElementNS(NS,tag);for(const k in attrs)n.setAttribute(k,attrs[k]);if(text!=null)n.textContent=text;if(parent)parent.appendChild(n);return n;}
+
+/* ---------- Buffer bar (hero) ---------- */
+function drawBuffer(imp,total,result){
+  const svg=document.getElementById("bufferSvg");svg.innerHTML="";
+  const W=Math.max(340,Math.round(svg.getBoundingClientRect().width)||1000); svg.setAttribute("viewBox",`0 0 ${W} 150`);
+  const lo=-250,hi=400,L=22,R=W-22,x=v=>L+(Math.max(lo,Math.min(hi,v))-lo)/(hi-lo)*(R-L);
+  const y=48,h=40;
+  // axis ticks
+  (W<600?[-200,0,200,400]:[-200,-100,0,100,200,300,400]).forEach(t=>{
+    el("line",{x1:x(t),x2:x(t),y1:y-8,y2:y+h+8,stroke:t===0?"#14212B":"#D5DCDF","stroke-width":t===0?1.5:1},svg);
+    el("text",{x:x(t),y:y+h+28,"text-anchor":"middle","font-family":"IBM Plex Sans","font-size":13,fill:"#5B6B76"},svg,(t<0?"−":"")+"$"+Math.abs(t)+"M");
+  });
+  el("text",{x:x(0)-6,y:y-14,"text-anchor":"end","font-family":"IBM Plex Sans","font-size":12.5,fill:"#A33B2C"},svg,"deficit");
+  el("text",{x:x(0)+6,y:y-14,"font-family":"IBM Plex Sans","font-size":12.5,fill:"#5B6B76"},svg,"surplus");
+  const base=A.surplus;
+  // remaining surplus
+  if(result>0) el("rect",{x:x(0),y,width:x(Math.min(result,base))-x(0),height:h,fill:"#14212B",rx:3},svg);
+  // each cost erodes from the baseline downward, continuing into deficit
+  let pos=base;
+  EXPO.forEach(e=>{const v=imp[e.k]; if(v<=0.05) return; const a=pos-v, b=pos; pos=a;
+    el("rect",{x:x(a),y,width:Math.max(1,x(b)-x(a)),height:h,fill:e.hex,opacity:.8},svg);});
+  // upside extends beyond the baseline
+  let up=base;
+  EXPO.forEach(e=>{const v=imp[e.k]; if(v>=-0.05) return; const w=-v; el("rect",{x:x(up),y,width:x(up+w)-x(up),height:h,fill:"#2F7D5B",opacity:.9},svg); up+=w;});
+  if(result<0){ el("rect",{x:x(result),y:y+h+4,width:x(0)-x(result),height:5,fill:"#A33B2C",rx:2},svg); }
+  // result marker
+  if(Math.abs(result-base)>0.5){ el("line",{x1:x(result),x2:x(result),y1:y-6,y2:y+h+10,stroke:result<0?"#A33B2C":"#14212B","stroke-width":2.5},svg); }
+  // baseline marker
+  el("line",{x1:x(base),x2:x(base),y1:y-18,y2:y+h+4,stroke:"#14212B","stroke-width":1.5,"stroke-dasharray":"3 3"},svg);
+  el("text",{x:x(base),y:y-24,"text-anchor":"middle","font-family":"IBM Plex Sans","font-size":12.5,fill:"#14212B"},svg,"FY26 baseline $259M");
+}
+
+/* ---------- Waterfall (lab) ---------- */
+function drawWaterfall(imp,total,result){
+  const svg=document.getElementById("wfSvg");svg.innerHTML="";
+  const rows=[{t:"FY26 surplus",v:A.surplus,kind:"total"}];
+  EXPO.forEach(e=>rows.push({t:e.name,v:-imp[e.k],kind:"delta",hex:e.hex}));
+  rows.push({t:"Scenario result",v:result,kind:"result"});
+  const vals=[0,A.surplus,result];let run=A.surplus;rows.slice(1,-1).forEach(r=>{run+=r.v;vals.push(run);});
+  const lo=Math.min(0,...vals)-10, hi=Math.max(280,...vals)+10;
+  const W=Math.max(320,Math.round(svg.getBoundingClientRect().width)||560);
+  const L=4,R=W-86,x=v=>L+(v-lo)/(hi-lo)*(R-L),rowH=56,top=8;
+  let acc=A.surplus;
+  rows.forEach((r,i)=>{
+    const yy=top+i*rowH;
+    el("text",{x:L,y:yy+15,"font-family":"Newsreader","font-size":15.5,fill:"#14212B","font-weight":r.kind==="delta"?400:600},svg,r.t);
+    let a,b,fill;
+    if(r.kind==="total"){a=0;b=r.v;fill="#14212B";}
+    else if(r.kind==="result"){a=0;b=r.v;fill=r.v<0?"#A33B2C":"#14212B";}
+    else {a=acc;b=acc+r.v;acc=b;fill=r.v>=0?"#2F7D5B":r.hex;}
+    const xa=x(Math.min(a,b)),xb=x(Math.max(a,b));
+    el("rect",{x:xa,y:yy+24,width:Math.max(2,xb-xa),height:20,fill,rx:2,opacity:r.kind==="delta"&&Math.abs(r.v)<0.05?0.25:1},svg);
+    if(i<rows.length-1){const nx=x(r.kind==="delta"?acc:(r.kind==="total"?r.v:0)); el("line",{x1:nx,x2:nx,y1:yy+44,y2:yy+rowH+24,stroke:"#9AA7AE","stroke-width":1,"stroke-dasharray":"2 3"},svg);}
+    const label=r.kind==="delta"?(Math.abs(r.v)<0.05?"$0M":(r.v>0?"+":"\u2212")+"$"+Math.abs(Math.round(r.v))+"M"):money(r.v);
+    el("text",{x:W-4,y:yy+40,"text-anchor":"end","font-family":"IBM Plex Sans","font-size":14.5,"font-weight":r.kind==="delta"?400:600,fill:r.kind==="result"&&r.v<0?"#A33B2C":"#14212B"},svg,label);
+  });
+  const zx=x(0); rows.forEach((r,i)=>{const yy=top+i*rowH; el("line",{x1:zx,x2:zx,y1:yy+20,y2:yy+48,stroke:"#14212B","stroke-width":1},svg);});
+  svg.setAttribute("viewBox",`0 0 ${W} ${top+rows.length*rowH}`);
+}
+
+/* ---------- Render ---------- */
+const reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+let shown=null, raf=0;
+function paint(imp){
+  const total=Object.values(imp).reduce((p,c)=>p+c,0), result=A.surplus-total;
+  const big=document.getElementById("resultBig");
+  big.textContent=money(result); big.style.color=result<0?"var(--deficit)":"var(--ink)";
+  drawBuffer(imp,total,result); drawWaterfall(imp,total,result); drawMini(result);
+}
+function render(){
+  const imp=impacts(S); const total=Object.values(imp).reduce((p,c)=>p+c,0); const result=A.surplus-total;
+  const delta=-total;
+  document.getElementById("resultSub").textContent = Math.abs(total)<0.5 ? "FY26 baseline" : (delta<0? money(delta).replace("\u2212","")+" less than FY26" : money(delta)+" more than FY26")+(current?", "+current.toLowerCase():"");
+  const lo=A.surplus-total*1.25, hi=A.surplus-total*0.75;
+  document.getElementById("rangeNote").innerHTML = Math.abs(total)<0.5 ? "No drivers moved. The result equals the FY26 surplus." :
+    `Central estimate <b class="num">${money(result)}</b>. With every assumption 25% less or more severe, the range is <b class="num">${money(Math.min(lo,hi))}</b> to <b class="num">${money(Math.max(lo,hi))}</b>.`;
+  if(reduce||!shown||document.body.classList.contains("brief")){shown=imp;paint(imp);return;}
+  const from=Object.assign({},shown), t0=performance.now(), dur=520;
+  cancelAnimationFrame(raf);
+  const step=now=>{const k=Math.min(1,(now-t0)/dur), e=1-Math.pow(1-k,3), cur={};
+    for(const key in imp) cur[key]=from[key]+(imp[key]-from[key])*e;
+    shown=cur; paint(cur); if(k<1) raf=requestAnimationFrame(step); else shown=imp;};
+  raf=requestAnimationFrame(step);
+}
+function drawMini(result){
+  const v=document.getElementById("mbv"); if(!v) return;
+  v.textContent=money(result); v.style.color=result<0?"#F2A493":"#fff";
+  const svg=document.getElementById("mbs"); svg.innerHTML="";
+  const lo=-250,hi=400,x=t=>(Math.max(lo,Math.min(hi,t))-lo)/(hi-lo)*200;
+  el("rect",{x:0,y:7,width:200,height:4,rx:2,fill:"rgba(255,255,255,.18)"},svg);
+  el("rect",{x:Math.min(x(0),x(result)),y:4,width:Math.abs(x(result)-x(0)),height:10,rx:2,fill:result<0?"#E07A66":"#B9D9EB"},svg);
+  el("line",{x1:x(259),x2:x(259),y1:1,y2:17,stroke:"#fff","stroke-width":1,"stroke-dasharray":"2 2"},svg);
+}
+
+/* ---------- Legend ---------- */
+document.getElementById("legendTop").innerHTML=
+  `<span><i style="background:#14212B"></i>Surplus remaining</span>`+
+  EXPO.map(e=>`<span><i style="background:${e.hex};opacity:.45"></i>${e.name}</span>`).join("")+
+  `<span><i style="background:#2F7D5B"></i>Upside</span><span><i style="background:#A33B2C"></i>Deficit</span>`;
+
+/* ---------- Composition (FY25 audited) ---------- */
+function drawCompo(){
+  const svg=document.getElementById("compoSvg");svg.innerHTML="";
+  const W=Math.max(320,Math.round(svg.getBoundingClientRect().width)||1000); svg.setAttribute("viewBox",`0 0 ${W} 108`);
+  const parts=[["Patient care",1897,"#B9871A"],["Net tuition and fees",1577,"#6E55A3"],["Government grants",1314,"#2F5EA8"],
+    ["Investment income",863,"#5B6B76"],["Private gifts and grants",590,"#9AA7AE"],["Other",504,"#C9D2D6"],["Released from restrictions",458,"#E1E6E8"]];
+  const tot=parts.reduce((p,c)=>p+c[1],0);
+  let x0=0;
+  parts.forEach(([n,v,c])=>{
+    const w=v/tot*W; el("rect",{x:x0,y:6,width:Math.max(1,w-2),height:44,fill:c,rx:3},svg);
+    const fits=w>Math.max(70,n.length*7.2);
+    if(w>60){ el("text",{x:x0+4,y:70,"font-family":"IBM Plex Sans","font-size":13,fill:"#14212B"},svg,fits?n:n.split(" ")[0]);
+      el("text",{x:x0+4,y:90,"font-family":"IBM Plex Sans","font-size":13,fill:"#5B6B76"},svg,"$"+(v/1000).toFixed(2)+"B");}
+    x0+=w;
+  });
+}
+/* ---------- Matrix ---------- */
+(function(){
+  const cols=["Net tuition","Government grants","Patient care","Investment payout","Private gifts and grants"];
+  const L=[["Federal research and indirect costs",[0,4,1,0,1]],["Graduate student financing",[3,0,0,0,0]],["International enrollment",[3,0,0,0,1]],["Patient care and health policy",[0,1,4,0,0]],["Endowment, taxes and markets",[0,0,0,3,1]]];
+  const words=["","Limited","Moderate","Significant","Major"];
+  let h=`<table><thead><tr><th></th>${cols.map(c=>`<th scope="col">${c}</th>`).join("")}</tr></thead><tbody>`;
+  L.forEach(([r,v],i)=>{h+=`<tr><th scope="row" class="row"><button type="button" data-i="${i}">${r}</button></th>${v.map(l=>`<td class="cell l${l}">${l?words[l]:""}</td>`).join("")}</tr>`;});
+  const m=document.getElementById("matrix"); m.innerHTML=h+"</tbody></table>";
+  let ml=`<div class="mx-list">`;
+  L.forEach(([r,v],i)=>{ml+=`<div class="mx-item"><h4>${r}</h4><div class="pills">${v.map((l,j)=>l?`<span class="pill l${l}">${cols[j]}: ${words[l]}</span>`:"").join("")}</div></div>`;});
+  m.insertAdjacentHTML("afterend",ml+"</div>");
+  m.addEventListener("click",ev=>{const b=ev.target.closest("button[data-i]"); if(!b) return;
+    const d=document.querySelectorAll("details.exp")[+b.dataset.i]; if(!d) return; d.open=true; d.scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"}); d.querySelector("summary").focus({preventScroll:true});});
+})();
+
+/* ---------- Exposure detail ---------- */
+(function(){
+  const D=[
+   ["research","About $1.0B in government grants and contracts; $341M of indirect cost recovery in FY25",
+    "Federal agencies cut and paused awards across higher education in 2025, and a 15% cap on NIH indirect cost rates was proposed and then blocked in court. Columbia's negotiated research rate is 64.5%.",
+    "Award notices and terminations by agency; NIH and NSF appropriations; any new rate policy.","Bridge funding rules agreed in advance; diversify toward foundation and industry sponsors; grow proposal volume."],
+   ["grad","Master's tuition, with about 18,700 master's students in Fall 2025",
+    "From July 2026, new graduate borrowers lost Grad PLUS loans and face caps of $20,500 a year ($100,000 total), or $50,000 a year for professional programs. Many Columbia master's programs cost well above that.",
+    "Deposit yield in high-cost master's programs; private loan uptake; aid requests.","Targeted aid and price review by program; private lending partnerships; program portfolio decisions with the deans."],
+   ["intl","About 11,550 international graduate students, concentrated in master's programs",
+    "New international enrollment fell 17% nationally in Fall 2025, with graduate enrollment down 12%. Visa processing and policy remain uncertain.",
+    "Visa issuance and deferrals; deposits by country; yield by program.","Earlier admissions cycles; global partnerships; scenario planning for programs with high international shares."],
+   ["patient","About $2.0B in patient care revenue, roughly half of the University budget sits in CUIMC",
+    "The 2025 federal law changes Medicaid financing, with provisions phasing in over the next several years. University leadership has named Medicaid and labor costs as pressures on the clinical model.",
+    "Payer mix; New York Medicaid policy; clinical labor costs.","Joint planning with the CUIMC CFO; margin targets by service line; capital tied to clinical returns."],
+   ["endow","About $0.86B of investment income used for operations in FY25",
+    "Distributions follow a 4.5% spending rule that weights market value at 40%. The 2025 law tiered the endowment excise tax at 1.4%, 4% and 8% by endowment per student. Columbia also agreed in July 2025 to pay $200M over three years plus a $21M EEOC settlement.",
+    "Market value against plan; endowment per student against the $750K threshold; scheduled payments.","Smoothed spending; a liquidity plan for scheduled obligations; tax planning with the Investment Management Company."],
+  ];
+  const box=document.getElementById("exposures");
+  D.forEach(([k,stake,what,watch,levers],i)=>{
+    const e=EXPO.find(x=>x.k===k);
+    const d=document.createElement("details");d.className="exp";if(i===0)d.open=true;
+    d.innerHTML=`<summary><span class="sw" style="background:${e.color}"></span><span class="t">${e.name}</span><span class="s">${stake}</span></summary>
+      <div class="exp-body"><div><h4>What changed</h4><p>${what}</p></div><div><h4>Leading indicators</h4><p>${watch}</p></div><div><h4>Levers</h4><p>${levers}</p></div></div>`;
+    box.appendChild(d);
+  });
+})();
+
+/* ---------- Schools ---------- */
+(function(){
+  // name, total, undergrad, master's, doctoral (Fall 2025 OPIR), research tier, clinical, professional caps
+  const R=[
+   ["Columbia College",5042,4997,0,0,"Shared","",""],
+   ["Engineering and Applied Science",6894,1911,4003,909,"High","",""],
+   ["General Studies",2878,2581,0,0,"Shared","",""],
+   ["Architecture, Planning and Preservation",779,0,715,47,"Low","",""],
+   ["School of the Arts",801,0,801,0,"Low","",""],
+   ["Business",2797,0,2654,106,"Low","",""],
+   ["Climate School",224,0,224,0,"High","",""],
+   ["Graduate School of Arts and Sciences",3609,0,2044,1475,"High","",""],
+   ["International and Public Affairs",1462,0,1434,28,"Low","",""],
+   ["Journalism",252,0,215,24,"Low","",""],
+   ["Law",1761,0,320,1378,"Low","","JD"],
+   ["Professional Studies",3820,0,3349,0,"Low","",""],
+   ["Social Work",1133,0,1104,24,"Medium","",""],
+   ["Vagelos Physicians and Surgeons",1813,0,202,1209,"High","High","MD"],
+   ["Dental Medicine",457,0,28,373,"Medium","Medium","DDS"],
+   ["Nursing",770,0,271,362,"Medium","Low",""],
+   ["Mailman Public Health",1437,0,1291,145,"High","",""],
+  ].map(r=>({name:r[0],total:r[1],ug:r[2],ms:r[3],doc:r[4],res:r[5],clin:r[6],prof:r[7],msShare:r[3]/r[1]}));
+  const tags=s=>{const t=[];
+    if(s.msShare>=0.6)t.push(["Loan caps","grad"],["International","intl"]);
+    if(s.prof)t.push(["Professional loan caps ("+s.prof+")","grad"]);
+    if(s.res==="High")t.push(["Federal research","research"]);
+    if(s.clin==="High"||s.clin==="Medium")t.push(["Patient care","patient"]);
+    if(!t.length)t.push(["Undergraduate tuition and aid","endow"]);
+    return t;};
+  const order={High:3,Medium:2,Low:1,Shared:0,"":0};
+  const cols=[["name","School"],["total","Fall 2025 enrollment"],["msShare","Master's share"],["res","Research tier"],["clin","Clinical"],["tags","Main exposures"]];
+  let sortKey="msShare",dir=-1;
+  const host=document.getElementById("schoolTable");
+  function draw(){
+    const rows=[...R].sort((a,b)=>{let x=a[sortKey],y=b[sortKey];if(sortKey==="res"||sortKey==="clin"){x=order[x];y=order[y];}
+      if(typeof x==="string")return dir*x.localeCompare(y);return dir*(x-y);});
+    let h=`<table><caption class="note" style="text-align:left;caption-side:bottom;padding-top:10px">Research tier and main exposures: indicative, inferred from public research profiles and enrollment mix; College and General Studies faculty research is counted with Arts and Sciences. Master&rsquo;s share from Columbia OPIR, Fall 2025 census.</caption><thead><tr>`;
+    cols.forEach(([k,t])=>{const s=k===sortKey?(dir<0?"descending":"ascending"):null;
+      h+= k==="tags"?`<th scope="col">${t}</th>`:`<th scope="col"${s?` aria-sort="${s}"`:""}><button type="button" data-k="${k}">${t}</button></th>`;});
+    h+=`</tr></thead><tbody>`;
+    rows.forEach(s=>{
+      h+=`<tr><td class="name">${s.name}</td><td class="r" data-l="Fall 2025 enrollment">${s.total.toLocaleString()}</td>
+      <td class="msh" data-l="Master's share"><div style="display:flex;align-items:center;gap:10px;flex:1"><div class="bar" style="flex:1"><i style="width:${(s.msShare*100).toFixed(0)}%"></i></div><span class="num" style="width:36px;text-align:right">${Math.round(s.msShare*100)}%</span></div></td>
+      <td data-l="Research tier"><span class="tier t-${s.res}">${s.res==="Shared"?"Via A&amp;S":s.res}</span></td>
+      <td data-l="Clinical">${s.clin?`<span class="tier t-${s.clin}">${s.clin}</span>`:`<span class="note">None</span>`}</td>
+      <td data-l="Main exposures"><div class="tags" style="display:inline-flex">${tags(s).map(([t,k])=>`<span class="tag" style="border-color:${EXPO.find(e=>e.k===k).hex}">${t}</span>`).join("")}</div></td></tr>`;
+    });
+    host.innerHTML=h+"</tbody></table>";
+    host.querySelectorAll("th button").forEach(b=>b.addEventListener("click",()=>{const k=b.dataset.k;if(k===sortKey)dir*=-1;else{sortKey=k;dir=(k==="name")?1:-1;}draw();host.querySelector(`button[data-k="${k}"]`).focus();}));
+  }
+  draw();
+})();
+
+/* ---------- Assumptions table ---------- */
+(function(){
+  const rows=[
+   ["FY26 operating surplus","$259M","Position profile"],
+   ["Government grants and contracts","$1.0B","Position profile (FY26, &ldquo;just over $1.0B&rdquo;); $1.31B in FY25 statements"],
+   ["Indirect share of government grants","26%","FY25 statements: $341.0M of $1,313.7M"],
+   ["Direct costs left stranded when awards end","10%","Assumption: bridge funding and commitments"],
+   ["Awards exposed to an NIH-type rate cap","50%","Assumption, informed by about $503M in FY2025 NIH funding to Columbia health sciences"],
+   ["Master's share of net tuition","$935M","Assumption: about 55% of about $1.7B, weighted by 18,655 master's students"],
+   ["Domestic share of master's students","50%","Assumption from ISSO and OPIR totals"],
+   ["Domestic master's students borrowing above the caps","35%","Assumption; the single most important number to replace with Columbia data"],
+   ["International graduate students","11,550","ISSO Annual Report 2025&ndash;2026"],
+   ["Average net tuition, international graduate student","$55K","Assumption"],
+   ["Patient care revenue","$2.0B","Position profile"],
+   ["Investment income used for operations","$900M","FY25 statements: $863M"],
+   ["Market-value weight in the spending rule","40%","FY25 statements, 4.5% spending rule"],
+   ["Taxable net investment income","$1.0B","Assumption; sets the cost of moving from the 1.4% to the 4% tier"],
+  ];
+  document.getElementById("assumeTable").innerHTML=`<thead><tr><th scope="col">Input</th><th scope="col">Value</th><th scope="col">Source or basis</th></tr></thead><tbody>`+
+    rows.map(r=>`<tr><td>${r[0]}</td><td class="v">${r[1]}</td><td>${r[2]}</td></tr>`).join("")+"</tbody>";
+})();
+
+/* ---------- Nav highlight ---------- */
+const links=[...document.querySelectorAll(".nav a")];
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle("on",l.getAttribute("href")==="#"+e.target.id));}});},{rootMargin:"-45% 0px -50% 0px"});
+document.querySelectorAll("section[id]").forEach(s=>io.observe(s));
+
+/* ---------- Scroll progress and mobile result bar ---------- */
+const prog=document.getElementById("prog");
+const onScroll=()=>{const h=document.documentElement; const k=h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight); prog.style.width=(k*100).toFixed(2)+"%";};
+window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+const mb=document.getElementById("mobibar");
+new IntersectionObserver(es=>es.forEach(e=>mb.classList.toggle("show",e.isIntersecting)),{rootMargin:"-30% 0px -30% 0px"}).observe(document.getElementById("controls"));
+
+/* ---------- Init ---------- */
+if(new URLSearchParams(location.search).has("brief")){document.body.classList.add("brief");const u=new URLSearchParams(location.search).get("url")||"";const a=document.getElementById("pdfUrl");a.textContent=u;a.href="https://"+u;}
+drawCompo();
+let rz;window.addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{drawCompo();render();},120);});
+buildPresets(document.getElementById("presetsTop"));buildPresets(document.getElementById("presetsLab"));
+const hashPreset=decodeURIComponent(location.hash.replace("#s=",""));
+const qp=new URLSearchParams(location.search).get("preset");
+applyPreset(PRESETS[qp]?qp:(PRESETS[hashPreset]?hashPreset:"Baseline"));
+})();
+</script>
+</body>
+</html>
