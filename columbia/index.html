@@ -261,6 +261,30 @@ h3.sub{font:500 clamp(1.3rem,2vw,1.6rem)/1.25 var(--serif);margin:56px 0 14px;sc
 .rhythm h4{font:500 1.3rem/1.2 var(--serif);margin:0 0 8px}
 .rhythm p{font:400 14.5px/1.55 var(--sans);color:#2B3A45;margin:0}
 .setuphead{margin-top:56px}
+.careful{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 30px;margin-top:20px}
+.careful div{border-top:3px solid var(--sky);padding-top:12px}
+.careful h4{font:500 1.1rem/1.3 var(--serif);margin:0 0 6px}
+.careful p{font:400 14.5px/1.55 var(--sans);color:#2B3A45;margin:0}
+.era{margin-top:34px;background:var(--navy);color:#fff;border-radius:14px;padding:28px 30px 22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-rows:auto 1fr;gap:6px 40px;align-items:start}
+.era h3{font:500 1.7rem/1.2 var(--serif);color:#fff;margin:0 0 10px;grid-column:1}
+.era p{font:400 15.5px/1.6 var(--sans);color:#C7D5E0;margin:0;grid-column:1}
+.era ul{grid-column:2;grid-row:1 / span 2;list-style:none;margin:0;padding:0;font:400 15px/1.45 var(--sans);color:#DCE6EE}
+.era li{padding:9px 0;border-top:1px solid rgba(255,255,255,.12)}
+.era li:first-child{border-top:2px solid var(--sky)}
+.era li b{color:#fff;font-weight:500}
+.lead3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.lead3 div{padding:18px 24px 8px 0}
+.lead3 div+div{padding-left:24px;border-left:1px solid var(--rule)}
+.lead3 h4{font:500 1.6rem/1.1 var(--serif);margin:0 0 10px;color:var(--cobalt)}
+.lead3 p{font:400 15px/1.6 var(--sans);color:#2B3A45;margin:0}
+.about{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:44px;align-items:start;margin-top:10px}
+.about .prose p{font-size:1.06rem;line-height:1.62}
+.aboutcard{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:22px 24px}
+.ac-name{font:500 1.4rem/1.2 var(--serif);margin:0 0 10px}
+.aboutcard ul{list-style:none;margin:0 0 12px;padding:0;font:400 14px/1.45 var(--sans)}
+.aboutcard li{padding:7px 0;border-top:1px solid var(--faint)}
+.ac-ed{font:400 13.5px/1.5 var(--sans);color:var(--muted)}
+.ac-contact{font:400 14px/1.6 var(--sans);margin:0}
 /* methods */
 .assume{width:100%;border-collapse:collapse;font:400 14px/1.45 var(--sans);margin-top:16px}
 .assume th,.assume td{padding:9px 8px;border-bottom:1px solid var(--faint);text-align:left;vertical-align:top}
@@ -293,6 +317,10 @@ footer b{color:var(--ink);font-weight:500}
   .orgmap{grid-template-columns:1fr}
   .byear{grid-template-columns:1fr 1fr}
   .growth{grid-template-columns:1fr}
+  .careful{grid-template-columns:1fr}
+  .era{grid-template-columns:1fr;padding:24px 20px}.era ul{grid-column:1;grid-row:auto;margin-top:12px}
+  .lead3{grid-template-columns:1fr}.lead3 div+div{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
+  .about{grid-template-columns:1fr;gap:24px}
   .rhythm{grid-template-columns:1fr 1fr}.rhythm div+div{padding-left:0;border-left:0}.rhythm div{border-bottom:1px solid var(--rule);padding-right:14px}
   .orient td:first-child{width:auto}
   h3.sub{margin-top:44px}
@@ -325,8 +353,9 @@ body.brief section{padding:26px 0 6px;break-inside:auto}
 body.brief h3.sub{margin-top:30px;break-after:avoid}
 body.brief #team{break-before:page}
 body.brief .hero-top .lede{color:#2B3A45}
-body.brief .charge,body.brief .og,body.brief .loop,body.brief .rhythm > div,body.brief .orient tr,body.brief .growth > div,body.brief .cadence > div,body.brief .tl,body.brief .finder,body.brief .wf-box,body.brief .buffer,body.brief .team > div,body.brief .byear li{break-inside:avoid}
+body.brief .charge,body.brief .og,body.brief .loop,body.brief .rhythm > div,body.brief .orient tr,body.brief .growth > div,body.brief .cadence > div,body.brief .tl,body.brief .finder,body.brief .wf-box,body.brief .buffer,body.brief .team > div,body.brief .careful > div,body.brief .byear li{break-inside:avoid}
 body.brief .finder li{text-align:left}
+body.brief .era,body.brief .lead3 > div,body.brief .aboutcard{break-inside:avoid}
 .finder li span{text-align:left}
 body.brief .pdflink{display:block}
 .pdflink{display:none;margin:18px 0 0;padding:14px 18px;border:1.5px solid var(--cobalt);border-radius:8px;font:500 15px/1.45 var(--sans);color:var(--ink)}
@@ -337,6 +366,7 @@ body.brief .pdflink{display:block}
   section{padding-top:24px;break-inside:avoid-page}
   .lab{grid-template-columns:1fr 1fr}.wf-box{position:static}
   details.exp .exp-body{display:grid}
+  .era{background:#fff;color:var(--ink);border:1px solid var(--rule)}.era h3,.era li b{color:var(--ink)}.era p,.era li{color:#2B3A45}.era li{border-top-color:var(--rule)}
   .finder{background:#fff;color:var(--ink);border:1px solid var(--rule)}.finder p,.finder li{color:var(--ink)}.finder h3,.finder li b{color:var(--ink)}.finder li::before{color:var(--cobalt)}.finder li{border-top-color:var(--rule)}
 }
 </style>
@@ -352,6 +382,7 @@ body.brief .pdflink{display:block}
       <a href="#manage">Managing risk</a>
       <a href="#growth">Growth</a>
       <a href="#team">The team</a>
+      <a href="#about">About</a>
       <a href="#methods">Sources</a>
     </nav>
   </div>
@@ -381,7 +412,7 @@ body.brief .pdflink{display:block}
   <div class="pillars">
     <a class="pillar" href="#risks"><span class="pk">Protect</span><span class="pt">Know where the risks are, see them early and decide before they arrive.</span><span class="pl">Risks and how to manage them</span></a>
     <a class="pillar" href="#growth"><span class="pk">Fund</span><span class="pt">Find the growth and the efficiencies that pay for the President&rsquo;s and Provost&rsquo;s priorities.</span><span class="pl">Growth opportunities</span></a>
-    <a class="pillar" href="#team"><span class="pk">Build</span><span class="pt">Run the Office of Management and Budget on an agent-centered operating system, with people in every loop.</span><span class="pl">How I would run the team</span></a>
+    <a class="pillar" href="#team"><span class="pk">Build</span><span class="pt">Build a budget office that is elite at the whole function, on an agent-centered operating system introduced carefully, with people in every loop.</span><span class="pl">How I would run the team</span></a>
   </div>
   </div>
 </section>
@@ -538,7 +569,26 @@ body.brief .pdflink{display:block}
 <!-- TEAM -->
 <section id="team" aria-labelledby="h-team">
   <h2 id="h-team">How I would run the team</h2>
-  <p class="prose">The EVP has invited candidates to discuss a vision for the team, with two recent retirements opening the chance to rethink roles. Mine is an approach I call an agent-centered operating system. AI agents take on the repetitive, high-volume work of gathering, reconciling, monitoring and modeling, around the clock. People stay in every loop: they set the questions, judge what matters, own the relationships with the schools, and make and explain every decision. The office moves with far more speed and accuracy and achieves more, while carrying less risk.</p>
+  <p class="prose">The EVP has invited candidates to discuss a vision for the team, with two recent retirements opening the chance to rethink roles. Mine is an approach I call an agent-centered operating system. AI agents take on the repetitive, high-volume work of gathering, reconciling, monitoring and modeling, around the clock. People stay in every loop: they set the questions, judge what matters, own the relationships with the schools, and make and explain every decision. The office moves with far more speed and accuracy and achieves more, while carrying less risk. It has to be introduced carefully: guided by the full team, reviewed for risk and impact, built with University IT on the AI work Columbia already has underway, and with change management at the center.</p>
+
+  <div class="era">
+    <h3>A budget office built for a new era</h3>
+    <p>Columbia is an elite institution, and it deserves a budget office that is elite at the entire function, not only at closing each cycle on time. The measure is how well the office helps the University carry out its vision.</p>
+    <ul>
+      <li><b>Seeing risk early</b> and putting it in front of leaders before it arrives</li>
+      <li><b>Modeling choices</b> quickly and rigorously, so decisions rest on tested options</li>
+      <li><b>Partnering with the schools</b> as clients, with answers they can count on</li>
+      <li><b>Finding the money</b> for the President&rsquo;s and Provost&rsquo;s priorities</li>
+      <li><b>Explaining decisions</b> clearly, so they hold</li>
+    </ul>
+  </div>
+
+  <h3 class="sub">How I lead: challenge, inspire, support</h3>
+  <div class="lead3">
+    <div><h4>Challenge</h4><p>Aim the team at the highest-value work, not the easiest. Set ambitious goals together, for example turning any scenario request around within the week or finishing Current Estimates with fewer surprises, and hold the office to them.</p></div>
+    <div><h4>Inspire</h4><p>Connect every number to what it makes possible: the research it funds, the students it reaches, the program it launches. Make sure the team sees the difference its analysis makes in what the Provost, the EVP and the Trustees decide.</p></div>
+    <div><h4>Support</h4><p>Give people the tools, training, time and cover to do their best work. Take on the hard conversations myself, build a development plan with every person, and make sure the credit goes to the team.</p></div>
+  </div>
 
   <h3 class="sub">The office today, and how I would orient it</h3>
   <div class="orient-wrap">
@@ -598,6 +648,17 @@ body.brief .pdflink{display:block}
     </div>
   </div>
 
+  <h3 class="sub">Done carefully, with change management at the center</h3>
+  <p class="prose">The vision only works if the people who do the work shape it and trust it. My own lesson from Syracuse is that a decade of attempts to replace a reporting system failed when they were run as technology projects, and succeeded only when they were run as cultural change, one office at a time. This transition would be run the same way.</p>
+  <div class="careful">
+    <div><h4>Build on what Columbia already has</h4><p>Columbia AI, the University-wide initiative coordinated through the Data Science Institute with the Executive Vice President for Research, already aims to bring AI into research, teaching and administrative operations. CUIT licenses AI tools for faculty and staff and is piloting a hosted AI toolkit, and the Provost&rsquo;s Office has a generative AI policy. The office would work inside those platforms, contracts and policies, and contribute its lessons back, rather than starting anything on its own.</p></div>
+    <div><h4>Guided by the full team</h4><p>The team chooses the first workflows, designs how they run and decides when they are ready. Roles grow rather than disappear: time freed from consolidation and reconciliation goes to analysis, scenario work and partnership with the schools. Nothing changes for a school without its senior business officer in the conversation.</p></div>
+    <div><h4>Risk and impact reviewed first</h4><p>Each workflow gets a review before it starts: which data it touches and how that data is classified, security review with CUIT and Information Security, CUIMC rules wherever health data is near, accuracy tested against the manual process, a clear audit trail, a way to switch it off, and an early conversation with Internal Audit.</p></div>
+    <div><h4>Phased, with gates</h4><p>Listen and inventory first. Then one or two internal, low-risk workflows, such as consolidation checks and first-draft variance notes. Then school-facing work, shaped with the senior business officers. Each phase moves forward only when the team agrees it beats the old way on accuracy and service.</p></div>
+    <div><h4>Open about what the agents do</h4><p>Publish a plain-language account, for the schools and University leadership, of what each workflow does and does not do, what data it uses and who is accountable for its results. People should never have to guess how a number was produced.</p></div>
+    <div><h4>Training and support</h4><p>Build skills across the office through hands-on training and AI literacy programs, pair people as they learn, and measure adoption and confidence alongside speed and accuracy.</p></div>
+  </div>
+
   <h3 class="sub">The operating rhythm</h3>
   <div class="rhythm">
     <div><h4>Weekly</h4><p>Agents flag variances and indicator changes; the team triages them, and school partners follow up within the week.</p></div>
@@ -620,9 +681,34 @@ body.brief .pdflink{display:block}
 
   <h3 class="sub">The first year</h3>
   <div class="timeline">
-    <div class="tl"><div class="when">First 90 days</div><ul><li>Meet every member of the team, each senior business officer and the CUIMC CFO</li><li>Inventory the current models, tools and definitions</li><li>Agree with the Provost and EVP on the questions that matter most</li></ul></div>
-    <div class="tl"><div class="when">By day 180</div><ul><li>First integrated exposure model, built with the schools</li><li>First quarterly exposure review</li><li>Team roles settled and open positions filled</li><li>First two agent workflows live, measured against the manual process</li></ul></div>
-    <div class="tl"><div class="when">By day 365</div><ul><li>Long-range plan and capital plan run on shared scenarios</li><li>Common-cost allocation options to the Provost and EVP</li><li>Research funding finder pilot results</li><li>Agent-centered workflows across the full budget cycle</li></ul></div>
+    <div class="tl"><div class="when">First 90 days</div><ul><li>Meet every member of the team, each senior business officer and the CUIMC CFO</li><li>Inventory the current models, tools and definitions</li><li>Agree with the Provost and EVP on the questions that matter most</li><li>Agree on AI guardrails and a joint plan with CUIT, Information Security and Columbia AI</li></ul></div>
+    <div class="tl"><div class="when">By day 180</div><ul><li>First integrated exposure model, built with the schools</li><li>First quarterly exposure review</li><li>Team roles settled and open positions filled</li><li>First two team-chosen agent workflows live, measured against the manual process</li></ul></div>
+    <div class="tl"><div class="when">By day 365</div><ul><li>Long-range plan and capital plan run on shared scenarios</li><li>Common-cost allocation options to the Provost and EVP</li><li>Research funding finder pilot results</li><li>Agent-centered workflows across the budget cycle, phased in as the team and schools are ready</li></ul></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" aria-labelledby="h-about">
+  <h2 id="h-about">Why I built this, and the path behind it</h2>
+  <div class="about">
+    <div class="prose">
+      <p>Rather than only describe how I would approach this role, I built a working vision of it. Every figure is sourced and every assumption is visible, because the point is not my answer. It is the kind of shared, tested picture I would build with the team, the schools and the CUIMC finance leadership.</p>
+      <p>My path has not run only through central budget offices, and I see that as part of what I would bring: I have sat on every side of one. I spent my first eight years directly in finance, in audit at Ernst &amp; Young, as a fund controller, in NYU Stern&rsquo;s budget office, where I led the annual budget process and helped build the school&rsquo;s five- and ten-year plans, and in the Dean&rsquo;s Office of Columbia&rsquo;s College of Physicians &amp; Surgeons. I then led the decision support functions that serve budget offices, at NYU, CU Boulder and Syracuse, where I presented enrollment projections to the Chancellor and Board and advised senior leadership throughout COVID-19. Since 2018, as controller and CFO of Foundation Housing, I have lived with the results of every budget decision, growing the company from $500K to $50M in assets.</p>
+      <p>I lead by challenging, inspiring and supporting the people I work with, and I would hold this office to the same standard Columbia holds itself: elite at the whole function, in service of the University&rsquo;s vision.</p>
+    </div>
+    <aside class="aboutcard">
+      <p class="ac-name">Steve Vassallo</p>
+      <ul>
+        <li>Associate Budget Director, NYU Stern</li>
+        <li>Senior Manager, Budget and Financial Analysis, Columbia College of Physicians &amp; Surgeons</li>
+        <li>Founding Director, NYU Decision Support Group</li>
+        <li>Assistant Vice Chancellor, Data Analytics, CU Boulder</li>
+        <li>Assistant Vice President, Institutional Research, Syracuse</li>
+        <li>Co-Founder, CEO, Controller and CFO, Foundation Housing</li>
+      </ul>
+      <p class="ac-ed">M.P.A., NYU Wagner; doctoral study in Higher Education, NYU Steinhardt; B.S., Finance and Accounting, Syracuse</p>
+      <p class="ac-contact"><a href="mailto:steve.vassallo@foundationhousing.co">steve.vassallo@foundationhousing.co</a><br><a href="https://www.linkedin.com/in/steve-vassallo-1895247/">LinkedIn</a></p>
+    </aside>
   </div>
 </section>
 
@@ -651,13 +737,16 @@ body.brief .pdflink{display:block}
     <li><a href="https://universitypolicies.columbia.edu/node/676">Columbia University, Annual Operating Budget Policy</a>: Budget Year Calendar, Consolidated Operating Budget, Trustee approval in June, Current Estimates.</li>
     <li><a href="https://www.finance.columbia.edu/node/1048">Columbia Finance, &ldquo;Learn About the Budget Tool&rdquo;</a>: the Budget Tool in FinSys consolidates and approves budgets and is not intended for modeling.</li>
     <li><a href="https://www.finance.columbia.edu/sites/default/files/content/Organizational%20Charts/OMB.pdf">Columbia Finance, Office of Management and Budget organizational chart (December 2026)</a>: titles used in the team section.</li>
+    <li><a href="https://news.columbia.edu/node/7216">Columbia News, &ldquo;Introducing Columbia AI&rdquo; (2024)</a>: the University-wide AI initiative and its role in administrative operations.</li>
+    <li><a href="https://www.cuit.columbia.edu/content/chatgpt-education">CUIT, ChatGPT Education</a>, and <a href="https://etc.cuit.columbia.edu/news/aicop-introducing-chat-cuit-hosted-ai-toolkit">&ldquo;Introducing CHAT (CUIT Hosted AI Toolkit)&rdquo;</a>: licensed and hosted AI tools for the University.</li>
+    <li><a href="https://provost.columbia.edu/node/1973">Office of the Provost, Generative AI Policy</a>, and <a href="https://www.it.cuimc.columbia.edu/information-security/ai-and-generative-technology-use-cuimc">CUIMC IT, AI and Generative Technology Use</a>.</li>
     <li><a href="https://president.columbia.edu/news/our-financial-results-fy-2025">Office of the President, &ldquo;Our Financial Results for FY 2025&rdquo;</a>: risks named by University leadership.</li>
   </ol>
 </section>
 
 <footer>
   <p><b>Independent analysis from public sources by Steve Vassallo.</b> Not affiliated with or endorsed by Columbia University. Prepared in December 2026 as part of my candidacy for Vice President of Budget and Financial Planning. All figures should be validated with University data.</p>
-  <p>Designed and built with Claude Code. Steve Vassallo, Manlius, NY, 315-430-3823, steve.vassallo@foundationhousing.co, <a href="https://www.linkedin.com/in/steve-vassallo-1895247/">LinkedIn</a>.</p>
+  <p>Designed and built with Claude Code. Steve Vassallo, Manlius, NY, steve.vassallo@foundationhousing.co, <a href="https://www.linkedin.com/in/steve-vassallo-1895247/">LinkedIn</a>.</p>
 </footer>
 </div>
 </main>
