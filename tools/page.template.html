@@ -1400,7 +1400,7 @@ function drawWaterfall(imp,result){
   EXPO.forEach(e=>rows.push({t:e.name,v:-imp[e.k],kind:"delta",hex:e.hex}));
   rows.push({t:"Scenario result",v:result,kind:"result"});
   const vals=[0,BASE.surplus,result]; let run=BASE.surplus; rows.slice(1,-1).forEach(r=>{run+=r.v;vals.push(run);});
-  const lo=Math.min(0,...vals)-10, hi=Math.max(280,...vals)+10;
+  const mn=Math.min(...vals), lo=mn<0?mn-10:0, hi=Math.max(280,...vals)+10;
   const W=Math.max(300,Math.round(svg.getBoundingClientRect().width)||560);
   const L=4,R=W-84,x=v=>L+(v-lo)/(hi-lo)*(R-L),rowH=56,top=6;
   let acc=BASE.surplus;
@@ -1416,7 +1416,7 @@ function drawWaterfall(imp,result){
     const label=r.kind==="delta"?(Math.abs(r.v)<0.5?"$0M":(r.v>0?"+":"−")+"$"+Math.abs(Math.round(r.v))+"M"):money(r.v);
     el("text",{x:W-2,y:yy+41,"text-anchor":"end","font-family":F,"font-size":15,"font-weight":r.kind==="delta"?400:600,fill:r.kind==="result"&&r.v<0?"#A33B2C":"#0F1D28"},svg,label);
   });
-  const zx=x(0); el("line",{x1:zx,x2:zx,y1:top+20,y2:top+rows.length*rowH,stroke:"#0F1D28","stroke-width":1},svg);
+  const zx=x(0); if(mn<0) rows.forEach((r,i)=>{const yy=top+i*rowH; el("line",{x1:zx,x2:zx,y1:yy+21,y2:yy+49,stroke:"#0F1D28","stroke-width":1},svg);});
   svg.setAttribute("viewBox",`0 0 ${W} ${top+rows.length*rowH}`);
 }
 function drawTable(){
@@ -1439,8 +1439,8 @@ function drawTornado(){
     el("rect",{x:x(d.lo),y:y+21,width:Math.max(2,x(d.hi)-x(d.lo)),height:14,rx:3,fill:(d.lo<0&&d.hi>=0)?"#E3A397":"#9DB9E2"},svg);
     el("text",{x:x(d.lo)-4,y:y+33,"text-anchor":"end","font-family":F,"font-size":13,fill:"#4F5F6B"},svg,money(d.lo));
     el("text",{x:x(d.hi)+4,y:y+33,"font-family":F,"font-size":13,fill:"#4F5F6B"},svg,money(d.hi));});
-  const bx=x(base); el("line",{x1:bx,x2:bx,y1:0,y2:items.length*rowH+4,stroke:"#0F1D28","stroke-width":1.5,"stroke-dasharray":"3 3"},svg);
-  if(lo-pad<0&&hi+pad>0){const zx=x(0);el("line",{x1:zx,x2:zx,y1:0,y2:items.length*rowH+4,stroke:"#A33B2C","stroke-width":1},svg);}
+  const bx=x(base); items.forEach((d,i)=>{const y=i*rowH+4; el("line",{x1:bx,x2:bx,y1:y+18,y2:y+38,stroke:"#0F1D28","stroke-width":1.5},svg);});
+  if(lo-pad<0&&hi+pad>0){const zx=x(0);items.forEach((d,i)=>{const y=i*rowH+4; el("line",{x1:zx,x2:zx,y1:y+18,y2:y+38,stroke:"#A33B2C","stroke-width":1,"stroke-dasharray":"2 2"},svg);});}
   svg.setAttribute("viewBox",`0 0 ${W} ${items.length*rowH+8}`);
   const rev=items.filter(d=>d.lo<0&&d.hi>=0).map(d=>d.label.toLowerCase());
   flip.textContent = rev.length ? `Reverses the sign of the result on its own: ${rev.join("; ")}. Those are the assumptions to test with Columbia data first.`
