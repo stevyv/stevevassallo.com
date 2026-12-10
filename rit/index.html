@@ -26,18 +26,18 @@
    LAYOUT one reading column for the argument; full width for charts and the model; rail on laptops, contents panel on phones */
 :root{
   color-scheme:light;
-  --paper:#FFFFFF; --panel:#F5F4F2; --ink:#161514; --body:#2D2B29; --muted:#5C5955; --rule:#DAD7D2; --faint:#ECEAE6;
+  --paper:#FFFFFF; --panel:#F5F4F2; --ink:#161514; --body:#2D2B29; --muted:#4E4B47; --rule:#DAD7D2; --faint:#ECEAE6;
   --dark:#161514; --glow:#4A2408; --ondark:#E9E4DE; --ondark2:#CFC9C2;
   --accent:#F76902; --accent-on-dark:#FFB27A; --accent-ink:#A84500; --tint:#FDE3CF;
   --research:#2F5EA8; --grad:#6E55A3; --intl:#23818E; --ai:#A0467A; --ntid:#8A5F00;
   --up:#2F7D5B; --deficit:#A33B2C; --amber:#8F5A00;
   --serif:'Newsreader',Georgia,serif; --display:'Inter Tight','Helvetica Neue',Arial,sans-serif; --sans:'IBM Plex Sans',system-ui,sans-serif;
-  --gut:clamp(18px,4vw,56px); --ease:cubic-bezier(.22,.8,.24,1); --col:44rem;
+  --gut:clamp(18px,4vw,56px); --ease:cubic-bezier(.22,.8,.24,1); --col:48rem;
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
 html,body{overflow-x:clip}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 20px/1.62 var(--serif);font-optical-sizing:auto;text-rendering:optimizeLegibility}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 21px/1.62 var(--serif);font-optical-sizing:auto;text-rendering:optimizeLegibility}
 ::selection{background:var(--tint);color:var(--ink)}
 a{color:var(--ink);text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
 a:hover{color:var(--accent-ink)}
@@ -84,7 +84,7 @@ p{margin:0 0 16px}
 /* ---------- opening: Trust. Plan. Serve. ---------- */
 .open{position:relative;background:radial-gradient(90% 80% at 88% 0%,var(--glow) 0%,rgba(74,36,8,0) 62%),var(--dark);color:#fff;padding:108px var(--gut) 44px;min-height:min(100svh,1000px);display:flex;flex-direction:column}
 .open-in{max-width:1320px;width:100%;margin:0 auto;flex:1;display:flex;flex-direction:column;justify-content:center}
-.kick{font:400 19px/1.45 var(--sans);color:var(--accent-on-dark);margin:0 0 clamp(20px,3vh,36px);max-width:56ch;padding-bottom:12px;border-bottom:3px solid var(--accent);width:fit-content}
+.kick{font:400 20px/1.45 var(--sans);color:var(--accent-on-dark);margin:0 0 clamp(20px,3vh,36px);max-width:56ch;padding-bottom:12px;border-bottom:3px solid var(--accent);width:fit-content}
 .doors{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.18)}
 .door{border-bottom:1px solid rgba(255,255,255,.18)}
 .door a{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:12px 48px;align-items:center;padding:clamp(6px,1.1vh,14px) 0;color:inherit;text-decoration:none}
@@ -96,14 +96,14 @@ p{margin:0 0 16px}
 @keyframes wrise{from{transform:translateY(105%)}to{transform:none}}
 @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 .door a:hover .word span,.door a:focus-visible .word span{color:var(--accent);transform:translateX(.06em)}
-.dsc{display:flex;flex-direction:column;gap:10px;font:400 clamp(19px,1.55vw,22px)/1.45 var(--serif);color:var(--ondark);max-width:38ch}
-.go{font:500 16px/1.4 var(--sans);color:var(--accent-on-dark);display:block}
+.dsc{display:flex;flex-direction:column;gap:10px;font:400 clamp(20px,1.65vw,24px)/1.45 var(--serif);color:var(--ondark);max-width:38ch}
+.go{font:500 17px/1.4 var(--sans);color:var(--accent-on-dark);display:block}
 .go i{font-style:normal;display:inline-block;margin-left:6px;transition:transform .3s var(--ease)}
 .door a:hover .go i{transform:translateX(6px)}
 .open-foot{padding-top:clamp(32px,5vh,64px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px 48px;align-items:start;animation:rise 1.1s .5s var(--ease) both}
-.lede{font:400 clamp(20px,1.65vw,23px)/1.55 var(--serif);color:#F2EEEA;max-width:52ch;margin:0}
-.cred{font:400 17px/1.6 var(--sans);color:var(--ondark2);margin:0;border-left:3px solid var(--accent);padding-left:20px}
-.indep{font:400 15.5px/1.55 var(--sans);color:var(--ondark2);margin:16px 0 0}
+.lede{font:400 clamp(21px,1.75vw,25px)/1.55 var(--serif);color:#F2EEEA;max-width:52ch;margin:0}
+.cred{font:400 19.5px/1.6 var(--sans);color:var(--ondark2);margin:0;border-left:3px solid var(--accent);padding-left:20px}
+.indep{font:400 16.5px/1.55 var(--sans);color:var(--ondark2);margin:16px 0 0}
 .open-foot .indep{border-left:3px solid transparent;padding-left:20px}
 
 /* ---------- shell and rail ---------- */
@@ -114,60 +114,61 @@ p{margin:0 0 16px}
   .rail{display:block}
   .here{visibility:hidden}
 }
-.rail nav{position:sticky;top:100px;padding:56px 0 40px;font:400 15.5px/1.35 var(--sans);max-height:calc(100vh - 110px);overflow:auto;scrollbar-width:none}
+.rail nav{position:sticky;top:100px;padding:56px 0 40px;font:400 16.5px/1.35 var(--sans);max-height:calc(100vh - 110px);overflow:auto;scrollbar-width:none}
 .rail ol{list-style:none;margin:0;padding:0}
 .rail a{display:flex;align-items:baseline;padding:8px 0 8px 14px;border-left:2px solid var(--faint);color:var(--muted);text-decoration:none;transition:color .35s,border-color .35s}
 .rail a b{flex:none;width:22px;font-weight:600;color:var(--ink)}
 .rail a:hover{color:var(--ink)}
 .rail a.on{color:var(--ink);border-left-color:var(--accent);font-weight:500}
+.rail a:focus-visible{outline-offset:-3px}
 
 /* ---------- sections ---------- */
 main{padding-bottom:40px}
 .sec{padding:clamp(72px,8vw,112px) 0 0}
 .col{max-width:var(--col)}
-.eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0 0 18px;font:600 16px/1 var(--sans);color:var(--accent-ink)}
+.eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0 0 18px;font:600 17px/1 var(--sans);color:var(--accent-ink)}
 .eyebrow b{display:inline-grid;place-items:center;height:32px;min-width:32px;padding:0 11px;border-radius:999px;background:var(--dark);color:#fff;font-weight:600}
 h2{font:600 clamp(2.3rem,4.2vw,3.5rem)/1.05 var(--display);letter-spacing:-.035em;max-width:22ch;margin:0 0 24px}
 h3{font:600 clamp(1.55rem,2.3vw,2rem)/1.15 var(--display);letter-spacing:-.025em;margin:clamp(52px,6vw,80px) 0 18px;max-width:32ch}
 h4{font:600 1.3rem/1.25 var(--display);letter-spacing:-.018em}
-.lead{font:400 clamp(1.4rem,2vw,1.7rem)/1.42 var(--serif);color:var(--ink);margin:0 0 22px}
+.lead{font:400 clamp(1.5rem,2.15vw,1.85rem)/1.42 var(--serif);color:var(--ink);margin:0 0 22px}
 .col p{color:var(--body)}
-.note{font:400 16px/1.55 var(--sans);color:var(--muted)}
-.src{font:400 15px/1.5 var(--sans);color:var(--muted);margin:12px 0 0}
+.note{font:400 19.5px/1.55 var(--sans);color:var(--muted)}
+.src{font:400 17.5px/1.5 var(--sans);color:var(--muted);margin:12px 0 0}
 .chap-head{margin-top:clamp(72px,9vw,120px);background:var(--dark);color:#fff;border-radius:24px;padding:clamp(28px,4vw,52px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px 48px;align-items:end;position:relative;overflow:hidden}
 .chap-head::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 100% at 100% 0%,var(--glow) 0%,rgba(74,36,8,0) 70%);pointer-events:none}
 .chap-head>*{position:relative}
 .chap-head .eyebrow{color:var(--accent-on-dark)}
 .chap-head .eyebrow b{background:var(--accent);color:var(--ink)}
 .chap-head h2{color:#fff;margin:0;font-size:clamp(2.6rem,5vw,4.4rem);line-height:.98;letter-spacing:-.045em}
-.chap-head p{font:400 clamp(19px,1.6vw,22px)/1.5 var(--serif);color:var(--ondark);margin:0}
-.chap-head small{display:block;font:500 15.5px/1.4 var(--sans);color:var(--accent-on-dark);margin-top:12px}
+.chap-head p{font:400 clamp(20px,1.7vw,24px)/1.5 var(--serif);color:var(--ondark);margin:0}
+.chap-head small{display:block;font:500 17px/1.4 var(--sans);color:var(--accent-on-dark);margin-top:12px}
 
 /* key figures */
 .kfig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;margin-top:32px;border-top:2px solid var(--ink)}
 .kfig div{padding:16px 0 18px;border-bottom:1px solid var(--rule)}
 .kfig b{display:block;font:500 clamp(2rem,3.2vw,2.7rem)/1 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
 .kfig b small{font:500 .45em/1 var(--sans);letter-spacing:0;color:var(--muted);margin-left:6px}
-.kfig span{display:block;font:400 15.5px/1.45 var(--sans);color:var(--muted);margin-top:8px}
-.period{font:400 15.5px/1.4 var(--sans);color:var(--muted);margin:14px 0 0}
+.kfig span{display:block;font:400 19px/1.45 var(--sans);color:var(--muted);margin-top:8px}
+.period{font:400 17.5px/1.45 var(--sans);color:var(--muted);margin:14px 0 0}
 
 /* charts */
 figure.chart{margin:56px 0 0;padding:0}
 figure.chart h3{margin:0 0 6px}
-figure.chart .sub{font:400 16.5px/1.5 var(--sans);color:var(--muted);margin:0 0 14px;max-width:62ch}
-.legend{display:flex;flex-wrap:wrap;gap:8px 20px;font:400 15px/1.3 var(--sans);color:var(--muted);margin:0 0 8px}
+figure.chart .sub{font:400 19.5px/1.5 var(--sans);color:var(--muted);margin:0 0 14px;max-width:62ch}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;font:400 17.5px/1.3 var(--sans);color:var(--muted);margin:0 0 8px}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;vertical-align:-1px}
 .cv{width:100%}
 .cv svg{width:100%;height:auto;display:block}
 .cv svg text{font-family:var(--sans)}
-figure.chart figcaption{font:400 15px/1.5 var(--sans);color:var(--muted);margin-top:10px;max-width:70ch}
-details.data{margin-top:10px;font:400 15px/1.5 var(--sans)}
+figure.chart figcaption{font:400 17.5px/1.5 var(--sans);color:var(--muted);margin-top:10px;max-width:70ch}
+details.data{margin-top:10px;font:400 17.5px/1.5 var(--sans)}
 details.data summary{cursor:pointer;color:var(--ink);font-weight:500;width:fit-content}
 details.data summary:hover{color:var(--accent-ink)}
 .tblwrap{overflow-x:auto}
-table.figs{width:100%;border-collapse:collapse;font:400 16px/1.45 var(--sans);margin-top:8px}
+table.figs{width:100%;border-collapse:collapse;font:400 18.5px/1.45 var(--sans);margin-top:8px}
 table.figs th,table.figs td{padding:10px 14px 10px 0;border-bottom:1px solid var(--faint);text-align:left;vertical-align:top}
-table.figs th{font-weight:600;color:var(--muted);font-size:15px;border-bottom:1px solid var(--ink)}
+table.figs th{font-weight:600;color:var(--muted);font-size:17px;border-bottom:1px solid var(--ink)}
 table.figs td.v,table.figs th.v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 table.figs td.v{font-weight:600}
 table.figs td.t i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:9px}
@@ -175,33 +176,33 @@ table.figs td.t i{display:inline-block;width:10px;height:10px;border-radius:50%;
 /* questions */
 .qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
 .q{border:1px solid var(--rule);border-top:4px solid var(--accent);border-radius:6px 6px 18px 18px;padding:22px 22px 20px;display:flex;flex-direction:column}
-.q .n{font:600 15px/1 var(--sans);color:var(--accent-ink);margin:0 0 12px}
+.q .n{font:600 17px/1 var(--sans);color:var(--accent-ink);margin:0 0 12px}
 .q h4{margin:0 0 10px}
-.q p{font:400 16.5px/1.55 var(--sans);color:var(--body);margin:0 0 12px}
-.q p.ask{font:400 18px/1.5 var(--serif);color:var(--ink);margin:auto 0 0;padding-top:12px;border-top:1px solid var(--faint)}
+.q p{font:400 19.5px/1.55 var(--sans);color:var(--body);margin:0 0 12px}
+.q p.ask{font:400 21.5px/1.45 var(--serif);color:var(--ink);margin:auto 0 0;padding-top:12px;border-top:1px solid var(--faint)}
 
 /* exposures */
-.threats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.threats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}
 .threat{border:1px solid var(--rule);border-top:4px solid var(--c);border-radius:6px 6px 18px 18px;padding:22px 22px 18px;background:var(--paper);display:flex;flex-direction:column}
-.threat .tag{display:flex;align-items:center;gap:9px;font:600 16px/1.25 var(--sans);color:var(--ink)}
+.threat .tag{display:flex;align-items:center;gap:9px;font:600 19px/1.25 var(--sans);color:var(--ink)}
 .threat .tag i{flex:none;width:12px;height:12px;border-radius:50%;background:var(--c)}
 .threat .big{font:500 clamp(2rem,2.8vw,2.5rem)/1 var(--display);letter-spacing:-.04em;margin:16px 0 6px;font-variant-numeric:tabular-nums;color:var(--ink)}
-.threat .big small{display:block;font:400 15px/1.45 var(--sans);letter-spacing:0;color:var(--muted);margin-top:8px}
-.threat p{font:400 17px/1.55 var(--serif);color:var(--body);margin:10px 0 0}
-.threat ul{margin:10px 0 0;padding-left:18px;font:400 15.5px/1.5 var(--sans);color:var(--body)}
+.threat .big small{display:block;font:400 18.5px/1.45 var(--sans);letter-spacing:0;color:var(--muted);margin-top:8px}
+.threat p{font:400 20.5px/1.55 var(--serif);color:var(--body);margin:10px 0 0}
+.threat ul{margin:10px 0 0;padding-left:20px;font:400 19px/1.5 var(--sans);color:var(--body)}
 .threat li+li{margin-top:6px}
-.threat h5{font:600 14.5px/1.2 var(--sans);color:var(--muted);margin:16px 0 4px;padding-top:14px;border-top:1px solid var(--faint)}
-.threat .watch{font:400 16px/1.5 var(--sans);color:var(--ink);margin:0}
+.threat h5{font:600 16.5px/1.2 var(--sans);color:var(--muted);margin:16px 0 4px;padding-top:14px;border-top:1px solid var(--faint)}
+.threat .watch{font:400 19.5px/1.5 var(--sans);color:var(--ink);margin:0}
 .threat .tail{margin-top:auto}
 .prog{margin:12px 0 0;display:grid;gap:6px}
-.prog div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;font:400 14.5px/1.3 var(--sans);color:var(--body)}
+.prog div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;font:400 17px/1.3 var(--sans);color:var(--body)}
 .prog div span:last-child{font-variant-numeric:tabular-nums;color:var(--muted)}
 .prog div i{grid-column:1/-1;display:block;height:6px;border-radius:3px;background:var(--faint);position:relative;overflow:hidden}
 .prog div i b{position:absolute;left:0;top:0;bottom:0;border-radius:3px}
 
 /* risk table */
 .risk{margin-top:8px}
-.role-chip{display:inline-block;font:600 13.5px/1 var(--sans);padding:6px 8px;border-radius:5px;white-space:nowrap}
+.role-chip{display:inline-block;font:600 15.5px/1 var(--sans);padding:6px 8px;border-radius:5px;white-space:nowrap}
 .role-chip.own{background:var(--tint);color:#7A3300}
 .role-chip.part{background:#EAF1F8;color:#1F4E96}
 .role-chip.all{background:var(--faint);color:var(--body)}
@@ -210,21 +211,21 @@ table.figs td.t i{display:inline-block;width:10px;height:10px;border-radius:50%;
 .base{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:8px 0 0}
 .base div{border-top:2px solid var(--ink);padding-top:10px}
 .base b{display:block;font:500 clamp(1.8rem,2.8vw,2.4rem)/1 var(--display);letter-spacing:-.035em;font-variant-numeric:tabular-nums}
-.base span{display:block;font:400 15px/1.4 var(--sans);color:var(--muted);margin-top:8px}
+.base span{display:block;font:400 18px/1.4 var(--sans);color:var(--muted);margin-top:8px}
 .presets{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 4px}
-.chip{font:500 15.5px/1 var(--sans);padding:11px 16px;border-radius:999px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);cursor:pointer;transition:background .25s,border-color .25s,color .25s}
+.chip{font:500 17px/1 var(--sans);padding:11px 16px;border-radius:999px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);cursor:pointer;transition:background .25s,border-color .25s,color .25s}
 .chip:hover{border-color:var(--ink)}
 .chip[aria-pressed="true"]{background:var(--dark);border-color:var(--dark);color:#fff}
 .chip.ghost{border-style:dashed}
 .lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;margin-top:20px;align-items:start}
 .ctl{padding:16px 0;border-bottom:1px solid var(--rule)}
-.ctl label{display:flex;justify-content:space-between;gap:12px;font:500 17px/1.35 var(--sans)}
-.ctl output{font:600 17px/1.35 var(--sans);font-variant-numeric:tabular-nums;white-space:nowrap}
-.ctl .why{font:400 15.5px/1.5 var(--sans);color:var(--muted);margin:5px 0 8px}
+.ctl label{display:flex;justify-content:space-between;gap:12px;font:500 19.5px/1.35 var(--sans)}
+.ctl output{font:600 19.5px/1.35 var(--sans);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ctl .why{font:400 18px/1.5 var(--sans);color:var(--muted);margin:5px 0 8px}
 .ctl .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:9px;vertical-align:1px}
 .ctl.assume label{color:var(--body);font-weight:400}
 .ctl.assume label::after{content:none}
-.ctl-group{font:600 15px/1.2 var(--sans);color:var(--accent-ink);margin:22px 0 0;padding:0 0 10px;border-bottom:1px solid var(--ink)}
+.ctl-group{font:600 17px/1.2 var(--sans);color:var(--accent-ink);margin:22px 0 0;padding:0 0 10px;border-bottom:1px solid var(--ink)}
 .ctl-group:first-child{margin-top:0}
 input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:36px;margin:4px 0 0;background:transparent;cursor:pointer}
 input[type=range]::-webkit-slider-runnable-track{height:4px;background:var(--rule);border-radius:2px}
@@ -237,67 +238,122 @@ input[type=range]:focus-visible{outline-offset:0}
 .wf-box{position:sticky;top:92px;background:var(--panel);border-radius:18px;padding:22px 24px 18px}
 .res{border-top:2px solid var(--ink);padding-top:8px;margin-bottom:6px}
 .res b{display:block;font:500 clamp(2.4rem,3.6vw,3.2rem)/1 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums;transition:color .3s}
-.res span{display:block;font:400 15px/1.35 var(--sans);color:var(--muted);margin-top:6px}
-.read{font:600 17px/1.45 var(--sans);margin:10px 0 0;display:flex;align-items:center;gap:10px}
+.res span{display:block;font:400 17.5px/1.4 var(--sans);color:var(--muted);margin-top:6px}
+.read{font:600 19.5px/1.45 var(--sans);margin:10px 0 0;display:flex;align-items:center;gap:10px}
 .read i{flex:none;width:12px;height:12px;border-radius:50%;background:currentColor}
 .ok{color:var(--up)}.warn{color:var(--amber)}.bad{color:var(--deficit)}
 #wfSvg{width:100%;height:auto;display:block;margin-top:14px}
 #wfSvg text{font-family:var(--sans);paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round}
-.limits{font:400 15.5px/1.55 var(--sans);color:var(--muted);margin:14px 0 0;border-top:1px solid var(--rule);padding-top:12px}
-.method{margin-top:28px;max-width:var(--col);font:400 16px/1.6 var(--sans);color:var(--muted);border-left:3px solid var(--accent);padding-left:18px}
+.limits{font:400 18px/1.55 var(--sans);color:var(--muted);margin:14px 0 0;border-top:1px solid var(--rule);padding-top:12px}
+.method{margin-top:28px;max-width:var(--col);font:400 19px/1.6 var(--sans);color:var(--muted);border-left:3px solid var(--accent);padding-left:18px}
 .method b{color:var(--ink)}
 .static-note{display:none}
 
 /* role */
 .three{margin-top:8px}
 .pillar{padding-top:clamp(60px,7vw,96px);scroll-margin-top:84px}
-.pillar .k{font:600 15.5px/1 var(--sans);color:var(--accent-ink);margin:0 0 12px;display:flex;align-items:center;gap:10px}
+.pillar .k{font:600 17px/1 var(--sans);color:var(--accent-ink);margin:0 0 12px;display:flex;align-items:center;gap:10px}
 .pillar .k::before{content:"";width:28px;height:3px;background:var(--accent);border-radius:2px}
 .pillar h3{margin:0 0 6px;font-size:clamp(1.9rem,3vw,2.6rem);letter-spacing:-.03em;max-width:24ch}
 .moves{list-style:none;margin:22px 0 0;padding:0;border-top:2px solid var(--ink);counter-reset:m;max-width:52rem}
-.moves li{counter-increment:m;display:grid;grid-template-columns:44px minmax(0,1fr);padding:18px 0;border-bottom:1px solid var(--rule);font:400 19px/1.6 var(--serif);color:var(--body)}
+.moves li{counter-increment:m;display:grid;grid-template-columns:44px minmax(0,1fr);padding:18px 0;border-bottom:1px solid var(--rule);font:400 21.5px/1.6 var(--serif);color:var(--body)}
 .moves li::before{content:counter(m);font:500 1rem/1.9 var(--sans);color:var(--accent-ink)}
-.moves li b{font:600 1.08rem/1.4 var(--display);letter-spacing:-.01em;color:var(--ink)}
+.moves li b{font:600 1.12rem/1.4 var(--display);letter-spacing:-.01em;color:var(--ink)}
 .moves ul{margin:6px 0 0;padding-left:20px}
-.moves ul li{display:list-item;padding:2px 0;border:0;font-size:18px}
+.moves ul li{display:list-item;padding:2px 0;border:0;font-size:20.5px}
 .moves ul li::before{content:none}
 .moves ul li{counter-increment:none}
 .proof{margin-top:28px;display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:8px 28px;padding:22px 26px;background:var(--panel);border-left:3px solid var(--accent);border-radius:4px 16px 16px 4px;max-width:52rem}
-.proof h4{font:600 15px/1.6 var(--sans);color:var(--accent-ink)}
-.proof p{font:400 17.5px/1.62 var(--sans);color:var(--body);margin:0}
+.proof h4{font:600 16.5px/1.6 var(--sans);color:var(--accent-ink)}
+.proof p{font:400 20.5px/1.62 var(--sans);color:var(--body);margin:0}
 .boxes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:clamp(60px,7vw,96px)}
 .box{border-radius:20px;padding:clamp(22px,3vw,32px);background:var(--panel)}
 .box.dk{background:var(--dark);color:#fff}
-.box .k{font:600 15px/1.3 var(--sans);color:var(--accent-ink);margin:0 0 10px}
+.box .k{font:600 16.5px/1.3 var(--sans);color:var(--accent-ink);margin:0 0 10px}
 .box.dk .k{color:var(--accent-on-dark)}
 .box h3{margin:0 0 12px;font-size:clamp(1.4rem,2vw,1.7rem)}
-.box p{font:400 18px/1.6 var(--serif);color:var(--body);margin:0}
+.box p{font:400 21px/1.6 var(--serif);color:var(--body);margin:0}
 .box.dk p{color:var(--ondark)}
 .timeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
 .tl{padding:22px 22px 6px 0}
 .tl+.tl{padding-left:22px;border-left:1px solid var(--rule)}
 .tl .when{font:600 clamp(1.5rem,2.2vw,1.9rem)/1 var(--display);letter-spacing:-.03em;margin-bottom:12px}
 .tl .when::before{content:"";display:block;width:28px;height:3px;background:var(--accent);border-radius:2px;margin-bottom:14px}
-.tl p{font:400 17px/1.55 var(--sans);color:var(--body);margin:0}
+.tl p{font:400 19.5px/1.55 var(--sans);color:var(--body);margin:0}
 .kpis{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.kpis li{background:var(--panel);border-radius:14px;padding:16px 18px;font:500 16.5px/1.35 var(--sans);color:var(--ink);display:flex;gap:10px;align-items:flex-start}
+.kpis li{background:var(--panel);border-radius:14px;padding:18px 20px;font:500 19px/1.35 var(--sans);color:var(--ink);display:flex;gap:10px;align-items:flex-start}
 .kpis li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-top:7px}
 
+
+/* ai, rit and the role */
+.beliefs{margin-top:36px;background:var(--dark);color:#fff;border-radius:24px;padding:clamp(26px,4vw,52px);position:relative;overflow:hidden}
+.beliefs::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 90% at 100% 0%,var(--glow) 0%,rgba(74,36,8,0) 70%);pointer-events:none}
+.beliefs>*{position:relative}
+.beliefs .k{font:600 17px/1.3 var(--sans);color:var(--accent-on-dark);margin:0 0 6px}
+.beliefs h3{color:#fff;margin:0 0 clamp(22px,3vw,34px);max-width:26ch}
+.bgrid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,4vw,56px);counter-reset:b}
+.bgrid li{counter-increment:b;padding:22px 0 24px;border-top:1px solid rgba(255,255,255,.18)}
+.bgrid li::before{content:"0" counter(b);display:block;font:600 16px/1 var(--sans);color:var(--accent);margin-bottom:12px;letter-spacing:.04em}
+.bgrid b{display:block;font:600 clamp(1.4rem,2.1vw,1.75rem)/1.18 var(--display);letter-spacing:-.025em;color:#fff;margin-bottom:10px}
+.bgrid p{font:400 20.5px/1.6 var(--serif);color:var(--ondark);margin:0}
+.bgrid q{color:#fff;font-style:italic}
+.bgrid .cite{color:var(--accent-on-dark)}
+.aistat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;margin-top:8px;border-top:2px solid var(--ink)}
+.aistat div{padding:18px 0 20px;border-bottom:1px solid var(--rule)}
+.aistat b{display:block;font:500 clamp(2.2rem,3.6vw,3rem)/1 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.aistat div>span{display:block;font:400 19px/1.45 var(--sans);color:var(--muted);margin-top:10px}
+.ritl{list-style:none;margin:28px 0 0;padding:0;max-width:56rem}
+.ritl li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 48px;position:relative;padding:0 0 26px}
+.ritl li::before{content:"";position:absolute;left:173px;top:12px;bottom:-12px;width:2px;background:var(--rule)}
+.ritl li:last-child::before{display:none}
+.ritl .d{font:600 18px/1.5 var(--sans);color:var(--accent-ink);text-align:right}
+.ritl .t{position:relative;font:400 20.5px/1.55 var(--serif);color:var(--body)}
+.ritl .t::before{content:"";position:absolute;left:-31px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+.ritl .t b{font:600 1.1rem/1.4 var(--display);letter-spacing:-.01em;color:var(--ink)}
+.ritl li.now .t::before{background:var(--accent)}
+.asks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.ask-c{border:1px solid var(--rule);border-top:4px solid var(--accent);border-radius:6px 6px 18px 18px;padding:24px 24px 22px;display:flex;flex-direction:column}
+.ask-c h4{margin:0 0 12px;font-size:1.4rem}
+.ask-c p{font:400 19.5px/1.55 var(--sans);color:var(--body);margin:0}
+.ask-c .ai-fit{margin-top:auto;padding-top:14px;border-top:1px solid var(--faint);font:400 20.5px/1.5 var(--serif);color:var(--ink)}
+.ask-c .ai-fit::before{content:"Where AI fits";display:block;font:600 16.5px/1.2 var(--sans);color:var(--accent-ink);margin-bottom:6px}
+.ask-c p+.ai-fit{margin-top:16px}
+.humble{margin-top:36px;max-width:var(--col);font:500 clamp(1.3rem,1.9vw,1.55rem)/1.5 var(--serif);color:var(--ink);padding:4px 0 4px 22px;border-left:3px solid var(--accent)}
+
 /* about */
-.about-p{font:400 19.5px/1.65 var(--serif);color:var(--body);max-width:var(--col)}
-.contact{font:500 16.5px/1.7 var(--sans);margin:22px 0 0;padding-top:16px;border-top:1px solid var(--rule);max-width:var(--col)}
-.contact span{color:var(--muted);margin:0 8px}
+.reports{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:30px 0 40px}
+.reports div{border-radius:20px;padding:26px 26px 24px;background:var(--dark);color:#fff;position:relative;overflow:hidden}
+.reports div::before{content:"";position:absolute;inset:0;background:radial-gradient(80% 90% at 100% 0%,var(--glow) 0%,rgba(74,36,8,0) 72%);pointer-events:none}
+.reports div>*{position:relative}
+.reports small{display:block;font:600 16px/1.3 var(--sans);color:var(--accent-on-dark);margin-bottom:12px}
+.reports b{display:block;font:600 clamp(1.35rem,2vw,1.65rem)/1.2 var(--display);letter-spacing:-.02em}
+.reports span{display:block;font:400 18.5px/1.55 var(--sans);color:var(--ondark2);margin-top:12px}
+.about{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(32px,4vw,56px);align-items:start}
+.evid{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.evid li{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:6px 28px;padding:20px 0;border-bottom:1px solid var(--rule)}
+.evid b{font:600 1.15rem/1.35 var(--display);letter-spacing:-.012em;color:var(--ink)}
+.evid b::before{content:"";display:block;width:28px;height:3px;background:var(--accent);border-radius:2px;margin:6px 0 12px}
+.evid span{font:400 20.5px/1.6 var(--serif);color:var(--body)}
+.aboutcard{background:var(--panel);border-radius:20px;padding:30px;position:sticky;top:96px}
+.ac-name{font:600 1.9rem/1.1 var(--display);letter-spacing:-.03em;margin:0 0 4px}
+.ac-sub{font:500 17.5px/1.4 var(--sans);color:var(--accent-ink);margin:0 0 18px}
+.aboutcard ul{list-style:none;margin:0 0 18px;padding:0;font:400 18px/1.45 var(--sans);color:var(--ink)}
+.aboutcard li{padding:11px 0;border-top:1px solid var(--rule)}
+.aboutcard li small{display:block;font-size:16.5px;color:var(--muted);margin-top:2px}
+.ac-h{font:600 16px/1.2 var(--sans);color:var(--muted);margin:0 0 6px}
+.ac-ed{font:400 18px/1.55 var(--sans);color:var(--body);margin:0 0 16px}
+.ac-contact{font:500 18px/1.75 var(--sans);margin:0;padding-top:14px;border-top:1px solid var(--rule)}
 
 /* sources */
-.sources{font:400 16px/1.55 var(--sans);columns:2 380px;column-gap:48px;margin:8px 0 0;padding-left:24px;color:var(--body)}
+.sources{font:400 18px/1.55 var(--sans);columns:2 380px;column-gap:48px;margin:8px 0 0;padding-left:24px;color:var(--body)}
 .sources li{break-inside:avoid;margin-bottom:12px;scroll-margin-top:96px}
 .sources li:target{background:var(--tint);border-radius:6px;box-shadow:0 0 0 6px var(--tint)}
 .sources li span{display:block;color:var(--muted)}
 .methods{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--ink);max-width:56rem}
-.methods li{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:4px 24px;padding:14px 0;border-bottom:1px solid var(--rule);font:400 16px/1.55 var(--sans);color:var(--body)}
+.methods li{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:4px 24px;padding:14px 0;border-bottom:1px solid var(--rule);font:400 18.5px/1.55 var(--sans);color:var(--body)}
 .methods b{font-weight:600;color:var(--ink)}
-.pdfl{font:500 17px/1.4 var(--sans);margin:28px 0 0}
-.foot{background:var(--dark);color:var(--ondark2);margin-top:96px;padding:56px var(--gut) 64px;font:400 16.5px/1.6 var(--sans);border-top:4px solid var(--accent)}
+.pdfl{font:500 18.5px/1.4 var(--sans);margin:28px 0 0}
+.foot{background:var(--dark);color:var(--ondark2);margin-top:96px;padding:56px var(--gut) 64px;font:400 18px/1.6 var(--sans);border-top:4px solid var(--accent)}
 .foot-in{max-width:1360px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 56px}
 .foot b{color:#fff;font-weight:600}
 .foot a{color:#fff}
@@ -321,21 +377,24 @@ dialog.toc::backdrop{background:rgba(22,21,20,.6)}
 .toc-col li+li{margin-top:18px}
 .toc-col a{display:block;color:#fff;text-decoration:none}
 .toc-col a b{display:block;font:600 clamp(1.15rem,1.6vw,1.4rem)/1.15 var(--display);letter-spacing:-.02em;transition:color .25s}
-.toc-col a span{display:block;font:400 15px/1.45 var(--sans);color:var(--ondark2);margin-top:5px}
+.toc-col a span{display:block;font:400 16.5px/1.45 var(--sans);color:var(--ondark2);margin-top:5px}
 .toc-col a:hover b{color:var(--accent)}
 .toc-col a b i.n{font-style:normal;display:inline-block;width:1.1em;color:var(--accent-on-dark)}
 .toc-col a.now b::after{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--accent);margin-left:12px;vertical-align:.25em}
 
 /* ---------- narrower screens ---------- */
 @media (max-width:1100px){
-  .threats,.qs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .threats,.qs,.asks{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .reports{grid-template-columns:minmax(0,1fr)}
+  .about{grid-template-columns:minmax(0,1fr)}
+  .aboutcard{position:static}
   .timeline{grid-template-columns:repeat(2,minmax(0,1fr))}
   .tl:nth-child(3){padding-left:0;border-left:0}
   .tl:nth-child(n+3){border-top:1px solid var(--rule)}
   .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:860px){
-  body{font-size:19px}
+  body{font-size:20px}
   html{scroll-padding-top:70px}
   .top{height:58px;gap:12px}
   .brand{font-size:17px}
@@ -348,7 +407,15 @@ dialog.toc::backdrop{background:rgba(22,21,20,.6)}
   .open-foot{grid-template-columns:minmax(0,1fr)}
   .open-foot .indep{padding-left:0;border:0}
   .chap-head{grid-template-columns:minmax(0,1fr)}
-  .threats,.qs,.boxes,.lab{grid-template-columns:minmax(0,1fr)}
+  .threats,.qs,.boxes,.lab,.asks,.bgrid{grid-template-columns:minmax(0,1fr)}
+  .aistat{grid-template-columns:minmax(0,1fr)}
+  .evid li{grid-template-columns:minmax(0,1fr)}
+  .ritl li{grid-template-columns:minmax(0,1fr);padding-left:30px}
+  .ritl li::before{left:6px}
+  .ritl .d{text-align:left}
+  .ritl .d::before{content:"";position:absolute;left:0;top:5px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+  .ritl li.now .d::before{background:var(--accent)}
+  .ritl .t::before{display:none}
   .kfig{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}
   .proof,.methods li{grid-template-columns:minmax(0,1fr)}
   .wf-box{position:static}
@@ -363,12 +430,10 @@ dialog.toc::backdrop{background:rgba(22,21,20,.6)}
   .timeline{grid-template-columns:minmax(0,1fr)}
   .tl+.tl{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
   .kpis{grid-template-columns:minmax(0,1fr)}
-  table.figs{font-size:15px}
+  table.figs{font-size:16px}
 }
 @media (max-width:420px){
   .kfig{grid-template-columns:minmax(0,1fr)}
-  .contact span{display:none}
-  .contact a,.contact em{display:block;font-style:normal}
 }
 @media (min-width:861px){ .lab-result{display:none} }
 
@@ -381,7 +446,8 @@ dialog.toc::backdrop{background:rgba(22,21,20,.6)}
   .lab{grid-template-columns:minmax(0,1fr)}
   .wf-box{position:static}
   .static-note{display:block}
-  .threat,.q,.chap-head,.moves li,.timeline,.box,figure.chart,.proof,.wf-box,.kfig,.tl{break-inside:avoid}
+  .threat,.q,.chap-head,.moves li,.timeline,.box,figure.chart,.proof,.wf-box,.kfig,.tl,.bgrid li,.ritl li,.ask-c,.reports div,.evid li,.aboutcard{break-inside:avoid}
+  .aboutcard{position:static}
   details.data{display:none}
 }
 body.brief .top,body.brief .rail,body.brief #prog,body.brief .skip,body.brief .presets,body.brief .lab-result,body.brief .controls,body.brief .ghostrow,body.brief details.data{display:none!important}
@@ -391,6 +457,7 @@ body.brief .word span,body.brief .dsc,body.brief .open-foot{animation:none!impor
 body.brief .lab{grid-template-columns:minmax(0,1fr)}
 body.brief .wf-box{position:static}
 body.brief .static-note{display:block}
+body.brief .aboutcard{position:static}
 </style>
 </head>
 <body>
@@ -410,7 +477,7 @@ body.brief .static-note{display:block}
 </header>
 
 <!-- 0. OPENING -->
-<section class="open" id="overview" data-title="Overview" aria-labelledby="h-open">
+<section class="open" id="overview" data-title="Overview" aria-labelledby="h-open" tabindex="-1">
   <div class="open-in">
     <p class="kick">An independent look at RIT&rsquo;s Deputy CFO for Budget and Finance role, by Steve Vassallo. December 2026.</p>
     <h1 id="h-open" class="sr">RIT Deputy CFO for Budget and Finance: Trust, Plan, Serve</h1>
@@ -420,7 +487,7 @@ body.brief .static-note{display:block}
       <li class="door"><a href="#serve"><span class="word"><span>Serve.</span></span><span class="dsc">A finance organization that makes it easier for students, faculty and staff to get things done, and frees capacity the university can reinvest.<span class="go">A finance organization people want to work with <i>&rarr;</i></span></span></a></li>
     </ul>
     <div class="open-foot">
-      <p class="lede">RIT&rsquo;s finance organization is being asked to do three things at once: run its first full year on a new system, plan through a tighter budget, and find lasting savings without slowing Strategic Framework 2035. This page looks at what RIT&rsquo;s public numbers show and how I would help the CFO do all three.</p>
+      <p class="lede">RIT&rsquo;s finance organization is being asked to do three things at once: run its first full year on a new system, plan through a tighter budget, and find lasting savings without slowing Strategic Framework 2035. It is doing them at a university that is building AI into what it teaches, while AI starts to change how finance work gets done. This page looks at where RIT stands, what its public numbers show and how I would help the CFO.</p>
       <div>
         <p class="cred">I have worked in a school budget office, a dean&rsquo;s office and central decision support at four universities, and I have been controller and CFO of a company I co-founded.</p>
         <p class="indep">Independent analysis from public sources by Steve Vassallo. Not affiliated with or endorsed by Rochester Institute of Technology.</p>
@@ -434,22 +501,71 @@ body.brief .static-note{display:block}
   <nav>
     <ol>
       <li><a href="#overview" data-for="overview"><b>0</b> Overview</a></li>
-      <li><a href="#numbers" data-for="numbers"><b>1</b> The numbers</a></li>
-      <li><a href="#exposures" data-for="exposures"><b>2</b> Exposures</a></li>
-      <li><a href="#scenarios" data-for="scenarios"><b>3</b> Scenarios</a></li>
-      <li><a href="#role" data-for="role"><b>4</b> The role</a></li>
-      <li><a href="#about" data-for="about"><b>5</b> About</a></li>
-      <li><a href="#sources" data-for="sources"><b>6</b> Sources</a></li>
+      <li><a href="#ai" data-for="ai"><b>1</b> AI and the role</a></li>
+      <li><a href="#numbers" data-for="numbers"><b>2</b> The numbers</a></li>
+      <li><a href="#exposures" data-for="exposures"><b>3</b> Exposures</a></li>
+      <li><a href="#scenarios" data-for="scenarios"><b>4</b> Scenarios</a></li>
+      <li><a href="#role" data-for="role"><b>5</b> The role</a></li>
+      <li><a href="#about" data-for="about"><b>6</b> About</a></li>
+      <li><a href="#sources" data-for="sources"><b>7</b> Sources</a></li>
     </ol>
   </nav>
 </aside>
 
 <main id="main" tabindex="-1">
 
-<!-- ======================= 1. THE NUMBERS ======================= -->
+<!-- ======================= 1. AI, RIT AND THE ROLE ======================= -->
+<section class="sec" id="ai" data-title="AI and the role" aria-labelledby="h-ai" tabindex="-1">
+  <div class="col">
+    <p class="eyebrow"><b>1</b> AI, RIT and this role</p>
+    <h2 id="h-ai">AI is changing what RIT teaches and how its finance office will work</h2>
+    <p class="lead">RIT is building AI into its degrees, its research and its campus. For the finance organization, that is two things at once: a question about what students will come to study and pay for, and a set of tools that could change how the work gets done. Here is how I think about both, where RIT stands, and what I read the role as asking.</p>
+  </div>
+
+  <div class="beliefs">
+    <p class="k">How I think about AI in higher education</p>
+    <h3>Four beliefs I would bring to the job</h3>
+    <ol class="bgrid">
+      <li><b>People first, then tools.</b><p>RIT&rsquo;s president said it plainly: <q>As artificial intelligence evolves, it is once again people who matter most.</q><a class="cite" href="#src-22">22</a> In finance that means AI drafts and people decide. Nothing reaches the CFO or the Board that a person has not checked and signed.</p></li>
+      <li><b>AI is a budget question before it is a technology question.</b><p>I co-authored a study with the economist William Baumol, whose work explains why college keeps getting more expensive: the core work is done by people, and their time does not get cheaper. AI could give some of that time back, or simply add new costs for licenses, computing and training. The budget has to show which, not assume it.</p></li>
+      <li><b>Clean data comes first.</b><p>AI is only as reliable as the numbers under it. RIT moved its HR and finance systems to Workday in January 2026.<a class="cite" href="#src-10">10</a> A clean, controlled first full year on Workday is what makes any later automation safe to trust.</p></li>
+      <li><b>Accessible by design.</b><p>At a university that is home to NTID, a tool that not everyone can use is not finished. RIT already leads here: with Gallaudet University it won a $4.5M National Science Foundation award to train researchers in AI built for everyone.<a class="cite" href="#src-21">21</a> Finance&rsquo;s own self-service and AI tools should meet the same standard.</p></li>
+    </ol>
+  </div>
+
+  <h3>Where RIT stands on AI</h3>
+  <div class="aistat">
+    <div><b>$24M</b><span>from two donors for AI leadership, faculty and students, including the directorship of a new AI institute<a class="cite" href="#src-22">22</a></span></div>
+    <div><b>About 20</b><span>students in the first class of RIT&rsquo;s new bachelor&rsquo;s degree in artificial intelligence, fall 2026<a class="cite" href="#src-23">23</a></span></div>
+    <div><b>&minus;19%</b><span>fall headcount in BS Computer Science, 2024 to 2026 (1,204 to 972)<a class="cite" href="#src-14">14</a> <span class="est">(estimate)</span></span></div>
+  </div>
+  <ol class="ritl">
+    <li><span class="d">August 2024</span><span class="t"><b>An AI Hub.</b> RIT formed a hub to develop AI for teaching and learning and to bring AI-enabled services to campus.<a class="cite" href="#src-20">20</a></span></li>
+    <li><span class="d">February 2025</span><span class="t"><b>Empire AI.</b> RIT joined New York&rsquo;s Empire AI consortium, giving its researchers access to high-performance computing.<a class="cite" href="#src-20">20</a></span></li>
+    <li><span class="d">November 2025</span><span class="t"><b>Universal AI.</b> A five-year, $4.5M National Science Foundation award with Gallaudet University to train researchers in accessible AI.<a class="cite" href="#src-21">21</a></span></li>
+    <li><span class="d">June 2026</span><span class="t"><b>A $24M commitment.</b> Gifts for AI leadership, three professorships and scholarships, with an AI institute expected to launch in early 2027.<a class="cite" href="#src-22">22</a></span></li>
+    <li><span class="d">August 2026</span><span class="t"><b>New degrees.</b> A bachelor&rsquo;s degree in AI, AI-related master&rsquo;s degrees, a first-year pilot course and an AI minor open to every major.<a class="cite" href="#src-23">23</a><a class="cite c2" href="#src-24">24</a></span></li>
+    <li class="now"><span class="d">September 2026</span><span class="t"><b>A top enterprise risk.</b> RIT&rsquo;s risk map adds &ldquo;Artificial Intelligence Strategy and Academic Impact,&rdquo; with the CFO as a critical partner.<a class="cite" href="#src-8">8</a></span></li>
+  </ol>
+  <p class="col note">The pieces of a university-wide approach are coming together: the AI Hub now, the institute in 2027, and AI strategy on the enterprise risk map. The finance organization should build within that approach, not ahead of it.</p>
+
+  <h3>What the role asks, in my words</h3>
+  <p class="col note" style="margin-top:-6px">My reading of the public posting and RIT&rsquo;s own announcements, with where I think AI can help and where it should not.</p>
+  <div class="asks">
+    <article class="ask-c"><h4>Numbers leaders can rely on</h4><p>Financial statements, the audit, tax and federal compliance, and the internal controls behind them, across a large and complex university.</p><p class="ai-fit">First drafts of reconciliations and variance notes, for people to check. Never posting or signing.</p></article>
+    <article class="ask-c"><h4>Turning numbers into decisions</h4><p>Clear guidance for the President, senior leadership and the Board, tied to the goals of Strategic Framework 2035.<a class="cite" href="#src-9">9</a></p><p class="ai-fit">Faster scenario runs and board-ready first drafts, so more of the team&rsquo;s time goes to judgment.</p></article>
+    <article class="ask-c"><h4>A budget model for the next decade</h4><p>With the CFO and the budget team, evaluate and modernize the budget model, the long-range forecast and the capital plan.</p><p class="ai-fit">Program-level economics as demand shifts between fields, including RIT&rsquo;s new AI programs.</p></article>
+    <article class="ask-c"><h4>More from Workday</h4><p>Moving from go-live to full use: better reporting, self-service for departments and fewer manual steps.<a class="cite" href="#src-10">10</a></p><p class="ai-fit">Automation added in order of control risk, lowest first, with Internal Audit involved from the start.</p></article>
+    <article class="ask-c"><h4>Building Operational Excellence</h4><p>Lasting efficiencies across administrative work that free money for strategic priorities.<a class="cite" href="#src-5">5</a></p><p class="ai-fit">Savings booked only when spending falls. Staff time freed is tracked as capacity and put to work.</p></article>
+    <article class="ask-c"><h4>Service, and the team behind it</h4><p>Student Financial Services, procurement, payables and post-award that are easy to work with, and a team that keeps growing.</p><p class="ai-fit">Plain-language help for students and departments, accessible by design, and training so the team leads the tools.</p></article>
+  </div>
+  <p class="humble">No one knows how fast AI will change higher education&rsquo;s business model. The job is to have RIT&rsquo;s budget ready for a range of outcomes, and to use AI in finance only where it makes the numbers more reliable, not less.</p>
+</section>
+
+<!-- ======================= 2. THE NUMBERS ======================= -->
 <section class="sec" id="numbers" data-title="The numbers" aria-labelledby="h-numbers" tabindex="-1">
   <div class="col">
-    <p class="eyebrow"><b>1</b> What the public numbers show</p>
+    <p class="eyebrow"><b>2</b> What the public numbers show</p>
     <h2 id="h-numbers">Three years of RIT&rsquo;s audited results</h2>
     <p class="lead">RIT is financially strong: a $1.68 billion endowment, $465 million of financial assets available within a year, and all of its bond debt at fixed rates.<a class="cite" href="#src-1">1</a> The trend underneath is worth a close look. Over two years, operating expenses grew about 5% while operating revenue was flat, and the operating surplus fell from about $51 million to about $9 million.<a class="cite" href="#src-1">1</a><a class="cite c2" href="#src-2">2</a></p>
   </div>
@@ -514,10 +630,10 @@ body.brief .static-note{display:block}
   </div>
 </section>
 
-<!-- ======================= 2. EXPOSURES ======================= -->
+<!-- ======================= 3. EXPOSURES ======================= -->
 <section class="sec" id="exposures" data-title="Exposures" aria-labelledby="h-exposures" tabindex="-1">
   <div class="col">
-    <p class="eyebrow"><b>2</b> Where the budget is exposed</p>
+    <p class="eyebrow"><b>3</b> Where the budget is exposed</p>
     <h2 id="h-exposures">Six pressures on RIT&rsquo;s budget</h2>
     <p class="lead">RIT&rsquo;s 2026 enterprise risk map already names most of these.<a class="cite" href="#src-8">8</a> The CFO is a primary risk owner or critical partner on several of them. Here is how each one reaches the budget.</p>
   </div>
@@ -596,10 +712,10 @@ body.brief .static-note{display:block}
   <p class="src">Source: RIT 2026 Enterprise Risk Management Annual Report.<a class="cite" href="#src-8">8</a></p>
 </section>
 
-<!-- ======================= 3. SCENARIOS ======================= -->
+<!-- ======================= 4. SCENARIOS ======================= -->
 <section class="sec" id="scenarios" data-title="Scenarios" aria-labelledby="h-scen" tabindex="-1">
   <div class="col">
-    <p class="eyebrow"><b>3</b> Scenario model</p>
+    <p class="eyebrow"><b>4</b> Scenario model</p>
     <h2 id="h-scen">How far the FY2027 budget stretches</h2>
     <p class="lead">RIT&rsquo;s FY2027 final budget is balanced, with an $8.0M contingency.<a class="cite" href="#src-3">3</a> Move the levers to see how pressures and savings change the result. These are rough, public-data estimates meant to frame questions, not forecasts.</p>
   </div>
@@ -628,10 +744,10 @@ body.brief .static-note{display:block}
   <p class="method"><b>Method.</b> Net revenue per student is an estimate: RIT reported that about 300 fewer students reduced FY2027 projected revenue by $5.8M, or about $19,300 each.<a class="cite" href="#src-5">5</a> A discount point is 1% of FY2027 budgeted gross tuition and fees ($779.0M).<a class="cite" href="#src-3">3</a> The NTID base is the planned level appropriation of about $92.5M.<a class="cite" href="#src-17">17</a> Sponsored activity uses the FY2027 budget line for restricted and other sponsored projects ($95.4M).<a class="cite" href="#src-3">3</a> Only indirect cost recovery affects the result, because direct costs move with the award, and the effective recovery share is an assumption to replace with RIT&rsquo;s actual figure.</p>
 </section>
 
-<!-- ======================= 4. THE ROLE ======================= -->
+<!-- ======================= 5. THE ROLE ======================= -->
 <section id="role" data-title="The role" aria-labelledby="h-role" tabindex="-1">
   <div class="chap-head">
-    <div><p class="eyebrow"><b>4</b> The role</p><h2 id="h-role">How I would help the CFO</h2></div>
+    <div><p class="eyebrow"><b>5</b> The role</p><h2 id="h-role">How I would help the CFO</h2></div>
     <div><p>The Deputy CFO&rsquo;s job is to make the CFO&rsquo;s agenda easier to deliver. In the first year, I would focus on three things.</p><small>Trust &middot; Plan &middot; Serve</small></div>
   </div>
 
@@ -702,17 +818,47 @@ body.brief .static-note{display:block}
   </ul>
 </section>
 
-<!-- ======================= 5. ABOUT ======================= -->
+<!-- ======================= 6. ABOUT ======================= -->
 <section class="sec" id="about" data-title="About" aria-labelledby="h-about" tabindex="-1">
-  <p class="eyebrow"><b>5</b> About</p>
-  <h2 id="h-about">The experience behind it</h2>
-  <p class="about-p">My path to this role is not a traditional one, and I think the mix is its strength. I spent my early career in finance: audit at Ernst &amp; Young, fund accounting at MHR Fund Management, the budget office at NYU Stern (where I led the school&rsquo;s annual budget process as associate budget director), and budget and financial analysis in the Dean&rsquo;s Office of Columbia&rsquo;s College of Physicians &amp; Surgeons. At NYU I was founding director of the central Decision Support Group, reporting to the Vice President for Budget and Financial Planning. At CU Boulder, in the division of the Vice Chancellor for Business, Finance and Infrastructure, I led the design of an enrollment-based funding model and built consensus for its adoption. At Syracuse I led institutional research and presented the enrollment projections behind tuition revenue to the Chancellor and the Board. Since 2018 I have been co-founder and CFO of Foundation Housing, where I set up and ran the accounting for six years, own budgets, forecasts and cash across ten entities, and grew the company from $500K to $50M in assets at market value.</p>
-  <p class="contact"><a href="mailto:steve.vassallo@foundationhousing.co">steve.vassallo@foundationhousing.co</a><span aria-hidden="true">|</span><em><a href="tel:+13154303823">315-430-3823</a></em><span aria-hidden="true">|</span><a href="https://www.linkedin.com/in/steve-vassallo-1895247/">linkedin.com/in/steve-vassallo-1895247</a></p>
+  <div class="col">
+    <p class="eyebrow"><b>6</b> About</p>
+    <h2 id="h-about">The experience behind it</h2>
+    <p class="lead">My path to this role is not a traditional one, and I think the mix is its strength: audit and fund accounting, school and central budget offices, university decision support, and the books of a company I co-founded.</p>
+  </div>
+  <div class="reports">
+    <div><small>NYU</small><b>Reported to the Vice President for Budget and Financial Planning</b><span>Founding director of the central Decision Support Group. Earlier, associate budget director at NYU Stern, leading the school&rsquo;s annual budget process.</span></div>
+    <div><small>CU Boulder</small><b>Led the design of an enrollment-based funding model</b><span>In the division of the Vice Chancellor for Business, Finance and Infrastructure, and built the consensus for its adoption.</span></div>
+    <div><small>Foundation Housing, since 2018</small><b>Co-Founder and CFO</b><span>Set up and ran the accounting for six years. Own budgets, forecasts and cash across ten entities. Grew from $500K to $50M in assets at market value.</span></div>
+  </div>
+  <div class="about">
+    <ul class="evid">
+      <li><b>Accounting and controls</b><span>Audit at Ernst &amp; Young and fund accounting at MHR Fund Management. At Foundation Housing, I set up the accounting from the start and ran it for six years, so I know a close from the inside, not only from the report.</span></li>
+      <li><b>Budget and planning</b><span>Led NYU Stern&rsquo;s annual budget process as associate budget director, and did budget and financial analysis in the Dean&rsquo;s Office of Columbia&rsquo;s College of Physicians &amp; Surgeons. At CU Boulder, led the design of an enrollment-based funding model.</span></li>
+      <li><b>Decision support</b><span>Founding director of NYU&rsquo;s central Decision Support Group. At Syracuse, led institutional research and presented the enrollment projections behind tuition revenue to the Chancellor and the Board.</span></li>
+      <li><b>Systems and AI</b><span>At Syracuse, led a reporting change that had failed for ten years, by running old and new tools side by side until people trusted the new one. At Foundation Housing, led the effort to build the company&rsquo;s data platform with AI coding tools and to automate core workflows.</span></li>
+      <li><b>Scholarship</b><span>Co-author, with William Baumol and colleagues, of a 2016 study in <i>The Journal of Higher Education</i>. Doctoral study in higher education at NYU Steinhardt.</span></li>
+    </ul>
+    <aside class="aboutcard" aria-label="Summary">
+      <p class="ac-name">Steve Vassallo</p>
+      <p class="ac-sub">Manlius, New York</p>
+      <ul>
+        <li>Co-Founder and CFO<small>Foundation Housing</small></li>
+        <li>Assistant Vice President, Institutional Research<small>Syracuse University</small></li>
+        <li>Assistant Vice Chancellor, Data Analytics<small>CU Boulder</small></li>
+        <li>Founding Director, Decision Support Group<small>NYU</small></li>
+        <li>Senior Manager, Dean&rsquo;s Office<small>Columbia College of Physicians &amp; Surgeons</small></li>
+        <li>Associate Budget Director<small>NYU Stern</small></li>
+      </ul>
+      <p class="ac-h">Education</p>
+      <p class="ac-ed">M.P.A., NYU Wagner. Doctoral study in higher education, NYU Steinhardt. B.S., Finance and Accounting, Syracuse University.</p>
+      <p class="ac-contact"><a href="mailto:steve.vassallo@foundationhousing.co">steve.vassallo@foundationhousing.co</a><br><a href="tel:+13154303823">315-430-3823</a><br><a href="https://www.linkedin.com/in/steve-vassallo-1895247/">linkedin.com/in/steve-vassallo-1895247</a></p>
+    </aside>
+  </div>
 </section>
 
-<!-- ======================= 6. SOURCES ======================= -->
+<!-- ======================= 7. SOURCES ======================= -->
 <section class="sec" id="sources" data-title="Sources" aria-labelledby="h-sources" tabindex="-1">
-  <p class="eyebrow"><b>6</b> Sources and method</p>
+  <p class="eyebrow"><b>7</b> Sources and method</p>
   <h2 id="h-sources">Sources and method</h2>
   <p class="col note">Every figure on this page comes from a public source below. Figures labeled as estimates are derived; the arithmetic is in the method notes. Links were checked in December 2026.</p>
   <ol class="sources">
@@ -735,6 +881,11 @@ body.brief .static-note{display:block}
     <li id="src-17"><a href="https://www.rit.edu/ntid/president/updates">From the NTID President&rsquo;s Office</a><span>Planning for level federal funding of about $92.5M.</span></li>
     <li id="src-18"><a href="https://www.rit.edu/news/chris-regis-appointed-as-senior-vice-president-and-chief-financial-officer">Chris Regis appointed Senior Vice President and CFO (RIT News, May 2026)</a><span>The CFO&rsquo;s appointment and background.</span></li>
     <li id="src-19"><a href="https://fsapartners.ed.gov/knowledge-center/fsa-handbook/2026-2027/vol8/ch4-annual-aggregate-and-lifetime-loan-limits">Federal Student Aid Handbook, 2026-27: annual, aggregate and lifetime loan limits</a><span>The end of Grad PLUS for new borrowers and the new graduate loan limits, from July 1, 2026.</span></li>
+    <li id="src-20"><a href="https://www.rit.edu/news/rit-joins-statewide-empire-ai-consortium">RIT joins statewide Empire AI consortium (RIT News, February 21, 2025)</a><span>Empire AI membership, and the formation of RIT&rsquo;s AI Hub in August 2024.</span></li>
+    <li id="src-21"><a href="https://www.rit.edu/ai/news/rit-partners-gallaudet-university-launch-research-traineeship-program-universal-ai">RIT partners with Gallaudet University to launch research traineeship program in Universal AI (November 24, 2025)</a><span>The five-year, $4.5M National Science Foundation award.</span></li>
+    <li id="src-22"><a href="https://www.rit.edu/news/donors-commit-24-million-advance-ai-leadership-faculty-excellence-and-student-success-rit">Donors commit $24 million to advance AI leadership, faculty excellence, and student success at RIT (RIT News, June 18, 2026)</a><span>The gift, the AI institute expected in early 2027, and President Sanders&rsquo;s remark on people and AI.</span></li>
+    <li id="src-23"><a href="https://www.rit.edu/news/rit-launches-hands-bachelor-science-degree-artificial-intelligence">RIT launches hands-on Bachelor of Science degree in artificial intelligence (RIT News, March 2026, updated August 2026)</a><span>About 20 students in the first class, and the AI minor open to all majors.</span></li>
+    <li id="src-24"><a href="https://www.rit.edu/news/start-fall-2026">Start of Fall 2026 (President&rsquo;s message, August 26, 2026)</a><span>The new AI bachelor&rsquo;s degree, AI-related master&rsquo;s degrees and a first-year pilot course.</span></li>
   </ol>
 
   <h3>Method notes</h3>
@@ -749,6 +900,7 @@ body.brief .static-note{display:block}
     <li><b>Cost growth</b><span>FY2026 vs. FY2025 operating expense lines in the audited statements of activities.</span></li>
     <li><b>Budget-to-budget changes</b><span>Aid, gross tuition, net tuition and institutional support changes compare the FY2027 final operating budget with the FY2026 final operating budget.</span></li>
     <li><b>Program headcounts</b><span>RIT Enterprise Data and Analytics, fall headcounts, September 2026.</span></li>
+    <li><b>Change in BS Computer Science headcount</b><span>972 &divide; 1,204 &minus; 1 &asymp; &minus;19%, fall 2024 to fall 2026.</span></li>
     <li><b>Scenario model</b><span>Result ($M) = enrollment change &times; net revenue per student &minus; discount points &times; $7.79M + NTID change &times; $92.5M + sponsored change &times; $95.4M &times; effective recovery &minus; cost growth above budget + recurring savings. A result between $0 and &minus;$8.0M falls inside the contingency.</span></li>
   </ul>
   <p class="pdfl"><a href="brief.pdf">Print version (PDF)</a></p>
@@ -767,15 +919,16 @@ body.brief .static-note{display:block}
 <dialog class="toc" id="toc" aria-label="Contents">
   <div class="toc-top"><span class="brand">Contents</span><button class="btn" type="button" id="tocClose">Close <span aria-hidden="true">&times;</span></button></div>
   <div class="toc-in">
-    <div class="toc-col"><h5>RIT&rsquo;s numbers</h5><ol>
+    <div class="toc-col"><h5>RIT now</h5><ol>
       <li><a href="#overview"><b><i class="n">0</i>Overview</b><span>Trust, plan, serve</span></a></li>
-      <li><a href="#numbers"><b><i class="n">1</i>The numbers</b><span>Three years of audited results</span></a></li>
-      <li><a href="#exposures"><b><i class="n">2</i>Exposures</b><span>Six pressures on the budget</span></a></li>
-      <li><a href="#scenarios"><b><i class="n">3</i>Scenarios</b><span>How far the FY2027 budget stretches</span></a></li></ol></div>
+      <li><a href="#ai"><b><i class="n">1</i>AI and the role</b><span>Where RIT stands, and what the role asks</span></a></li>
+      <li><a href="#numbers"><b><i class="n">2</i>The numbers</b><span>Three years of audited results</span></a></li>
+      <li><a href="#exposures"><b><i class="n">3</i>Exposures</b><span>Six pressures on the budget</span></a></li>
+      <li><a href="#scenarios"><b><i class="n">4</i>Scenarios</b><span>How far the FY2027 budget stretches</span></a></li></ol></div>
     <div class="toc-col"><h5>The role</h5><ol>
-      <li><a href="#role"><b><i class="n">4</i>The role</b><span>How I would help the CFO</span></a></li>
-      <li><a href="#about"><b><i class="n">5</i>About</b><span>The experience behind it</span></a></li>
-      <li><a href="#sources"><b><i class="n">6</i>Sources</b><span>Sources and method</span></a></li></ol></div>
+      <li><a href="#role"><b><i class="n">5</i>The role</b><span>How I would help the CFO</span></a></li>
+      <li><a href="#about"><b><i class="n">6</i>About</b><span>The experience behind it</span></a></li>
+      <li><a href="#sources"><b><i class="n">7</i>Sources</b><span>Sources and method</span></a></li></ol></div>
   </div>
 </dialog>
 
@@ -857,16 +1010,16 @@ function drawResults(){
   const valW=narrow?66:78, L=0, R=W-valW, max=820, x=v=>L+v/max*(R-L), rowH=narrow?112:104;
   DATA.results.forEach((r,i)=>{
     const y=i*rowH+4;
-    el("text",{x:0,y:y+15,"font-size":16,"font-weight":600,fill:INK},svg,r.fy);
-    el("text",{x:W,y:y+15,"text-anchor":"end","font-size":narrow?14:15,"font-weight":600,fill:OINK},svg,"Surplus "+M(r.surplus)+(narrow?"":" · "+P(r.margin)+" margin"));
+    el("text",{x:0,y:y+15,"font-size":17,"font-weight":600,fill:INK},svg,r.fy);
+    el("text",{x:W,y:y+15,"text-anchor":"end","font-size":narrow?14.5:16,"font-weight":600,fill:OINK},svg,"Surplus "+M(r.surplus)+(narrow?"":" · "+P(r.margin)+" margin"));
     if(narrow) el("text",{x:W,y:y+33,"text-anchor":"end","font-size":13.5,fill:MUTED},svg,P(r.margin)+" margin");
     const y1=y+(narrow?42:28), y2=y1+30, bh=22;
     el("rect",{x:L,y:y1,width:x(r.revenue)-L,height:bh,rx:3,fill:INK},svg);
     el("rect",{x:L,y:y2,width:x(r.expense)-L,height:bh,rx:3,fill:EXP},svg);
     el("rect",{x:x(r.expense),y:y2,width:Math.max(2,x(r.revenue)-x(r.expense)),height:bh,fill:ORANGE},svg);
     if(!narrow||W>380){el("text",{x:L+8,y:y1+15.5,"font-size":13,fill:"#fff"},svg,"Revenue");el("text",{x:L+8,y:y2+15.5,"font-size":13,fill:"#fff"},svg,"Expenses");}
-    el("text",{x:R+6,y:y1+16,"font-size":14,"font-weight":600,fill:INK},svg,M(r.revenue));
-    el("text",{x:R+6,y:y2+16,"font-size":14,fill:INK},svg,M(r.expense));
+    el("text",{x:R+6,y:y1+16,"font-size":15,"font-weight":600,fill:INK},svg,M(r.revenue));
+    el("text",{x:R+6,y:y2+16,"font-size":15,fill:INK},svg,M(r.expense));
   });
   svg.setAttribute("viewBox",`0 0 ${W} ${DATA.results.length*rowH}`);
 }
@@ -879,8 +1032,8 @@ function drawTuition(){
   el("rect",{width:6,height:6,fill:AID},pat); el("line",{x1:0,y1:0,x2:0,y2:6,stroke:"#fff","stroke-width":2,opacity:.7},pat);
   DATA.tuition.forEach((r,i)=>{
     const y=i*rowH+4, bud=r.basis!=="audited";
-    el("text",{x:0,y:y+15,"font-size":16,"font-weight":600,fill:INK},svg,r.fy+(bud?" (final budget)":" (audited)"));
-    el("text",{x:W,y:y+15,"text-anchor":"end","font-size":15,"font-weight":600,fill:OINK},svg,P(r.rate)+" discount");
+    el("text",{x:0,y:y+15,"font-size":17,"font-weight":600,fill:INK},svg,r.fy+(bud?" (final budget)":" (audited)"));
+    el("text",{x:W,y:y+15,"text-anchor":"end","font-size":16,"font-weight":600,fill:OINK},svg,P(r.rate)+" discount");
     const by=y+28, bh=30;
     el("rect",{x:0,y:by,width:x(r.net),height:bh,fill:NET,opacity:bud?.82:1},svg);
     el("rect",{x:x(r.net),y:by,width:x(r.aid),height:bh,fill:bud?"url(#hatch)":AID},svg);
@@ -889,7 +1042,7 @@ function drawTuition(){
     el("text",{x:8,y:by+20,"font-size":fs,fill:"#fff"},svg,M(r.net)+(W>420?" net":""));
     el("text",{x:x(r.net)+8,y:by+20,"font-size":fs,fill:INK},svg,M(r.aid)+(W>420?" aid":""));
     if(narrow) el("text",{x:0,y:by+bh+18,"font-size":13.5,fill:MUTED},svg,M(r.gross)+" gross");
-    else el("text",{x:x(r.gross)+8,y:by+20,"font-size":14,"font-weight":600,fill:INK},svg,M(r.gross)+" gross");
+    else el("text",{x:x(r.gross)+8,y:by+20,"font-size":15,"font-weight":600,fill:INK},svg,M(r.gross)+" gross");
   });
   svg.setAttribute("viewBox",`0 0 ${W} ${DATA.tuition.length*rowH}`);
 }
@@ -912,14 +1065,14 @@ function drawMix(){
   const SHORT={"Auxiliaries (housing, dining and other services)":"Auxiliaries","Investment return used for operations":"Investment return for operations"};
   mixRows().forEach((r,i)=>{
     const y=i*rowH+4, by=y+24;
-    el("text",{x:0,y:y+15,"font-size":15,fill:INK,"font-weight":500},svg,short&&SHORT[r.k]?SHORT[r.k]:r.k);
+    el("text",{x:0,y:y+15,"font-size":16,fill:INK,"font-weight":500},svg,short&&SHORT[r.k]?SHORT[r.k]:r.k);
     if(r.ntid){
       el("rect",{x:0,y:by,width:x(r.ntid),height:20,fill:NTIDC},svg);
       el("rect",{x:x(r.ntid),y:by,width:x(r.v-r.ntid),height:20,fill:NET},svg);
       el("text",{x:6,y:by+14.5,"font-size":12.5,fill:"#fff"},svg,W>420?"NTID "+M(r.ntid):"NTID");
       if(W>420) el("text",{x:x(r.ntid)+6,y:by+14.5,"font-size":12.5,fill:"#fff"},svg,"Other "+M(r.v-r.ntid));
     } else el("rect",{x:0,y:by,width:Math.max(2,x(r.v)),height:20,fill:NET},svg);
-    const vt=el("text",{x:Math.max(x(r.v),0)+8,y:by+15,"font-size":14,"font-weight":600,fill:INK},svg,M(r.v));
+    const vt=el("text",{x:Math.max(x(r.v),0)+8,y:by+15,"font-size":15,"font-weight":600,fill:INK},svg,M(r.v));
     el("tspan",{"font-weight":400,fill:MUTED},vt," · "+Math.round(r.v/total*100)+"%");
   });
   svg.setAttribute("viewBox",`0 0 ${W} ${6*rowH}`);
@@ -1022,7 +1175,7 @@ function drawWaterfall(c,result){
   let acc=0;
   rows.forEach((r,i)=>{
     const yy=top+i*rowH;
-    el("text",{x:L,y:yy+16,"font-size":15,fill:INK,"font-weight":r.kind==="delta"?400:600},svg,r.t);
+    el("text",{x:L,y:yy+16,"font-size":16,fill:INK,"font-weight":r.kind==="delta"?400:600},svg,r.t);
     let a,b,fill;
     if(r.kind==="total"){a=0;b=0;fill=INK;}
     else if(r.kind==="result"){a=0;b=r.v;fill=r1(r.v)>=0?"#2F7D5B":(r1(r.v)>=-CONT?"#8F5A00":"#A33B2C");}
@@ -1030,7 +1183,7 @@ function drawWaterfall(c,result){
     const xa=x(Math.min(a,b)),xb=x(Math.max(a,b));
     el("rect",{x:Math.abs(xb-xa)<2?xa-1:xa,y:yy+24,width:Math.max(2,xb-xa),height:18,fill,rx:3,opacity:r.kind==="delta"&&Math.abs(r.v)<0.05?0.5:1},svg);
     const label=r.kind==="delta"?(Math.abs(r.v)<0.05?"$0.0M":(r.v>0?"+":"−")+"$"+Math.abs(r1(r.v)).toFixed(1)+"M"):money(r.v);
-    el("text",{x:W-2,y:yy+39,"text-anchor":"end","font-size":15,"font-weight":r.kind==="delta"?400:600,fill:INK},svg,label);
+    el("text",{x:W-2,y:yy+39,"text-anchor":"end","font-size":16,"font-weight":r.kind==="delta"?400:600,fill:INK},svg,label);
   });
   const zx=x(0); rows.forEach((r,i)=>{const yy=top+i*rowH; el("line",{x1:zx,x2:zx,y1:yy+20,y2:yy+46,stroke:INK,"stroke-width":1},svg);});
   svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
