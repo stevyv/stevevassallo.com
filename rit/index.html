@@ -266,6 +266,18 @@ input[type=range]:focus-visible{outline-offset:0}
 .proof{margin-top:28px;display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:8px 28px;padding:22px 26px;background:var(--panel);border-left:3px solid var(--accent);border-radius:4px 16px 16px 4px;max-width:52rem}
 .proof h4{font:600 16.5px/1.6 var(--sans);color:var(--accent-ink)}
 .proof p{font:400 20.5px/1.62 var(--sans);color:var(--body);margin:0}
+.stage{font:400 20px/1.55 var(--serif);color:var(--body);margin:22px 0 0;max-width:52rem}
+.stage b{font:600 1.15rem/1.4 var(--display);letter-spacing:-.012em;color:var(--ink)}
+.stage.then{margin-top:44px}
+.ideas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}
+.idea{background:var(--panel);border-radius:18px;padding:24px 26px 22px;display:flex;flex-direction:column}
+.idea .who{font:600 15.5px/1.2 var(--sans);color:var(--accent-ink);margin:0 0 10px;display:flex;align-items:center;gap:9px}
+.idea .who::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.idea h4{margin:0 0 10px;font-size:1.4rem}
+.idea p{font:400 19.5px/1.55 var(--serif);color:var(--body);margin:0}
+.idea .meas{margin-top:auto;padding-top:14px;border-top:1px solid var(--rule);font:400 18px/1.45 var(--sans);color:var(--ink)}
+.idea p+.meas{margin-top:16px}
+.idea .meas::before{content:"How we would know";display:block;font:600 15px/1.2 var(--sans);color:var(--muted);margin-bottom:5px}
 .boxes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:clamp(60px,7vw,96px)}
 .box{border-radius:20px;padding:clamp(22px,3vw,32px);background:var(--panel)}
 .box.dk{background:var(--dark);color:#fff}
@@ -407,7 +419,7 @@ dialog.toc::backdrop{background:rgba(22,21,20,.6)}
   .open-foot{grid-template-columns:minmax(0,1fr)}
   .open-foot .indep{padding-left:0;border:0}
   .chap-head{grid-template-columns:minmax(0,1fr)}
-  .threats,.qs,.boxes,.lab,.asks,.bgrid{grid-template-columns:minmax(0,1fr)}
+  .threats,.qs,.boxes,.lab,.asks,.bgrid,.ideas{grid-template-columns:minmax(0,1fr)}
   .aistat{grid-template-columns:minmax(0,1fr)}
   .evid li{grid-template-columns:minmax(0,1fr)}
   .ritl li{grid-template-columns:minmax(0,1fr);padding-left:30px}
@@ -446,7 +458,7 @@ dialog.toc::backdrop{background:rgba(22,21,20,.6)}
   .lab{grid-template-columns:minmax(0,1fr)}
   .wf-box{position:static}
   .static-note{display:block}
-  .threat,.q,.chap-head,.moves li,.timeline,.box,figure.chart,.proof,.wf-box,.kfig,.tl,.bgrid li,.ritl li,.ask-c,.reports div,.evid li,.aboutcard{break-inside:avoid}
+  .threat,.q,.chap-head,.moves li,.timeline,.box,figure.chart,.proof,.wf-box,.kfig,.tl,.idea,.bgrid li,.ritl li,.ask-c,.reports div,.evid li,.aboutcard{break-inside:avoid}
   .aboutcard{position:static}
   details.data{display:none}
 }
@@ -778,12 +790,25 @@ body.brief .aboutcard{position:static}
     <section class="pillar" id="serve" aria-labelledby="h-serve">
       <p class="k">Serve</p>
       <h3 id="h-serve">A finance organization people want to work with</h3>
+      <p class="stage"><b>First, the must-haves.</b> The basics every office has to get right before anything new.</p>
       <ol class="moves">
         <li><span><b>Student Financial Services:</b><ul><li>clear bills;</li><li>payment plans that fit families;</li><li>early outreach before a balance becomes a hold.</li></ul></span></li>
         <li><span><b>Sponsored programs post-award:</b><ul><li>tight compliance;</li><li>award-level burn monitoring;</li><li>a bridge-funding policy agreed before it is needed.</li></ul></span></li>
         <li><span><b>Procurement and payables:</b><ul><li>faster cycle times;</li><li>fewer manual touches;</li><li>capital projects purchasing aligned with the plan.</li></ul></span></li>
         <li><span>Free capacity first, then reinvest it in controls, compliance and service, and explain the why so the savings last.</span></li>
       </ol>
+
+      <p class="stage then"><b>Then, ideas worth testing.</b> Once the basics hold, these are ideas I would bring to the team, each tried as a small pilot with one office or one college, a measure agreed up front and a date to decide whether to keep it.</p>
+      <div class="ideas">
+        <article class="idea"><p class="who">Students</p><h4>Payment plans that follow the co-op calendar</h4><p>Many RIT students alternate study terms with paid co-op terms. A plan that shifts more of the balance into the terms when students are earning could cut late balances without touching price.</p><p class="meas">Late balances and holds among co-op students</p></article>
+        <article class="idea"><p class="who">Students and families</p><h4>A bill that explains itself</h4><p>An assistant on the student account that answers &ldquo;why is my balance this?&rdquo; from the student&rsquo;s own charges and aid, in plain language, with captioned and ASL video for the most common questions and a person one click away.</p><p class="meas">Calls and emails per student, and whether the answer was enough</p></article>
+        <article class="idea"><p class="who">Students</p><h4>An early-warning list for holds</h4><p>A simple model that flags balances likely to become registration holds weeks ahead, so a person reaches out before a letter goes out, while there is still time to set up a plan.</p><p class="meas">Holds avoided, not calls made</p></article>
+        <article class="idea"><p class="who">Researchers</p><h4>An award health page for every investigator</h4><p>One page in Workday for each award: spent, committed, remaining and a projected run-out date, with an alert when spending runs ahead of time. Fewer surprises at closeout, and earlier warning when a federal award is at risk.</p><p class="meas">Late closeouts and after-the-fact cost transfers</p></article>
+        <article class="idea"><p class="who">Departments and colleges</p><h4>A monthly packet for every department</h4><p>Budget against actual, open commitments, payroll charges and anything unusual, prepared automatically each month for department and college business officers. AI drafts the notes; the department confirms them.</p><p class="meas">Questions to central finance, and late corrections at close</p></article>
+        <article class="idea"><p class="who">Everyone</p><h4>Service promises, published</h4><p>A short list of standards set with the team, such as how fast a reimbursement is paid, a purchase order is issued or a student gets an answer, and tracked openly each month. What gets promised gets improved.</p><p class="meas">The promises themselves, reported monthly</p></article>
+        <article class="idea"><p class="who">The team</p><h4>RIT students on the finance team</h4><p>Co-op positions in finance for students from accounting, finance, data science and software programs, working on real automation and reporting projects. RIT trains the talent a modern finance office needs; it should hire some of it.</p><p class="meas">Projects delivered, and co-op students who join after graduating</p></article>
+        <article class="idea"><p class="who">Departments</p><h4>Buying made simple</h4><p>Guided buying in Workday: a short catalog of preferred contracts for what departments buy most, so the easy path is also the compliant, lower-cost one. Spend data then shows which contracts are worth consolidating for the Building Operational Excellence review.</p><p class="meas">Share of spend on contract, and purchase order cycle time</p></article>
+      </div>
     </section>
   </div>
 
