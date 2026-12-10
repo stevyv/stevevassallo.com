@@ -68,6 +68,11 @@ p{margin:0 0 16px}
 .acts{display:flex;align-items:center;gap:8px;margin-left:auto}
 .btn{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:500 16px/1 var(--sans);text-decoration:none;cursor:pointer;transition:border-color .25s,background .25s,color .25s}
 .btn:hover{border-color:var(--ink)}
+.lnk{display:inline-flex;align-items:center;height:44px;padding:0 12px;font:500 16px/1 var(--sans);color:var(--ink);text-decoration:none;border-radius:999px;transition:color .25s}
+.lnk:hover{text-decoration:underline;text-underline-offset:4px}
+.top.dark .lnk{color:rgba(255,255,255,.88)}
+.top.dark .lnk:hover{color:#fff}
+@media (max-width:1000px){.lnk{display:none}}
 .top.dark .btn{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.3);color:#fff}
 .top.dark .btn:hover{border-color:#fff}
 .ring{width:18px;height:18px;transform:rotate(-90deg)}
@@ -559,6 +564,8 @@ body.brief .brief-doc{display:block;max-width:1000px;margin:0 auto;padding:6px 8
   <a class="brand" href="#vision">Steve Vassallo</a>
   <div class="here" id="here" aria-hidden="true"></div>
   <div class="acts">
+    <a class="lnk" href="Steve-Vassallo-Cover-Letter.pdf">Cover letter</a>
+    <a class="lnk" href="Steve-Vassallo-Resume.pdf">Resume</a>
     <a class="btn pdf" href="vision.pdf">Two-page brief</a>
     <button class="btn" id="tocBtn" type="button" aria-haspopup="dialog" aria-controls="toc">
       <svg class="ring" viewBox="0 0 20 20" aria-hidden="true"><circle class="bg" cx="10" cy="10" r="8"/><circle class="fg" id="ringFg" cx="10" cy="10" r="8" stroke-dasharray="50.27" stroke-dashoffset="50.27"/></svg>
@@ -1189,7 +1196,7 @@ body.brief .brief-doc{display:block;max-width:1000px;margin:0 auto;padding:6px 8
 <footer class="foot">
   <div class="foot-in">
     <div><p><b>Independent analysis from public sources by Steve Vassallo.</b> Not affiliated with or endorsed by Columbia University. Prepared in December 2026 as part of my candidacy for Vice President of Budget and Financial Planning. What each threat means for Columbia is a hypothesis to test; all figures should be validated with University data.</p></div>
-    <div><p>Steve Vassallo, Manlius, NY<br><a href="mailto:steve.vassallo@foundationhousing.co">steve.vassallo@foundationhousing.co</a><br><a href="https://www.linkedin.com/in/steve-vassallo-1895247/">LinkedIn</a> &nbsp; <a href="vision.pdf">Two-page brief (PDF)</a></p><p>Designed and built with Claude Code.</p></div>
+    <div><p>Steve Vassallo, Manlius, NY<br><a href="mailto:steve.vassallo@foundationhousing.co">steve.vassallo@foundationhousing.co</a><br><a href="https://www.linkedin.com/in/steve-vassallo-1895247/">LinkedIn</a> &nbsp; <a href="vision.pdf">Two-page brief (PDF)</a> &nbsp; <a href="Steve-Vassallo-Cover-Letter.pdf">Cover letter (PDF)</a> &nbsp; <a href="Steve-Vassallo-Resume.pdf">Resume (PDF)</a></p><p>Designed and built with Claude Code.</p></div>
   </div>
 </footer>
 
@@ -1211,7 +1218,9 @@ body.brief .brief-doc{display:block;max-width:1000px;margin:0 auto;padding:6px 8
     <div class="toc-col"><h5>About</h5><ol>
       <li><a href="#about"><b>The experience behind it</b></a></li>
       <li><a href="#model"><b>Inspect the model</b><span>Appendix</span></a></li>
-      <li><a href="vision.pdf"><b>Two-page brief</b><span>PDF</span></a></li></ol></div>
+      <li><a href="vision.pdf"><b>Two-page brief</b><span>PDF</span></a></li>
+      <li><a href="Steve-Vassallo-Cover-Letter.pdf"><b>Cover letter</b><span>PDF</span></a></li>
+      <li><a href="Steve-Vassallo-Resume.pdf"><b>Resume</b><span>PDF</span></a></li></ol></div>
   </div>
 </dialog>
 
