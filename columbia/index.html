@@ -57,6 +57,7 @@ p{margin:0 0 16px}
 /* ---------- header ---------- */
 .top{position:fixed;inset:0 0 auto 0;z-index:40;height:64px;display:flex;align-items:center;gap:20px;padding:0 var(--gut);background:rgba(255,255,255,.92);backdrop-filter:saturate(1.5) blur(14px);-webkit-backdrop-filter:saturate(1.5) blur(14px);border-bottom:1px solid var(--rule);transition:background .5s ease,border-color .5s ease}
 .top.dark{background:rgba(13,34,54,0);border-bottom-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+.top.dark.lift{background:rgba(13,34,54,.9);border-bottom-color:rgba(255,255,255,.12);backdrop-filter:saturate(1.2) blur(14px);-webkit-backdrop-filter:saturate(1.2) blur(14px)}
 .brand{font:600 18px/1 var(--display);letter-spacing:-.02em;color:var(--ink);text-decoration:none;white-space:nowrap;transition:color .5s}
 .top.dark .brand{color:#fff}
 .here{flex:1;overflow:hidden;height:24px;font:500 16px/24px var(--sans);color:var(--ink);text-align:center;position:relative}
@@ -578,7 +579,7 @@ body.brief .brief-doc{display:block;max-width:1000px;margin:0 auto;padding:6px 8
     </ul>
     <div class="open-foot">
       <p class="lede">More of Columbia&rsquo;s budget now depends on decisions made in Washington, in consulates and in markets, and on how AI changes what students and sponsors will pay for. This is how I would lead the office that has to see those changes first.</p>
-      <p class="cred">I have worked one step from this role twice. <b>At NYU I reported to the Vice President of Budget, and at CU Boulder to the Vice Chancellor of Budget and Financial Planning.</b> I have also worked inside a Columbia dean&rsquo;s office, negotiated deals across universities, lenders and investors as a co-founder, and trained in public administration and policy at NYU Wagner.</p>
+      <p class="cred">I have worked one step from this role twice. <b>At NYU I reported to the Vice President of Budget, and at CU Boulder to the Vice Chancellor of Budget and Financial Planning.</b> I have also worked inside a Columbia dean&rsquo;s office, negotiated deals across universities, lenders and investors as a co-founder, and trained in nonprofit financial management and public policy at NYU Wagner.</p>
     </div>
     <p class="indep">Independent analysis from public sources by Steve Vassallo. Not affiliated with or endorsed by Columbia University.</p>
   </div>
@@ -1043,7 +1044,7 @@ body.brief .brief-doc{display:block;max-width:1000px;margin:0 auto;padding:6px 8
   <div class="about rv">
     <ul class="evid">
       <li><b>Budget, inside and out</b><span>Associate Budget Director at NYU Stern: the annual budget, forecasting models, five- and ten-year plans, and advice on tuition, aid, endowment spending, capital and debt. Senior Manager in the Dean&rsquo;s Office of Columbia&rsquo;s College of Physicians &amp; Surgeons, working with the Dean on the research financial model for the Zuckerman Institute.</span></li>
-      <li><b>Policy and politics</b><span>Trained in public administration and policy at NYU Wagner. Built consensus with deans and faculty committees at CU Boulder; briefed the Deans&rsquo; Council; presented enrollment projections to the Chancellor and Board of Trustees at Syracuse.</span></li>
+      <li><b>Policy and politics</b><span>Trained in nonprofit financial management and public policy at NYU Wagner. Built consensus with deans and faculty committees at CU Boulder; briefed the Deans&rsquo; Council; presented enrollment projections to the Chancellor and Board of Trustees at Syracuse.</span></li>
       <li><b>Rankings and data</b><span>At Syracuse, deep in rankings analysis and rankings strategy, including U.S. News &amp; World Report; led the central analytics office and, through COVID-19, the effort to build a custom testing system.</span></li>
       <li><b>Deals and operating accountability</b><span>Co-Founder and CFO of Foundation Housing since 2018: a university partnership with RPI, a historic tax credit syndication with Sherwin-Williams, negotiations with institutional equity and credit partners, and growth from $500K to $50M in assets, at market value.</span></li>
       <li><b>Scholarship</b><span>Co-author, with Matthew Mayhew, Jeffrey Simonoff, William Baumol and Benjamin Selznick, of &ldquo;Cultivating Innovative Entrepreneurs for the Twenty-First Century: A Study of U.S. and German Students,&rdquo; <i>The Journal of Higher Education</i> 87(3), 2016. Doctoral study in Higher Education at NYU Steinhardt.</span></li>
@@ -1219,7 +1220,7 @@ body.brief .brief-doc{display:block;max-width:1000px;margin:0 auto;padding:6px 8
   <div class="bh"><span><b>Steve Vassallo</b> &middot; Candidate for Vice President of Budget and Financial Planning, Columbia University</span><span>December 2026 &middot; Independent analysis, public sources</span></div>
   <h1>Protect. Fund. Build.</h1>
   <p class="bl">More of Columbia&rsquo;s budget now depends on decisions made in Washington, in consulates and in markets, and on how AI changes what students and sponsors will pay for. This is how I would lead the office that has to see those changes first.</p>
-  <p class="bc">At NYU I reported to the Vice President of Budget, and at CU Boulder to the Vice Chancellor of Budget and Financial Planning. I have also worked inside a Columbia dean&rsquo;s office, negotiated deals across universities, lenders and investors as co-founder and CFO of Foundation Housing, and trained in public administration and policy at NYU Wagner.</p>
+  <p class="bc">At NYU I reported to the Vice President of Budget, and at CU Boulder to the Vice Chancellor of Budget and Financial Planning. I have also worked inside a Columbia dean&rsquo;s office, negotiated deals across universities, lenders and investors as co-founder and CFO of Foundation Housing, and trained in nonprofit financial management and public policy at NYU Wagner.</p>
   <h2>Protect: six pressures Columbia can already track</h2>
   <table>
     <thead><tr><th style="width:21%">Threat</th><th style="width:24%">Columbia figure</th><th>What it could mean (a hypothesis to test)</th></tr></thead>
@@ -1534,7 +1535,7 @@ function spy(){
   ticking=false;
   const d=document.documentElement, k=d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight);
   ringFg.setAttribute("stroke-dashoffset",(50.27*(1-k)).toFixed(2));
-  topBar.classList.toggle("dark",opening.getBoundingClientRect().bottom>64);
+  topBar.classList.toggle("dark",opening.getBoundingClientRect().bottom>64); topBar.classList.toggle("lift",scrollY>4);
   let cur=null; for(const m of marks){ if(m.getBoundingClientRect().top<=innerHeight*.35) cur=m; }
   const id=cur?cur.id:"vision";
   if(id!==last){
