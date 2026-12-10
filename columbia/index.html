@@ -110,7 +110,8 @@ p{margin:0 0 16px}
 .rail ol{list-style:none;margin:0;padding:0}
 .rail .pil{font:600 13.5px/1 var(--sans);color:var(--cobalt);margin:24px 0 8px}
 .rail a{display:block;padding:7px 0 7px 14px;border-left:2px solid var(--faint);color:var(--muted);text-decoration:none;transition:color .35s,border-color .35s}
-.rail a b{font-weight:600;color:var(--ink);margin-right:6px}
+.rail a{display:flex;align-items:baseline}
+.rail a b{flex:none;width:20px;font-weight:600;color:var(--ink)}
 .rail a:hover{color:var(--ink)}
 .rail a.on{color:var(--ink);border-left-color:var(--cobalt);font-weight:500}
 
@@ -435,6 +436,7 @@ dialog.toc::backdrop{background:rgba(13,34,54,.6)}
 .toc-col a b{display:block;font:600 clamp(1.15rem,1.6vw,1.4rem)/1.15 var(--display);letter-spacing:-.02em;transition:color .25s}
 .toc-col a span{display:block;font:400 15px/1.45 var(--sans);color:var(--skymuted);margin-top:5px}
 .toc-col a:hover b{color:var(--sky)}
+.toc-col a b i.n{font-style:normal;display:inline-block;width:.9em}
 .toc-col a.now b::after{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--sky);margin-left:12px;vertical-align:.25em}
 
 /* ---------- brief (PDF) ---------- */
@@ -590,17 +592,17 @@ body.brief .brief-doc{display:block;max-width:1000px;margin:0 auto;padding:6px 8
       <li><a href="#threats" data-for="threats">The threats</a></li>
       <li><a href="#ai" data-for="ai">AI and the business model</a></li>
       <li><a href="#challenge" data-for="challenge">The challenge</a></li>
-      <li><a href="#c1" data-for="c1"><b>1</b>Planning and forecasting</a></li>
-      <li><a href="#c2" data-for="c2"><b>2</b>Leadership and partnership</a></li>
+      <li><a href="#c1" data-for="c1"><b>1</b> Planning and forecasting</a></li>
+      <li><a href="#c2" data-for="c2"><b>2</b> Leadership and partnership</a></li>
     </ol>
     <p class="pil">Fund</p>
     <ol>
-      <li><a href="#c3" data-for="c3"><b>3</b>Decision support</a></li>
-      <li><a href="#c4" data-for="c4"><b>4</b>Efficiencies and resources</a></li>
+      <li><a href="#c3" data-for="c3"><b>3</b> Decision support</a></li>
+      <li><a href="#c4" data-for="c4"><b>4</b> Efficiencies and resources</a></li>
     </ol>
     <p class="pil">Build</p>
     <ol>
-      <li><a href="#c5" data-for="c5"><b>5</b>Leading the office</a></li>
+      <li><a href="#c5" data-for="c5"><b>5</b> Leading the office</a></li>
       <li><a href="#year" data-for="year">The first year</a></li>
     </ol>
     <p class="pil">About</p>
@@ -1197,13 +1199,13 @@ body.brief .brief-doc{display:block;max-width:1000px;margin:0 auto;padding:6px 8
       <li><a href="#threats"><b>The threats</b><span>Six pressures we can already track</span></a></li>
       <li><a href="#ai"><b>AI and the business model</b><span>The one hardest to see</span></a></li>
       <li><a href="#challenge"><b>The challenge</b><span>For me and for the office</span></a></li>
-      <li><a href="#c1"><b>1 Planning and forecasting</b></a></li>
-      <li><a href="#c2"><b>2 Leadership and partnership</b></a></li></ol></div>
+      <li><a href="#c1"><b><i class="n">1</i> Planning and forecasting</b></a></li>
+      <li><a href="#c2"><b><i class="n">2</i> Leadership and partnership</b></a></li></ol></div>
     <div class="toc-col"><h5>Fund.</h5><ol>
-      <li><a href="#c3"><b>3 Decision support</b></a></li>
-      <li><a href="#c4"><b>4 Efficiencies and resources</b></a></li></ol></div>
+      <li><a href="#c3"><b><i class="n">3</i> Decision support</b></a></li>
+      <li><a href="#c4"><b><i class="n">4</i> Efficiencies and resources</b></a></li></ol></div>
     <div class="toc-col"><h5>Build.</h5><ol>
-      <li><a href="#c5"><b>5 Leading the office</b></a></li>
+      <li><a href="#c5"><b><i class="n">5</i> Leading the office</b></a></li>
       <li><a href="#year"><b>The first year</b><span>And how we would know</span></a></li></ol></div>
     <div class="toc-col"><h5>About</h5><ol>
       <li><a href="#about"><b>The experience behind it</b></a></li>
