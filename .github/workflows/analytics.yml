@@ -1,0 +1,35 @@
+# After every push, make sure every page carries the Cloudflare Web Analytics
+# snippet (tools/add-analytics.py). If a page was missing it, commit the fix and
+# ask GitHub Pages to rebuild, since a commit made here does not start a build.
+name: Add analytics to every page
+
+on:
+  push:
+    branches: [main]
+    paths: ["**.html", "tools/add-analytics.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  analytics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add the snippet where it is missing
+        run: python tools/add-analytics.py
+      - name: Commit and rebuild the site if anything changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then
+            echo "Every page already has the snippet."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Add analytics to new pages"
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds"
