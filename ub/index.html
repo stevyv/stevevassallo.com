@@ -1,0 +1,1243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UB Chief of Staff to the President: An Independent Perspective | Steve Vassallo</title>
+<meta name="description" content="How Steve Vassallo sees the University at Buffalo today, what is likely to reach the President's desk, and how he would run the Office of the President.">
+<meta name="theme-color" content="#0D2236">
+<meta property="og:type" content="website">
+<meta property="og:title" content="UB Chief of Staff to the President: An Independent Perspective">
+<meta property="og:description" content="How Steve Vassallo sees the University at Buffalo today, what is likely to reach the President's desk, and how he would run the Office of the President.">
+<meta property="og:url" content="https://sjvassallo.com/ub/">
+<meta property="og:image" content="https://sjvassallo.com/ub/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D2236'/%3E%3Crect x='14' y='17' width='36' height='6' rx='3' fill='%23fff'/%3E%3Crect x='14' y='29' width='26' height='6' rx='3' fill='%238CC2FF'/%3E%3Crect x='14' y='41' width='32' height='6' rx='3' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=Inter+Tight:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  a candidate for chief of staff, thinking in the open; warm, discreet, in service of the President's agenda
+   IDEA   Listen, Align, Deliver: where UB stands, what reaches the President's desk, who is around the table, how the office runs
+   COLOUR white ground, navy #0D2236 bands, blue #005BBB for marks and links, #8CC2FF on navy; one hue per lane, used the same way everywhere
+   TYPE   Inter Tight (display) + Newsreader (reading) + IBM Plex Sans (interface, figures)
+   LAYOUT one reading column for the argument; full width for the calendar, the map and the grid; rail on laptops, contents panel on phones */
+:root{
+  color-scheme:light;
+  --paper:#FFFFFF; --panel:#F2F5F7; --ink:#0F1D28; --body:#22313C; --muted:#4F5F6B; --rule:#D5DCE1; --faint:#E7ECEF;
+  --dark:#0D2236; --glow:#1D4468; --ondark:#E3EBF2; --ondark2:#B7C7D4;
+  --accent:#005BBB; --accent-on-dark:#8CC2FF; --tint:#DCEBFA;
+  /* lanes: the same meaning in the calendar, the issues and the map */
+  --plan:#005BBB; --state:#6E55A3; --fed:#B4532A; --gov:#52626E; --campus:#2F7D5B; --ai:#A0467A; --region:#1F7A85;
+  --serif:'Newsreader',Georgia,serif; --display:'Inter Tight','Helvetica Neue',Arial,sans-serif; --sans:'IBM Plex Sans',system-ui,sans-serif;
+  --gut:clamp(18px,4vw,56px); --ease:cubic-bezier(.22,.8,.24,1); --col:48rem;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 21px/1.62 var(--serif);font-optical-sizing:auto;text-rendering:optimizeLegibility}
+::selection{background:var(--tint);color:var(--ink)}
+a{color:var(--ink);text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:3px}
+[tabindex="-1"]:focus{outline:none}
+.open :focus-visible,.toc :focus-visible,.foot :focus-visible,.chap-head :focus-visible,.top.dark :focus-visible,.sdetail :focus-visible{outline-color:var(--accent-on-dark)}
+h1,h2,h3,h4,h5{margin:0;font-weight:600}
+p{margin:0 0 16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:16px;top:-80px;z-index:100;background:var(--paper);color:var(--ink);font:600 16px/1 var(--sans);padding:14px 18px;border-radius:10px;box-shadow:0 8px 24px rgba(13,34,54,.3);transition:top .2s}
+.skip:focus{top:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+.cite{font:600 .62em/1 var(--sans);vertical-align:super;margin-left:2px;text-decoration:none;color:var(--accent);white-space:nowrap}
+.cite:hover{text-decoration:underline}
+.cite.c2{margin-left:0}
+.cite.c2::before{content:",\00a0";color:var(--muted)}
+.open .cite,.chap-head .cite,.box.dk .cite{color:var(--accent-on-dark)}
+.est{font:500 .8em/1 var(--sans);color:var(--muted);white-space:nowrap}
+
+/* ---------- header ---------- */
+#veil{position:fixed;inset:0;z-index:35;background:var(--paper);opacity:0;pointer-events:none;transition:opacity .2s ease}
+#veil.on{opacity:1}
+.top{position:fixed;inset:0 0 auto 0;z-index:40;height:64px;display:flex;align-items:center;gap:20px;padding:0 var(--gut);background:rgba(255,255,255,.93);backdrop-filter:saturate(1.5) blur(14px);-webkit-backdrop-filter:saturate(1.5) blur(14px);border-bottom:1px solid var(--rule);transition:background .5s ease,border-color .5s ease}
+.top.dark{background:rgba(13,34,54,0);border-bottom-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+.top.dark.lift{background:rgba(13,34,54,.9);border-bottom-color:rgba(255,255,255,.12);backdrop-filter:saturate(1.2) blur(14px);-webkit-backdrop-filter:saturate(1.2) blur(14px)}
+.brand{font:600 18px/1 var(--display);letter-spacing:-.02em;color:var(--ink);text-decoration:none;white-space:nowrap;transition:color .5s}
+.top.dark .brand{color:#fff}
+.here{flex:1;overflow:hidden;height:24px;font:500 16px/24px var(--sans);color:var(--ink);text-align:center;position:relative}
+.here span{position:absolute;inset:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:opacity .45s ease,transform .55s var(--ease)}
+.here span.out{opacity:0;transform:translateY(-60%)}
+.here span.pre{opacity:0;transform:translateY(60%)}
+.top.dark .here{visibility:hidden}
+.acts{display:flex;align-items:center;gap:8px;margin-left:auto}
+.btn{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:500 16px/1 var(--sans);text-decoration:none;cursor:pointer;transition:border-color .25s,background .25s,color .25s}
+.btn:hover{border-color:var(--ink);color:var(--ink)}
+.top.dark .btn{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.3);color:#fff}
+.top.dark .btn:hover{border-color:#fff}
+.ring{width:18px;height:18px;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:2.5}
+.ring .bg{stroke:currentColor;opacity:.25}
+.ring .fg{stroke:var(--accent);stroke-linecap:round}
+.top.dark .ring .fg{stroke:var(--accent-on-dark)}
+#prog{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--accent);z-index:41;pointer-events:none}
+.top.dark + #prog{background:var(--accent-on-dark)}
+
+/* ---------- opening: Listen. Align. Deliver. ---------- */
+.open{position:relative;background:radial-gradient(90% 80% at 88% 0%,var(--glow) 0%,rgba(29,68,104,0) 62%),var(--dark);color:#fff;padding:108px var(--gut) 44px;min-height:min(100svh,1000px);display:flex;flex-direction:column}
+.open-in{max-width:1320px;width:100%;margin:0 auto;flex:1;display:flex;flex-direction:column;justify-content:center}
+.kick{font:400 20px/1.45 var(--sans);color:var(--accent-on-dark);margin:0 0 clamp(20px,3vh,36px);max-width:60ch;width:fit-content}
+.doors{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.18)}
+.door{border-bottom:1px solid rgba(255,255,255,.18)}
+.door a{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:12px 48px;align-items:center;padding:clamp(6px,1.1vh,14px) 0;color:inherit;text-decoration:none}
+.word{display:block;overflow:hidden;font:600 clamp(4rem,9.2vw,8.8rem)/.96 var(--display);letter-spacing:-.045em;padding-bottom:.06em}
+.word span{display:inline-block;animation:wrise 1s var(--ease) both;transition:color .3s,transform .5s var(--ease)}
+.door:nth-child(2) .word span{animation-delay:.09s}.door:nth-child(3) .word span{animation-delay:.18s}
+.dsc{animation:rise 1s .2s var(--ease) both}
+.door:nth-child(2) .dsc{animation-delay:.29s}.door:nth-child(3) .dsc{animation-delay:.38s}
+@keyframes wrise{from{transform:translateY(105%)}to{transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.door a:hover .word span,.door a:focus-visible .word span{color:var(--accent-on-dark);transform:translateX(.06em)}
+.dsc{display:flex;flex-direction:column;gap:10px;font:400 clamp(20px,1.65vw,24px)/1.45 var(--serif);color:var(--ondark);max-width:38ch}
+.go{font:500 17px/1.4 var(--sans);color:var(--accent-on-dark);display:block}
+.go i{font-style:normal;display:inline-block;margin-left:6px;transition:transform .3s var(--ease)}
+.door a:hover .go i{transform:translateX(6px)}
+.open-foot{padding-top:clamp(32px,5vh,64px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px 48px;align-items:start;animation:rise 1.1s .5s var(--ease) both}
+.lede{font:400 clamp(21px,1.75vw,25px)/1.55 var(--serif);color:#F1F5F9;max-width:52ch;margin:0}
+.cred{font:400 19.5px/1.6 var(--sans);color:var(--ondark2);margin:0;border-left:3px solid var(--accent-on-dark);padding-left:20px}
+.indep{font:400 16.5px/1.55 var(--sans);color:var(--ondark2);margin:16px 0 0}
+.open-foot .indep{border-left:3px solid transparent;padding-left:20px}
+
+/* ---------- shell and rail ---------- */
+.shell{max-width:1360px;margin:0 auto;padding:0 var(--gut)}
+.rail{display:none}
+@media (min-width:1180px){
+  .shell{display:grid;grid-template-columns:200px minmax(0,1fr);gap:72px}
+  .rail{display:block}
+  .here{visibility:hidden}
+}
+.rail nav{position:sticky;top:100px;padding:56px 0 40px;font:400 16.5px/1.35 var(--sans);max-height:calc(100vh - 110px);overflow:auto;scrollbar-width:none}
+.rail ol{list-style:none;margin:0;padding:0}
+.rail a{display:flex;align-items:baseline;padding:8px 0 8px 14px;border-left:2px solid var(--faint);color:var(--muted);text-decoration:none;transition:color .35s,border-color .35s}
+.rail a b{flex:none;width:22px;font-weight:600;color:var(--ink)}
+.rail a:hover{color:var(--ink)}
+.rail a.on{color:var(--accent);border-left-color:var(--accent);font-weight:500}
+.rail a.on b{color:var(--accent)}
+.rail a:focus-visible{outline-offset:-3px}
+
+/* ---------- sections ---------- */
+main{padding-bottom:40px}
+.sec{padding:clamp(72px,8vw,112px) 0 0}
+.col{max-width:var(--col)}
+.eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0 0 18px;font:600 17px/1 var(--sans);color:var(--accent)}
+.eyebrow b{display:inline-grid;place-items:center;height:32px;min-width:32px;padding:0 11px;border-radius:999px;background:var(--dark);color:#fff;font-weight:600}
+h2{font:600 clamp(2.3rem,4.2vw,3.5rem)/1.05 var(--display);letter-spacing:-.035em;max-width:22ch;margin:0 0 24px}
+h3{font:600 clamp(1.55rem,2.3vw,2rem)/1.15 var(--display);letter-spacing:-.025em;margin:clamp(52px,6vw,80px) 0 18px;max-width:32ch}
+h4{font:600 1.3rem/1.25 var(--display);letter-spacing:-.018em}
+.lead{font:400 clamp(1.5rem,2.15vw,1.85rem)/1.42 var(--serif);color:var(--ink);margin:0 0 22px}
+.col p{color:var(--body)}
+.note{font:400 19.5px/1.55 var(--sans);color:var(--muted)}
+.src{font:400 17.5px/1.5 var(--sans);color:var(--muted);margin:12px 0 0}
+.chap-head{margin-top:clamp(72px,9vw,120px);background:var(--dark);color:#fff;border-radius:24px;padding:clamp(28px,4vw,52px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px 48px;align-items:end;position:relative;overflow:hidden}
+.chap-head::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 100% at 100% 0%,var(--glow) 0%,rgba(29,68,104,0) 70%);pointer-events:none}
+.chap-head>*{position:relative}
+.chap-head .eyebrow{color:var(--accent-on-dark);font:600 17px/1.3 var(--sans)}
+.chap-head .eyebrow b{background:var(--accent-on-dark);color:var(--dark);font:600 17px/1 var(--sans)}
+.chap-head h2{color:#fff;margin:0;font-size:clamp(2.3rem,4.2vw,3.6rem);line-height:1;letter-spacing:-.04em}
+.chap-head p{font:400 clamp(20px,1.7vw,24px)/1.5 var(--serif);color:var(--ondark);margin:0}
+.chap-head small{display:block;font:500 17px/1.4 var(--sans);color:var(--accent-on-dark);margin-top:12px}
+
+/* key figures */
+.kfig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;margin-top:32px;border-top:2px solid var(--ink)}
+.kfig div{padding:16px 0 18px;border-bottom:1px solid var(--rule)}
+.kfig b{display:block;font:500 clamp(2rem,3.2vw,2.7rem)/1 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.kfig b small{font:500 .45em/1 var(--sans);letter-spacing:0;color:var(--muted);margin-right:8px}
+.kfig span{display:block;font:400 19px/1.45 var(--sans);color:var(--muted);margin-top:8px}
+.kfig span em{font-style:normal;color:var(--ink)}
+
+/* charts */
+figure.chart{margin:56px 0 0;padding:0}
+figure.chart h3{margin:0 0 6px}
+figure.chart .sub{font:400 19.5px/1.5 var(--sans);color:var(--muted);margin:0 0 14px;max-width:62ch}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;font:400 17.5px/1.3 var(--sans);color:var(--muted);margin:0 0 8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+.cv{width:100%}
+.cv svg{width:100%;height:auto;display:block}
+.cv svg text{font-family:var(--sans)}
+figure.chart figcaption{font:400 17.5px/1.5 var(--sans);color:var(--muted);margin-top:10px;max-width:70ch}
+details.data{margin-top:10px;font:400 17.5px/1.5 var(--sans)}
+details.data summary{cursor:pointer;color:var(--ink);font-weight:500;width:fit-content}
+details.data summary:hover{color:var(--accent)}
+.tblwrap{overflow-x:auto}
+table.figs{width:100%;border-collapse:collapse;font:400 18.5px/1.45 var(--sans);margin-top:8px}
+table.figs th,table.figs td{padding:10px 14px 10px 0;border-bottom:1px solid var(--faint);text-align:left;vertical-align:top}
+table.figs th{font-weight:600;color:var(--muted);font-size:17px;border-bottom:1px solid var(--ink)}
+table.figs td.v,table.figs th.v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.figs td.v{font-weight:600}
+table.figs td i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:9px}
+
+/* what the budget report flags */
+.flags{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.flag{background:var(--panel);border-radius:18px;padding:24px 22px 22px}
+.flag b{display:block;font:500 clamp(1.9rem,2.6vw,2.4rem)/1 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.flag b small{display:block;font:500 16px/1.2 var(--sans);letter-spacing:0;color:var(--muted);margin-bottom:8px}
+.flag p{font:400 18.5px/1.5 var(--sans);color:var(--body);margin:12px 0 0}
+.closing{margin-top:28px;max-width:var(--col);font:500 clamp(1.3rem,1.9vw,1.55rem)/1.5 var(--serif);color:var(--ink);padding:4px 0 4px 22px;border-left:3px solid var(--accent)}
+
+/* ---------- the calendar ---------- */
+.tlwrap{position:relative;margin-top:30px}
+.tlhint{display:none;align-items:center;gap:8px;font:500 16px/1.3 var(--sans);color:var(--accent);margin:0 0 10px}
+.tlwrap.can .tlhint{display:flex}
+.tlhint i{font-style:normal;display:inline-block;animation:nudge 1.6s var(--ease) 3}
+@keyframes nudge{50%{transform:translateX(6px)}}
+.tlscroll{overflow-x:auto;border:1px solid var(--rule);border-radius:18px;background:var(--paper);scrollbar-width:thin}
+.tlwrap.can::after{content:"";position:absolute;right:1px;bottom:1px;top:auto;height:calc(100% - 2px);width:44px;border-radius:0 18px 18px 0;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.95));pointer-events:none;transition:opacity .3s}
+.tlwrap.can .tlhint + .tlscroll{position:relative}
+.tlwrap.can.end::after{opacity:0}
+.tlgrid{--lab:150px;min-width:940px}
+.tlhead,.tllane{display:grid;grid-template-columns:var(--lab) minmax(0,1fr)}
+.tllane{border-top:1px solid var(--rule)}
+.tllabel{position:sticky;left:0;z-index:2;background:var(--paper);padding:16px 10px 14px 16px;font:600 15.5px/1.25 var(--sans);color:var(--ink);border-right:1px solid var(--rule);display:flex;gap:9px;align-items:flex-start}
+.tllabel i{flex:none;width:11px;height:11px;border-radius:50%;background:var(--c);margin-top:4px}
+.tlhead .tllabel{font-weight:500;color:var(--muted);background:var(--panel)}
+.tlmonths{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));background:var(--panel)}
+.tlmonths span{padding:12px 4px 11px 10px;font:500 14.5px/1.2 var(--sans);color:var(--muted);border-left:1px solid var(--rule)}
+.tlmonths span:first-child{border-left:0}
+.tlmonths span b{color:var(--ink);font-weight:600}
+.tltrack{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:2px 0;padding:8px 0;align-items:start;
+  background-image:linear-gradient(90deg,var(--faint) 1px,transparent 1px);background-size:calc(100% / 13) 100%}
+.ms{grid-column:var(--s) / span var(--n);grid-row:var(--r);display:flex;flex-direction:column;gap:7px;text-align:left;margin:0 3px;padding:9px 8px 9px;border:0;border-radius:10px;background:transparent;font:500 15px/1.25 var(--sans);color:var(--ink);cursor:pointer;transition:background .2s,box-shadow .2s}
+.ms .mk{display:block;height:10px;position:relative}
+.ms .mk i{position:absolute;left:0;top:0;height:10px;min-width:10px;width:var(--w,10px);border-radius:5px;background:var(--c)}
+.ms.rec .mk i{width:100%;height:4px;top:3px;border-radius:2px;background:repeating-linear-gradient(90deg,var(--c) 0 9px,transparent 9px 15px)}
+.ms:hover{background:color-mix(in srgb,var(--c) 9%,#fff)}
+.ms[aria-pressed="true"]{background:color-mix(in srgb,var(--c) 13%,#fff);box-shadow:inset 0 0 0 2px var(--c)}
+.ms:focus-visible{outline-offset:-1px}
+.tldetail{margin-top:14px;background:var(--panel);border-radius:18px;padding:24px 26px 22px;border-left:5px solid var(--c);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:10px 40px;align-items:start}
+.tldetail .lane{font:600 16px/1.2 var(--sans);color:var(--c);margin:0 0 8px;display:flex;align-items:center;gap:8px}
+.tldetail .lane i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.tldetail h4{font-size:1.5rem;margin:0 0 6px}
+.tldetail .when{font:400 18px/1.4 var(--sans);color:var(--muted);margin:0}
+.tldetail .k{font:600 16px/1.2 var(--sans);color:var(--muted);margin:2px 0 8px}
+.tldetail .what{font:400 21px/1.5 var(--serif);color:var(--ink);margin:0}
+.tlkey{display:flex;flex-wrap:wrap;gap:6px 22px;font:400 16.5px/1.3 var(--sans);color:var(--muted);margin:14px 0 0}
+.tlkey span{display:inline-flex;align-items:center;gap:8px}
+.tlkey i{display:inline-block;height:10px;border-radius:5px;background:var(--muted)}
+.tlkey .p i{width:10px}.tlkey .r i{width:34px}.tlkey .c i{width:34px;height:4px;border-radius:2px;background:repeating-linear-gradient(90deg,var(--muted) 0 9px,transparent 9px 15px)}
+
+/* ---------- issue radar ---------- */
+.issues{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}
+.issue{border:1px solid var(--rule);border-top:4px solid var(--c);border-radius:6px 6px 18px 18px;padding:22px 24px 20px;background:var(--paper);display:flex;flex-direction:column}
+.issue .tag{display:flex;align-items:center;gap:10px;font:600 15.5px/1.25 var(--sans);color:var(--muted);margin:0 0 10px}
+.issue .tag i{flex:none;width:12px;height:12px;border-radius:50%;background:var(--c)}
+.issue h3{margin:0;font-size:clamp(1.45rem,2vw,1.75rem)}
+.issue .big{font:500 clamp(2rem,2.8vw,2.5rem)/1 var(--display);letter-spacing:-.04em;margin:18px 0 0;font-variant-numeric:tabular-nums;color:var(--ink)}
+.issue .big small{display:block;font:400 18.5px/1.45 var(--sans);letter-spacing:0;color:var(--muted);margin-top:8px}
+.issue ul{margin:14px 0 0;padding-left:20px;font:400 19px/1.5 var(--sans);color:var(--body)}
+.issue li+li{margin-top:6px}
+.who{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0;padding:0}
+.issue ul.who{padding:0;margin-top:16px}
+.who li{font:500 15px/1.2 var(--sans);color:var(--body);background:var(--panel);border-radius:6px;padding:6px 9px;margin:0}
+.issue .tail{margin-top:auto;padding-top:18px}
+.issue h4{font:600 16px/1.2 var(--sans);letter-spacing:0;color:var(--c);margin:0 0 6px;padding-top:14px;border-top:1px solid var(--faint)}
+.issue .help{font:400 20.5px/1.5 var(--serif);color:var(--ink);margin:0}
+
+/* ---------- stakeholders ---------- */
+.smap{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:24px;align-items:start;margin-top:30px}
+.band{border-radius:44px;padding:16px 20px 20px;display:flex;flex-direction:column;align-items:center;gap:12px;width:100%}
+.b3{background:#EEF2F5}.b2{background:#DEE7EE}.b1{background:#CCDBE8}
+.bl{font:600 15.5px/1.2 var(--sans);color:var(--muted);margin:2px 0 0;text-align:center}
+.b1>.bl{color:var(--body)}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.nd{display:inline-flex;align-items:center;gap:9px;padding:10px 15px;border-radius:999px;border:1px solid transparent;background:#fff;font:500 16px/1.2 var(--sans);color:var(--ink);cursor:pointer;text-align:left;box-shadow:0 1px 2px rgba(13,34,54,.1);transition:background .2s,color .2s,box-shadow .2s}
+.nd i{flex:none;width:10px;height:10px;border-radius:50%;background:var(--c)}
+.nd:hover{box-shadow:0 0 0 2px var(--c)}
+.nd[aria-pressed="true"]{background:var(--dark);color:#fff}
+.nd[aria-pressed="true"] i{box-shadow:0 0 0 2px #fff}
+.pres{padding:16px 30px;border-radius:999px;border:0;background:var(--accent);color:#fff;font:600 1.35rem/1 var(--display);letter-spacing:-.02em;cursor:pointer;box-shadow:0 0 0 6px rgba(0,91,187,.18);transition:box-shadow .2s}
+.pres:hover,.pres[aria-pressed="true"]{box-shadow:0 0 0 6px rgba(0,91,187,.36)}
+.sdetail{background:var(--dark);color:#fff;border-radius:22px;padding:28px 28px 26px;position:sticky;top:96px;overflow:hidden}
+.sdetail::before{content:"";position:absolute;inset:0;background:radial-gradient(80% 70% at 100% 0%,var(--glow) 0%,rgba(29,68,104,0) 72%);pointer-events:none}
+.sdetail>*{position:relative}
+.sdetail .ringname{font:600 16px/1.2 var(--sans);color:var(--accent-on-dark);margin:0 0 10px}
+.sdetail h4{font-size:1.6rem;line-height:1.15;margin:0 0 6px;color:#fff}
+.sdetail .k{font:600 15.5px/1.2 var(--sans);color:var(--ondark2);margin:18px 0 6px;padding-top:16px;border-top:1px solid rgba(255,255,255,.18)}
+.sdetail p.v{font:400 20px/1.5 var(--serif);color:var(--ondark);margin:0}
+.sacc{display:none;margin-top:24px}
+.sacc h4{font:600 17px/1.2 var(--sans);letter-spacing:0;color:var(--accent);margin:26px 0 8px}
+.sacc details{border-bottom:1px solid var(--rule)}
+.sacc h4 + details{border-top:2px solid var(--ink)}
+.sacc summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;padding:15px 0;font:500 18.5px/1.3 var(--sans);color:var(--ink)}
+.sacc summary::-webkit-details-marker{display:none}
+.sacc summary i{flex:none;width:10px;height:10px;border-radius:50%;background:var(--c)}
+.sacc summary::after{content:"+";margin-left:auto;font:400 24px/1 var(--sans);color:var(--muted)}
+.sacc details[open] summary::after{content:"\2212"}
+.sacc dl{margin:0 0 16px 20px}
+.sacc dt{font:600 15.5px/1.2 var(--sans);color:var(--muted);margin:10px 0 4px}
+.sacc dd{margin:0;font:400 19px/1.5 var(--serif);color:var(--body)}
+
+/* ---------- the office ---------- */
+.rhythm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
+.rh{padding:22px 22px 6px 0}
+.rh+.rh{padding-left:22px;border-left:1px solid var(--rule)}
+.rh .when{font:600 clamp(1.5rem,2.2vw,1.9rem)/1 var(--display);letter-spacing:-.03em;margin-bottom:12px}
+.rh .when::before{content:"";display:block;width:28px;height:3px;background:var(--accent);border-radius:2px;margin-bottom:14px}
+.rh p{font:400 19.5px/1.55 var(--sans);color:var(--body);margin:0}
+.steps{list-style:none;margin:26px 0 0;padding:0;max-width:56rem}
+.steps li{display:grid;grid-template-columns:170px minmax(0,1fr);gap:4px 48px;position:relative;padding:0 0 28px}
+.steps li::before{content:"";position:absolute;left:193px;top:12px;bottom:-12px;width:2px;background:var(--rule)}
+.steps li:last-child::before{display:none}
+.steps .d{font:600 clamp(1.25rem,1.8vw,1.5rem)/1.3 var(--display);letter-spacing:-.02em;color:var(--ink);text-align:right}
+.steps .t{position:relative;font:400 20.5px/1.55 var(--serif);color:var(--body)}
+.steps .t::before{content:"";position:absolute;left:-31px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+.steps .t b{display:block;font:600 16px/1.3 var(--sans);color:var(--accent);margin-bottom:4px}
+.boxes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:clamp(52px,6vw,80px)}
+.box{border-radius:20px;padding:clamp(22px,3vw,32px);background:var(--panel)}
+.box.dk{background:var(--dark);color:#fff}
+.box .k{font:600 16.5px/1.3 var(--sans);color:var(--accent);margin:0 0 10px}
+.box.dk .k{color:var(--accent-on-dark)}
+.box p{font:400 21px/1.6 var(--serif);color:var(--body);margin:0}
+.box.dk p{color:var(--ondark)}
+.box p b{font:600 1.15em/1.3 var(--display);letter-spacing:-.015em;color:var(--ink)}
+.box.dk p b{color:#fff}
+.kpis{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.kpis li{background:var(--panel);border-radius:14px;padding:18px 18px;font:500 18.5px/1.35 var(--sans);color:var(--ink)}
+.kpis li::before{content:"";display:block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-bottom:12px}
+
+/* ---------- about: the whole university ---------- */
+.ukey{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;margin:30px 0 0;font:500 17px/1.3 var(--sans);color:var(--body)}
+.ukey span{display:inline-flex;align-items:center;gap:9px}
+.ukey i{display:inline-block;width:22px;height:16px;border-radius:5px;border:2px solid var(--dark);background:var(--dark)}
+.ukey .o i{background:var(--paper)}
+.ukey button{margin-left:auto}
+.chipbtn{font:500 16.5px/1 var(--sans);padding:11px 16px;border-radius:999px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);cursor:pointer;transition:border-color .25s}
+.chipbtn:hover{border-color:var(--ink)}
+.ugrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.tile{display:block;width:100%;text-align:left;border-radius:16px;padding:18px 44px 18px 20px;border:2px solid var(--dark);background:var(--dark);color:#fff;cursor:pointer;position:relative;transition:box-shadow .2s,background .2s}
+.tile.served{background:var(--paper);color:var(--ink)}
+.tile:hover{box-shadow:0 0 0 3px var(--tint)}
+.tile:focus-visible{outline-offset:2px}
+.tile::after{content:"+";position:absolute;right:16px;top:13px;font:400 26px/1 var(--sans);color:var(--accent-on-dark)}
+.tile.served::after{color:var(--accent)}
+.tile[aria-expanded="true"]::after{content:"\2212"}
+.tile b{display:block;font:600 1.16rem/1.25 var(--display);letter-spacing:-.012em}
+.tile .where{display:block;font:400 16px/1.4 var(--sans);color:var(--ondark2);margin-top:7px}
+.tile.served .where{color:var(--muted)}
+.tile .more{display:none;font:400 18px/1.5 var(--sans);color:#fff;margin:12px -24px 0 0;padding-top:12px;border-top:1px solid rgba(255,255,255,.25)}
+.tile.served .more{color:var(--body);border-top-color:var(--rule)}
+.tile[aria-expanded="true"] .more{display:block}
+.tile .more .cite{color:var(--accent-on-dark)}
+.about{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(32px,4vw,56px);align-items:start;margin-top:clamp(52px,6vw,80px)}
+.about h3{margin-top:0}
+.about .prose p{color:var(--body)}
+.about .prose h3{margin-top:44px}
+.pubs{list-style:none;margin:20px 0 0;padding:0;border-top:1px solid var(--ink);font:400 17.5px/1.5 var(--sans);color:var(--body)}
+.pubs li{padding:12px 0;border-bottom:1px solid var(--rule)}
+.personal{margin:36px 0 0;font:400 clamp(1.3rem,1.8vw,1.5rem)/1.5 var(--serif);font-style:italic;color:var(--ink);padding:4px 0 4px 22px;border-left:3px solid var(--accent)}
+.aboutcard{background:var(--panel);border-radius:20px;padding:30px;position:sticky;top:96px}
+.ac-name{font:600 1.9rem/1.1 var(--display);letter-spacing:-.03em;margin:0 0 6px}
+.ac-sub{font:500 18px/1.4 var(--sans);color:var(--accent);margin:0 0 18px}
+.aboutcard ul{list-style:none;margin:0 0 18px;padding:0;font:400 18px/1.45 var(--sans);color:var(--ink)}
+.aboutcard li{padding:11px 0;border-top:1px solid var(--rule)}
+.aboutcard li small{display:block;font-size:16.5px;color:var(--muted);margin-top:2px}
+.ac-h{font:600 16px/1.2 var(--sans);color:var(--muted);margin:0 0 6px}
+.ac-contact{font:500 18px/1.75 var(--sans);margin:0;padding-top:14px;border-top:1px solid var(--rule)}
+
+/* ---------- sources ---------- */
+.sources{font:400 18px/1.55 var(--sans);columns:2 380px;column-gap:48px;margin:8px 0 0;padding-left:24px;color:var(--body)}
+.sources li{break-inside:avoid;margin-bottom:12px;scroll-margin-top:96px}
+.sources li:target{background:var(--tint);border-radius:6px;box-shadow:0 0 0 6px var(--tint)}
+.sources li span{display:block;color:var(--muted)}
+.sources a{overflow-wrap:anywhere}
+.methods{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--ink);max-width:56rem}
+.methods li{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:4px 24px;padding:14px 0;border-bottom:1px solid var(--rule);font:400 18.5px/1.55 var(--sans);color:var(--body)}
+.methods b{font-weight:600;color:var(--ink)}
+.foot{background:var(--dark);color:var(--ondark2);margin-top:96px;padding:56px var(--gut) 64px;font:400 18px/1.6 var(--sans);border-top:4px solid var(--accent)}
+.foot-in{max-width:1360px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 56px}
+.foot b{color:#fff;font-weight:600}
+.foot a{color:#fff;text-decoration-color:var(--accent-on-dark)}
+.foot a:hover{color:var(--accent-on-dark)}
+.foot p{margin:0 0 10px}
+a[href^="mailto:"]{overflow-wrap:anywhere}
+
+/* ---------- contents panel ---------- */
+dialog.toc{border:0;padding:0;margin:0;width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;background:var(--dark);color:#fff;overflow:auto}
+dialog.toc[open]{display:flex;flex-direction:column;animation:tocin .5s var(--ease)}
+dialog.toc.closing{animation:tocout .26s ease forwards}
+dialog.toc::backdrop{background:rgba(13,34,54,.6)}
+@keyframes tocin{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
+@keyframes tocout{to{opacity:0;transform:translateY(-10px)}}
+.toc-top{height:64px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 var(--gut);border-bottom:1px solid rgba(255,255,255,.16)}
+.toc-top .brand{color:#fff}
+.toc-top .btn{background:transparent;border-color:rgba(255,255,255,.3);color:#fff}
+.toc-in{flex:1;max-width:1100px;width:100%;margin:0 auto;padding:clamp(28px,5vh,64px) var(--gut) 56px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px;align-content:center}
+.toc-col h5{font:600 clamp(1.8rem,2.6vw,2.4rem)/1 var(--display);letter-spacing:-.035em;color:#fff;margin:0 0 14px;padding-bottom:14px;border-bottom:3px solid var(--accent-on-dark)}
+.toc-col ol{list-style:none;margin:0;padding:0}
+.toc-col li+li{margin-top:18px}
+.toc-col a{display:block;color:#fff;text-decoration:none}
+.toc-col a b{display:block;font:600 clamp(1.15rem,1.6vw,1.4rem)/1.15 var(--display);letter-spacing:-.02em;transition:color .25s}
+.toc-col a span{display:block;font:400 16.5px/1.45 var(--sans);color:var(--ondark2);margin-top:5px}
+.toc-col a:hover b{color:var(--accent-on-dark)}
+.toc-col a b i.n{font-style:normal;display:inline-block;width:1.1em;color:var(--accent-on-dark)}
+.toc-col a.now b::after{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--accent-on-dark);margin-left:12px;vertical-align:.25em}
+
+/* ---------- narrower screens ---------- */
+@media (max-width:1100px){
+  .flags{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .about{grid-template-columns:minmax(0,1fr)}
+  .aboutcard,.sdetail{position:static}
+  .smap{grid-template-columns:minmax(0,1fr)}
+  .rhythm{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rh:nth-child(3){padding-left:0;border-left:0}
+  .rh:nth-child(n+3){border-top:1px solid var(--rule)}
+  .kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .ugrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:860px){
+  body{font-size:20px}
+  html{scroll-padding-top:70px}
+  .top{height:58px;gap:12px}
+  .brand{font-size:17px}
+  .btn{height:42px;padding:0 15px;font-size:15.5px}
+  .top:not(.dark) .brand{display:none}
+  .here{text-align:left;font-size:16.5px}
+  .open{padding-top:92px;min-height:auto}
+  .door a{grid-template-columns:minmax(0,1fr);gap:6px;padding:16px 0 18px}
+  .word{font-size:clamp(3.4rem,19vw,6.2rem)}
+  .open-foot{grid-template-columns:minmax(0,1fr)}
+  .open-foot .indep{padding-left:0;border:0}
+  .chap-head{grid-template-columns:minmax(0,1fr)}
+  .issues,.boxes{grid-template-columns:minmax(0,1fr)}
+  .kfig{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}
+  .methods li{grid-template-columns:minmax(0,1fr)}
+  .tldetail{grid-template-columns:minmax(0,1fr)}
+  .tlgrid{--lab:112px;min-width:1010px}
+  .tllabel{padding-left:12px;font-size:14.5px}
+  .steps li{grid-template-columns:minmax(0,1fr);padding-left:30px}
+  .steps li::before{left:6px}
+  .steps .d{text-align:left}
+  .steps .d::before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+  .steps .t::before{display:none}
+  .foot-in{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:700px){
+  .toc-in{grid-template-columns:minmax(0,1fr);gap:28px}
+  .rhythm{grid-template-columns:minmax(0,1fr)}
+  .rh+.rh{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  table.figs{font-size:16px}
+  .ukey button{margin-left:0}
+}
+@media (max-width:639px){
+  .smap{display:none}
+  .sacc{display:block}
+}
+@media (max-width:560px){
+  .flags,.ugrid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:420px){
+  .kfig,.kpis{grid-template-columns:minmax(0,1fr)}
+}
+
+/* ---------- printing ---------- */
+@media print{
+  .top,.rail,.toc,#veil,#prog,.skip,.tlwrap,.tldetail,.tlkey,.smap,.ukey button,details.data summary{display:none!important}
+  .shell{display:block}
+  .open{min-height:0;padding-top:24px}
+  .word span,.dsc,.open-foot{animation:none!important}
+  .sacc{display:block}
+  .sacc summary::after,.tile::after{content:none}
+  .tile .more{display:block}
+  .aboutcard{position:static}
+  .issue,.flag,.chap-head,.box,figure.chart,.kfig,.rh,.steps li,.tile,.aboutcard,.sacc details,.sources li{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<div id="veil" aria-hidden="true"></div>
+
+<header class="top dark" id="top">
+  <a class="brand" href="#overview">Steve Vassallo</a>
+  <div class="here" id="here" aria-hidden="true"></div>
+  <div class="acts">
+    <button class="btn" id="tocBtn" type="button" aria-haspopup="dialog" aria-controls="toc">
+      <svg class="ring" viewBox="0 0 20 20" aria-hidden="true"><circle class="bg" cx="10" cy="10" r="8"/><circle class="fg" id="ringFg" cx="10" cy="10" r="8" stroke-dasharray="50.27" stroke-dashoffset="50.27"/></svg>
+      Contents
+    </button>
+  </div>
+</header>
+<div id="prog" aria-hidden="true"></div>
+
+<!-- 0. OPENING -->
+<section class="open" id="overview" data-title="Overview" aria-labelledby="h-open" tabindex="-1">
+  <div class="open-in">
+    <p class="kick">An independent perspective on UB&rsquo;s Chief of Staff to the President, by Steve Vassallo. December 2026.</p>
+    <h1 id="h-open" class="sr">UB Chief of Staff to the President: Listen, Align, Deliver</h1>
+    <ul class="doors">
+      <li class="door"><a href="#stakeholders"><span class="word"><span>Listen.</span></span><span class="dsc">Help the President hear the whole university, early and clearly: every school, every board, Albany, Washington and Buffalo.<span class="go">The people around the table <i>&rarr;</i></span></span></a></li>
+      <li class="door"><a href="#issues"><span class="word"><span>Align.</span></span><span class="dsc">Turn the strategic plan into one university plan, with owners, measures and a cabinet that moves together.<span class="go">Six issues that cross every division <i>&rarr;</i></span></span></a></li>
+      <li class="door"><a href="#office"><span class="word"><span>Deliver.</span></span><span class="dsc">Make sure decisions turn into results, on time and in the open, so the community sees progress and the President sees problems early.<span class="go">An office that makes the President more effective <i>&rarr;</i></span></span></a></li>
+    </ul>
+    <div class="open-foot">
+      <p class="lede">President Genco has spent her first months listening.<a class="cite" href="#src-3">3</a> This spring, UB will have a new strategic plan to show for it,<a class="cite" href="#src-4">4</a> aimed at becoming a pre-eminent top 25 public flagship.<a class="cite" href="#src-2">2</a> The year that follows is when a chief of staff matters most. This page is how I see UB today, what is likely to reach the President&rsquo;s desk, and how I would run the office that helps her move the whole university forward.</p>
+      <div>
+        <p class="cred">Twenty years across finance, research, central administration, a public flagship, institutional research and the private sector, at four universities and a company I co-founded.</p>
+        <p class="indep">Independent perspective from public sources by Steve Vassallo. Not affiliated with or endorsed by the University at Buffalo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="shell">
+<aside class="rail" aria-label="Sections">
+  <nav>
+    <ol>
+      <li><a href="#overview" data-for="overview"><b>0</b> Overview</a></li>
+      <li><a href="#today" data-for="today"><b>1</b> UB today</a></li>
+      <li><a href="#calendar" data-for="calendar"><b>2</b> The calendar</a></li>
+      <li><a href="#issues" data-for="issues"><b>3</b> Issue radar</a></li>
+      <li><a href="#stakeholders" data-for="stakeholders"><b>4</b> Stakeholders</a></li>
+      <li><a href="#office" data-for="office"><b>5</b> The office</a></li>
+      <li><a href="#about" data-for="about"><b>6</b> About</a></li>
+      <li><a href="#sources" data-for="sources"><b>7</b> Sources</a></li>
+    </ol>
+  </nav>
+</aside>
+
+<main id="main" tabindex="-1">
+
+<!-- ======================= 1. UB TODAY ======================= -->
+<section class="sec" id="today" data-title="UB today" aria-labelledby="h-today" tabindex="-1">
+  <div class="col">
+    <p class="eyebrow"><b>1</b> Where UB stands</p>
+    <h2 id="h-today">A university at a turning point</h2>
+    <p class="lead">UB comes to this moment strong: a record first-year class and record applications,<a class="cite" href="#src-7">7</a> record research spending, up for a sixth straight year,<a class="cite" href="#src-5">5</a> and a new Office of AI Innovation and Integration.<a class="cite" href="#src-9">9</a> It also faces the same pressures as every public research university, and a few of its own.</p>
+  </div>
+  <div class="kfig">
+    <div><b><small>About</small>$1.0B</b><span>All-funds operating budget, 2025-26<a class="cite" href="#src-5">5</a></span></div>
+    <div><b>30,496</b><span>Fall 2026 enrollment<a class="cite" href="#src-7">7</a></span></div>
+    <div><b>5,484</b><span>First-year class, fall 2026: <em>a record, up 9.4%</em><a class="cite" href="#src-7">7</a></span></div>
+    <div><b>$259.1M</b><span>Research expenditures, 2024-25: <em>a record for the sixth straight year</em><a class="cite" href="#src-5">5</a></span></div>
+    <div><b>47,612</b><span>Applications for fall 2026: <em>a record</em><a class="cite" href="#src-7">7</a></span></div>
+    <div><b>16 in 16</b><span>Stops and weeks on the President&rsquo;s listening tour<a class="cite" href="#src-3">3</a></span></div>
+  </div>
+
+  <figure class="chart" id="fig1" aria-labelledby="ch1-t">
+    <h3 id="ch1-t">Where UB&rsquo;s budget comes from, 2025-26</h3>
+    <p class="sub">Share of the all-funds operating budget, about $1.0 billion. Tuition and direct state support together are 58% of the total.</p>
+    <div class="legend" aria-hidden="true"><span><i style="background:var(--accent)"></i>Tuition</span><span><i style="background:var(--state)"></i>Direct state support</span><span><i style="background:#5B6E7C"></i>Other sources</span></div>
+    <div class="cv" id="ch1"><noscript><p class="note">The chart needs JavaScript. Tuition $373M (37%); direct state support $208M (21%); fees $117M (12%); auxiliaries $96M (10%); grants and contracts 5%; investment income 4%; salary recovery, clinic and gifts 5% combined; other 6%.</p></noscript></div>
+    <figcaption>Shares as shown in UB&rsquo;s 2025-26 Annual Operating Budget Report.<a class="cite" href="#src-5">5</a> The report gives dollar amounts for the four largest sources and shares for the rest.</figcaption>
+    <details class="data"><summary>Show the figures</summary><div class="tblwrap"><table class="figs" id="t1"></table></div></details>
+  </figure>
+
+  <figure class="chart" id="fig2" aria-labelledby="ch2-t">
+    <h3 id="ch2-t">The enrollment mix is shifting</h3>
+    <p class="sub">Fall headcount, 2025 and 2026. Undergraduate enrollment grew 4.7% while graduate enrollment fell 12%, driven by fewer international master&rsquo;s students.</p>
+    <div class="legend" aria-hidden="true"><span><i style="background:#9FB1BF"></i>Fall 2025</span><span><i style="background:var(--accent)"></i>Fall 2026</span></div>
+    <div class="cv" id="ch2"><noscript><p class="note">The chart needs JavaScript. Graduate enrollment: 7,664 in fall 2025 and 6,738 in fall 2026, down 12%. Undergraduate enrollment: up 4.7% to 20,970.</p></noscript></div>
+    <figcaption>Graduate and international students carry higher tuition, so the mix matters as much as the total. Source: UB&rsquo;s fall 2026 enrollment report.<a class="cite" href="#src-7">7</a> Fall 2025 undergraduate enrollment is an estimate, worked back from the reported 4.7% increase.</figcaption>
+    <details class="data"><summary>Show the figures</summary><div class="tblwrap"><table class="figs" id="t2"></table></div></details>
+  </figure>
+
+  <h3>What the budget report flags</h3>
+  <p class="col note" style="margin-top:-6px">Four planning figures from UB&rsquo;s own 2025-26 budget report.<a class="cite" href="#src-5">5</a></p>
+  <div class="flags">
+    <div class="flag"><b>$26.2M</b><p>Academic units&rsquo; spending above their sources this year, covered by carryforward balances.</p></div>
+    <div class="flag"><b>$34.5M</b><p>The same gap for academic support units, also covered by carryforward balances.</p></div>
+    <div class="flag"><b><small>About</small>$15M a year</b><p>The cost of each 3% salary increase. A long-term strategy for funding future increases is still to be set.</p></div>
+    <div class="flag"><b><small>More than</small>$660M</b><p>The deferred maintenance backlog. UB plans more than $1.64B in capital investment over the next decade.</p></div>
+  </div>
+  <p class="closing">These are the university&rsquo;s own planning figures. The strategic plan is the moment to connect them to priorities.</p>
+</section>
+
+<!-- ======================= 2. THE CALENDAR ======================= -->
+<section class="sec" id="calendar" data-title="The calendar" aria-labelledby="h-cal" tabindex="-1">
+  <div class="col">
+    <p class="eyebrow"><b>2</b> The President&rsquo;s year</p>
+    <h2 id="h-cal">Many calendars, one office</h2>
+    <p class="lead">A chief of staff&rsquo;s quiet job is to keep many calendars in sync, so the President is never surprised by a deadline someone else set.</p>
+    <p class="note">December 2026 to December 2027. Select any milestone to see what the Chief of Staff does when it arrives.</p>
+  </div>
+  <div class="tlwrap" id="tlwrap">
+    <p class="tlhint" aria-hidden="true">Scroll sideways to see the full year <i>&rarr;</i></p>
+    <div class="tlscroll" id="tlscroll" tabindex="0" role="region" aria-label="Timeline, December 2026 to December 2027. Scrolls sideways.">
+      <div class="tlgrid" id="tlgrid"><noscript><p class="note" style="padding:20px">The timeline needs JavaScript.</p></noscript></div>
+    </div>
+  </div>
+  <div class="tlkey" aria-hidden="true"><span class="p"><i></i>A date</span><span class="r"><i></i>A period</span><span class="c"><i></i>Recurring through the year</span></div>
+  <div class="tldetail" id="tldetail" aria-live="polite"></div>
+  <details class="data" id="tllist"><summary>Show every milestone as a list</summary><div class="tblwrap"><table class="figs" id="t3"></table></div></details>
+  <p class="src">Dates are approximate and drawn from public calendars.<a class="cite" href="#src-4">4</a><a class="cite c2" href="#src-12">12</a> Board and governance meetings are shown as recurring, with no specific dates.</p>
+</section>
+
+<!-- ======================= 3. ISSUE RADAR ======================= -->
+<section class="sec" id="issues" data-title="Issue radar" aria-labelledby="h-issues" tabindex="-1">
+  <div class="col">
+    <p class="eyebrow"><b>3</b> What will reach the President&rsquo;s desk</p>
+    <h2 id="h-issues">Six issues that cross every division</h2>
+    <p class="lead">None of these belongs to one vice president. Each needs the President&rsquo;s attention at the right moment, with options, numbers and the right people already in the room.</p>
+  </div>
+  <div class="issues">
+    <article class="issue" style="--c:var(--campus)">
+      <p class="tag"><i></i>Issue 1</p>
+      <h3>Graduate and international enrollment</h3>
+      <p class="big">&minus;12%<small>Graduate enrollment, fall 2025 to fall 2026: from 7,664 to 6,738<a class="cite" href="#src-7">7</a></small></p>
+      <ul>
+        <li>Fewer international master&rsquo;s students enrolled in fall 2026.<a class="cite" href="#src-7">7</a></li>
+        <li>Tuition revenue per student was already projected to fall in 2025-26.<a class="cite" href="#src-5">5</a></li>
+      </ul>
+      <ul class="who" aria-label="Units and partners involved"><li>Provost</li><li>Graduate School</li><li>International Education</li><li>Finance</li></ul>
+      <div class="tail"><h4>How the Chief of Staff helps</h4><p class="help">A single view of the pipeline by program and country, and a coordinated response across recruitment, visas, pricing and new partnerships, such as the one with BITS Pilani.<a class="cite" href="#src-7">7</a></p></div>
+    </article>
+    <article class="issue" style="--c:var(--fed)">
+      <p class="tag"><i></i>Issue 2</p>
+      <h3>Federal research</h3>
+      <p class="big">About 70<small>UB grants affected by federal changes<a class="cite" href="#src-8">8</a></small></p>
+      <ul>
+        <li>UB responded with the UB LAUNCH and UB COMPLETE bridge programs, which awarded more than $1M.<a class="cite" href="#src-8">8</a></li>
+        <li>UB&rsquo;s budget planning includes a scenario in which indirect cost revenue falls by half.<a class="cite" href="#src-5">5</a></li>
+      </ul>
+      <ul class="who" aria-label="Units and partners involved"><li>Research, Innovation and Economic Development</li><li>Jacobs School</li><li>Government Relations</li></ul>
+      <div class="tail"><h4>How the Chief of Staff helps</h4><p class="help">Keep the President ready for Washington, coordinate the research, finance and communications response, and protect the momentum behind record research spending.</p></div>
+    </article>
+    <article class="issue" style="--c:var(--plan)">
+      <p class="tag"><i></i>Issue 3</p>
+      <h3>The structural budget</h3>
+      <p class="big">About $15M<small>The yearly cost of each 3% salary increase, with a long-term funding strategy still to be set<a class="cite" href="#src-5">5</a></small></p>
+      <ul>
+        <li>Unit spending is above sources this year and covered by carryforward balances.<a class="cite" href="#src-5">5</a></li>
+        <li>The UUP contract was ratified in July 2026.<a class="cite" href="#src-13">13</a></li>
+        <li>Deferred maintenance is more than $660M.<a class="cite" href="#src-5">5</a></li>
+      </ul>
+      <ul class="who" aria-label="Units and partners involved"><li>Finance and Administration</li><li>Provost</li><li>Deans</li></ul>
+      <div class="tail"><h4>How the Chief of Staff helps</h4><p class="help">Link the strategic plan to the budget so priorities are funded on purpose, and prepare the case for Albany on salary and capital support.</p></div>
+    </article>
+    <article class="issue" style="--c:var(--ai)">
+      <p class="tag"><i></i>Issue 4</p>
+      <h3>Empire AI and AI across the university</h3>
+      <p class="big">4 areas<small>Academics, research, operations and economic development: the work the new Office of AI Innovation and Integration coordinates<a class="cite" href="#src-9">9</a></small></p>
+      <ul>
+        <li>The North Campus Clean Energy Master Plan captures waste heat from the chips that power Empire AI.<a class="cite" href="#src-11">11</a></li>
+        <li>The Office of AI Innovation and Integration was announced in July 2026.<a class="cite" href="#src-9">9</a></li>
+        <li>UB is home to the National AI Institute for Exceptional Education.<a class="cite" href="#src-10">10</a></li>
+      </ul>
+      <ul class="who" aria-label="Units and partners involved"><li>Research</li><li>Office of AI Innovation and Integration</li><li>IT</li><li>Provost</li></ul>
+      <div class="tail"><h4>How the Chief of Staff helps</h4><p class="help">Make AI a signature of the strategic plan, connect it to teaching, research, operations and regional economic development, and help the President tell that story in Albany and Washington.</p></div>
+    </article>
+    <article class="issue" style="--c:var(--state)">
+      <p class="tag"><i></i>Issue 5</p>
+      <h3>Albany and SUNY</h3>
+      <p class="big">21%<small>Direct state support as a share of UB&rsquo;s 2025-26 budget<a class="cite" href="#src-5">5</a></small></p>
+      <ul>
+        <li>Resident undergraduate tuition is held flat in the 2026-27 enacted state budget.<a class="cite" href="#src-12">12</a></li>
+        <li>UB is one of SUNY&rsquo;s two flagships.<a class="cite" href="#src-5">5</a></li>
+      </ul>
+      <ul class="who" aria-label="Units and partners involved"><li>Government Relations</li><li>SUNY Office of the Chancellor</li><li>Finance</li></ul>
+      <div class="tail"><h4>How the Chief of Staff helps</h4><p class="help">One coordinated agenda and calendar with the SUNY Office of the Chancellor and the state budget cycle, and senior-level representation in Albany on the President&rsquo;s behalf.</p></div>
+    </article>
+    <article class="issue" style="--c:var(--region)">
+      <p class="tag"><i></i>Issue 6</p>
+      <h3>Buffalo and the region</h3>
+      <p class="big">1 of 3<small>Strategic plan themes is UB&rsquo;s engagement with the community<a class="cite" href="#src-4">4</a></small></p>
+      <ul>
+        <li>The other two themes are the student experience and success, and research, innovation and creative expression.<a class="cite" href="#src-4">4</a></li>
+        <li>The President&rsquo;s listening tour made 16 stops in 16 weeks.<a class="cite" href="#src-3">3</a></li>
+      </ul>
+      <ul class="who" aria-label="Units and partners involved"><li>Community engagement</li><li>Jacobs School and health partners</li><li>Economic development</li></ul>
+      <div class="tail"><h4>How the Chief of Staff helps</h4><p class="help">Make sure the President&rsquo;s community commitments are coordinated across schools and partners, followed through, and visible.</p></div>
+    </article>
+  </div>
+</section>
+
+<!-- ======================= 4. STAKEHOLDERS ======================= -->
+<section class="sec" id="stakeholders" data-title="Stakeholders" aria-labelledby="h-stake" tabindex="-1">
+  <div class="col">
+    <p class="eyebrow"><b>4</b> Who the President works with</p>
+    <h2 id="h-stake">The people around the table</h2>
+    <p class="lead">Political judgment starts with knowing who needs to hear what, and when.</p>
+    <p class="note">Three rings around the President. Select a group to see what it cares about and how the Office of the President keeps it informed.</p>
+  </div>
+  <div class="smap" id="smap">
+    <div class="band b3" id="ringmap"><noscript><p class="note">The map needs JavaScript.</p></noscript></div>
+    <aside class="sdetail" id="sdetail" aria-live="polite"></aside>
+  </div>
+  <div class="sacc" id="sacc"></div>
+</section>
+
+<!-- ======================= 5. THE OFFICE ======================= -->
+<section id="office" data-title="The office" aria-labelledby="h-office" tabindex="-1">
+  <div class="chap-head">
+    <div><p class="eyebrow"><b>5</b> How I would run the Office of the President</p><h2 id="h-office">An office that makes the President more effective</h2></div>
+    <div><p>In every role I have held, I have ended up serving as an unofficial chief of staff to the leaders I worked for: seeing around corners, connecting the offices that need to talk, and making sure decisions turn into results. Here is how I would do that for President Genco.</p><small>Listen &middot; Align &middot; Deliver</small></div>
+  </div>
+
+  <h3>The operating rhythm</h3>
+  <div class="rhythm">
+    <div class="rh"><div class="when">Weekly</div><p>A cabinet agenda built around decisions, not updates, plus a short brief for the President on what is coming next week and next month.</p></div>
+    <div class="rh"><div class="when">Every decision</div><p>A one-page memo with the question, the options, the numbers, who was consulted and a recommendation.</p></div>
+    <div class="rh"><div class="when">Monthly</div><p>A strategic plan tracker with owners, measures and status, shared with the cabinet.</p></div>
+    <div class="rh"><div class="when">Quarterly</div><p>Board-ready materials and follow-up for the UB Council, the Research Foundation and the UB Foundation, and a public progress report to the community.</p></div>
+  </div>
+
+  <h3>The first 100 days</h3>
+  <ol class="steps">
+    <li><span class="d">Days 1 to 30</span><span class="t"><b>Listen</b>Meet every cabinet member, dean, governance leader and the SUNY Office of the Chancellor team. Map every commitment the President has made and every deadline on her calendar.</span></li>
+    <li><span class="d">Days 31 to 60</span><span class="t"><b>Align</b>Launch the weekly rhythm and decision memo standard. Stand up the strategic plan tracker as the plan is finalized.</span></li>
+    <li><span class="d">Days 61 to 100</span><span class="t"><b>Deliver</b>First quarterly progress report. A coordinated Albany and Washington agenda for the year ahead. An Office of the President where every role knows the priorities and owns its part.</span></li>
+  </ol>
+
+  <div class="boxes">
+    <div class="box dk">
+      <p class="k">How I lead</p>
+      <p><b>Challenge, inspire, support.</b> I set a high bar for the impact our work can have, help people see why it matters, and give them the time and tools to get there. In a president&rsquo;s office, that also means discretion, calm under pressure and complete reliability.</p>
+    </div>
+    <div class="box">
+      <p class="k">AI, carefully</p>
+      <p>I use AI tools every day. In the Office of the President, I would start with one measured use, such as summarizing incoming correspondence and drafting briefing materials for review, on approved university tools and in line with SUNY guidance and the Office of AI Innovation and Integration.</p>
+    </div>
+  </div>
+
+  <h3>How we would know it is working</h3>
+  <ul class="kpis">
+    <li>Decisions made on schedule</li>
+    <li>Strategic plan milestones met</li>
+    <li>Board follow-ups closed</li>
+    <li>Cabinet satisfaction with the rhythm</li>
+    <li>Time on the President&rsquo;s calendar for her top priorities</li>
+  </ul>
+</section>
+
+<!-- ======================= 6. ABOUT ======================= -->
+<section class="sec" id="about" data-title="About" aria-labelledby="h-about" tabindex="-1">
+  <div class="col">
+    <p class="eyebrow"><b>6</b> The whole university</p>
+    <h2 id="h-about">A career across the whole university</h2>
+    <p class="lead">A chief of staff has to see the whole university at once. Over twenty years, I have worked in or alongside nearly every part of one, and I have run offices and a company of my own.</p>
+  </div>
+  <div class="ukey">
+    <span><i></i>Worked in</span>
+    <span class="o"><i></i>Served through analytics and planning</span>
+    <button class="chipbtn" type="button" id="uAll" aria-pressed="false">Show every detail</button>
+  </div>
+  <div class="ugrid" id="ugrid"><noscript><p class="note">The grid needs JavaScript. The experience below covers the same ground.</p></noscript></div>
+
+  <div class="about">
+    <div class="prose">
+      <h3>Experience</h3>
+      <p>I began in finance at Ernst &amp; Young and in fund accounting at MHR Fund Management. At NYU Stern I led the school&rsquo;s annual budget process and helped build its five- and ten-year financial plans. In the Dean&rsquo;s Office of Columbia&rsquo;s College of Physicians &amp; Surgeons, I worked with the Dean on the research financial model for what became the Zuckerman Mind Brain Behavior Institute.</p>
+      <p>I founded NYU&rsquo;s central Decision Support Group, reporting to the Vice President for Budget and Financial Planning, and supported the university&rsquo;s budget model and Workday implementation. At the University of Colorado Boulder, a public flagship, I led the design of an enrollment-based funding model and built agreement for it with deans and faculty, and worked with government relations on the strategy, enrollment projections and political and financial forecasts behind SB18-206, the 2018 state law that reset the in-state and out-of-state enrollment mix at Colorado&rsquo;s research universities.<a class="cite" href="#src-14">14</a></p>
+      <p>At Syracuse University I led institutional research, advised the Chancellor and senior leadership throughout COVID-19, and presented the enrollment projections behind tuition revenue to the Board of Trustees. As co-founder of Foundation Housing, I grew a company from $500K to $50M in assets across four university markets, working with lenders, municipalities, state agencies and the National Park Service. The company now runs day to day under its own leadership team.</p>
+
+      <h3>Thinking about higher education&rsquo;s future</h3>
+      <p>I have studied higher education as a scholar as well as a practitioner: an MPA in nonprofit financial management and public policy from NYU Wagner, doctoral candidacy in higher education at NYU Steinhardt, and research with economist William Baumol published in <i>The Journal of Higher Education</i>. I think constantly about how technology and public policy will reshape universities, from AI in teaching, research and operations to federal research funding and student lending. I earned the MPA and doctoral candidacy while working full time, and built Foundation Housing alongside my university roles.</p>
+      <ul class="pubs" aria-label="Publications and talks">
+        <li>Mayhew, M., Simonoff, J., Baumol, W., Selznick, B., &amp; Vassallo, S. J. (2016). Cultivating innovative entrepreneurs for the 21st century: A study of U.S. and German students. <i>The Journal of Higher Education</i>, 87(3), 420&ndash;455.</li>
+        <li>Vassallo, S. J., &amp; Dawood, R. (2018). Using the power of text analytics to understand our students. NACUBO Integrating Analytics Forum.</li>
+        <li>Vassallo, S. J. (2026). Beyond traditional PPPs. AUREO Annual Conference.</li>
+      </ul>
+      <p class="personal">Serving leaders well runs in my family. My mother spent more than thirty years as administrative assistant to the Provost at SUNY&rsquo;s College of Environmental Science and Forestry.</p>
+    </div>
+    <aside class="aboutcard" aria-label="Contact">
+      <p class="ac-name">Steve Vassallo</p>
+      <p class="ac-sub">Available to interview and begin right away.</p>
+      <ul>
+        <li>Four universities<small>NYU, including NYU Stern; Columbia University Medical Center; the University of Colorado Boulder; Syracuse University</small></li>
+        <li>One company<small>Co-founder, Foundation Housing</small></li>
+      </ul>
+      <p class="ac-h">Education</p>
+      <p class="note" style="font-size:18px;margin:0 0 16px">MPA, nonprofit financial management and public policy, NYU Wagner. Doctoral candidacy in higher education, NYU Steinhardt.</p>
+      <p class="ac-contact"><a href="mailto:steve.vassallo@foundationhousing.co">steve.vassallo@foundationhousing.co</a><br><a href="tel:+13154303823">315-430-3823</a><br><a href="https://www.linkedin.com/in/steve-vassallo-1895247/">linkedin.com/in/steve-vassallo-1895247</a></p>
+    </aside>
+  </div>
+</section>
+
+<!-- ======================= 7. SOURCES ======================= -->
+<section class="sec" id="sources" data-title="Sources" aria-labelledby="h-sources" tabindex="-1">
+  <p class="eyebrow"><b>7</b> Sources and method</p>
+  <h2 id="h-sources">Sources and method</h2>
+  <p class="col note">Every figure on this page comes from a public source below. Figures labeled as estimates are derived, and the arithmetic is in the method notes.</p>
+  <ol class="sources">
+    <li id="src-1"><a href="https://www.buffalo.edu/news/releases/2026/06/caroline-attardo-genco-ub-16-president-news-center.html">Genco named UB&rsquo;s 16th president (UB News, June 2026)</a><span>The appointment of UB&rsquo;s 16th president.</span></li>
+    <li id="src-2"><a href="https://www.buffalo.edu/news/ub-in-the-news/2026/06/001.html">Genco on UB&rsquo;s next step (UB in the News, June 2026)</a><span>The goal of a pre-eminent top 25 public flagship university.</span></li>
+    <li id="src-3"><a href="https://www.buffalo.edu/ubnow/stories/2026/09/Genco-listening-tour.html">Genco&rsquo;s listening tour (UBNow, September 2026)</a><span>The President&rsquo;s first months, and the 16 Stops in 16 Weeks tour.</span></li>
+    <li id="src-4"><a href="https://www.buffalo.edu/president/strategic-planning.html">Strategic planning at UB</a>, and the <a href="https://www.buffalo.edu/president/strategic-planning/updates.html">strategic planning updates page</a><span>The plan&rsquo;s three themes, co-chairs and timeline.</span></li>
+    <li id="src-5"><a href="https://www.buffalo.edu/content/dam/www/administrative-services/pdf-docs/Financial/2025-26%20Annual%20Operating%20Budget%20Report.pdf">UB 2025-26 Annual Operating Budget Report</a><span>The all-funds budget and its sources, unit sources and uses, salary costs, deferred maintenance, the capital plan and research expenditures.</span></li>
+    <li id="src-6"><a href="https://www.buffalo.edu/administrative-services/managing-money/budget-and-financial-analysis/budget.html">UB budget and financial analysis</a><span>UB&rsquo;s budget process and reports.</span></li>
+    <li id="src-7"><a href="https://www.buffalo.edu/ubnow/stories/2026/11/fall-enrollment.html">Fall 2026 enrollment (UBNow, November 2026)</a><span>Total, first-year, undergraduate, graduate and professional enrollment.</span></li>
+    <li id="src-8"><a href="https://www.buffalo.edu/ubnow/stories/2026/04/ub-launch-ub-complete.html">UB LAUNCH and UB COMPLETE (UBNow, April 2026)</a><span>Grants affected by federal changes, and UB&rsquo;s bridge programs.</span></li>
+    <li id="src-9"><a href="https://www.buffalo.edu/news/releases/2026/07/new-office-of-ai-innovation-and-integration-centralizes-ai-effor.html">New Office of AI Innovation and Integration (UB News, July 2026)</a><span>The office and the four areas it coordinates.</span></li>
+    <li id="src-10"><a href="https://www.buffalo.edu/ubnow/stories/2025/12/ub-council-meeting.html">UB Council meeting, December 2025 (UBNow)</a><span>AI research and the National AI Institute for Exceptional Education.</span></li>
+    <li id="src-11"><a href="https://www.buffalo.edu/facultysenate/current-business/9-9-26-update.html">Faculty Senate update, September 9, 2026</a><span>Empire AI and the Clean Energy Master Plan.</span></li>
+    <li id="src-12"><a href="https://www.suny.edu/suny-news/press-releases/5-26/5-28-26/">SUNY statement on the enacted 2026-27 state budget (May 28, 2026)</a><span>Resident undergraduate tuition and state support.</span></li>
+    <li id="src-13"><a href="https://www.wrvo.org/2026-07-28/uup-ratifies-five-year-contract-with-suny">UUP ratifies five-year contract with SUNY (WRVO, July 28, 2026)</a><span>The five-year UUP contract.</span></li>
+    <li id="src-14"><a href="https://leg.colorado.gov/bills/sb18-206">SB18-206, Research Institutions Affordability for Residents (Colorado General Assembly)</a><span>Cited in my experience only. Signed June 5, 2018.</span></li>
+  </ol>
+
+  <h3>Method notes</h3>
+  <ul class="methods">
+    <li><b>Budget shares</b><span>UB&rsquo;s 2025-26 Annual Operating Budget Report projects the all-funds budget at $1.001B. Grants and contracts, investment income and the smaller categories are shown as shares only, because the report presents them that way.</span></li>
+    <li><b>Smaller sources</b><span>The report shows salary recovery at 2%, clinic at 2% and gifts at 1%, combined here as 5%, and other sources at 6%.</span></li>
+    <li><b>Unit gaps</b><span>Decanal units: sources $548.6M against uses $574.8M, a gap of $26.2M. Academic support units: sources $441.5M against uses $476.0M, a gap of $34.5M. Both are covered by unit carryforward balances.</span></li>
+    <li><b>Graduate change</b><span>(6,738 &minus; 7,664) &divide; 7,664 = &minus;12.1%.</span></li>
+    <li><b>Fall 2025 undergraduate enrollment</b><span>An estimate: 20,970 &divide; 1.047 &asymp; 20,030, from the reported 4.7% increase.</span></li>
+    <li><b>Research</b><span>$259.1M in 2024-25 is UB&rsquo;s figure in its budget report.</span></li>
+    <li><b>Calendar</b><span>Dates are approximate. Recurring meetings are shown without specific dates.</span></li>
+  </ul>
+  <p class="src" style="margin-top:28px">Independent perspective from public sources by Steve Vassallo. Not affiliated with or endorsed by the University at Buffalo.</p>
+</section>
+</main>
+</div>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div><p><b>Independent perspective from public sources by Steve Vassallo. Not affiliated with or endorsed by the University at Buffalo.</b></p><p>Prepared in December 2026 as part of my candidacy for Chief of Staff to the President. Every figure comes from a public source and should be validated with university data.</p></div>
+    <div><p>Steve Vassallo<br><a href="mailto:steve.vassallo@foundationhousing.co">steve.vassallo@foundationhousing.co</a><br><a href="tel:+13154303823">315-430-3823</a> &nbsp; <a href="https://www.linkedin.com/in/steve-vassallo-1895247/">LinkedIn</a></p><p>Available to interview and begin right away.</p></div>
+  </div>
+</footer>
+
+<dialog class="toc" id="toc" aria-label="Contents">
+  <div class="toc-top"><span class="brand">Contents</span><button class="btn" type="button" id="tocClose">Close <span aria-hidden="true">&times;</span></button></div>
+  <div class="toc-in">
+    <div class="toc-col"><h5>UB now</h5><ol>
+      <li><a href="#overview"><b><i class="n">0</i>Overview</b><span>Listen, align, deliver</span></a></li>
+      <li><a href="#today"><b><i class="n">1</i>UB today</b><span>A university at a turning point</span></a></li>
+      <li><a href="#calendar"><b><i class="n">2</i>The calendar</b><span>Many calendars, one office</span></a></li>
+      <li><a href="#issues"><b><i class="n">3</i>Issue radar</b><span>Six issues that cross every division</span></a></li></ol></div>
+    <div class="toc-col"><h5>The office</h5><ol>
+      <li><a href="#stakeholders"><b><i class="n">4</i>Stakeholders</b><span>The people around the table</span></a></li>
+      <li><a href="#office"><b><i class="n">5</i>The office</b><span>An office that makes the President more effective</span></a></li>
+      <li><a href="#about"><b><i class="n">6</i>About</b><span>A career across the whole university</span></a></li>
+      <li><a href="#sources"><b><i class="n">7</i>Sources</b><span>Sources and method</span></a></li></ol></div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+"use strict";
+
+/* =====================================================================
+   DATA: every figure on the page. Dollar amounts are in $ millions unless
+   noted. Sources and method notes are listed in the Sources section.
+   ===================================================================== */
+const DATA = {
+  asOf: "December 2026",
+  president: { name: "Caroline A. Genco", tookOffice: "2026-08-10", goal: "a pre-eminent top 25 public flagship university" },
+  plan: { themes: ["Student experience and success", "Research, innovation and creative expression", "Community engagement"],
+          draft: "early spring 2027 semester", final: "later in spring 2027",
+          coChairs: ["Provost", "Vice President for Finance and Administration"] },
+  budget2526: { allFunds: 1001, tuition: 373, tuitionShare: 0.37, state: 208, stateShare: 0.21,
+                fees: 117, feesShare: 0.12, aux: 96, auxShare: 0.10, grantsShare: 0.05, investShare: 0.04,
+                salaryClinicGiftsShare: 0.05, otherShare: 0.06,
+                decanalGap: 26.2, academicSupportGap: 34.5, raiseCostPer3pct: 15,
+                deferredMaintenance: 660, capitalDecade: 1640, researchExp2425: 259.1 },
+  enrollment: { total2026: 30496, firstYear2026: 5484, firstYearChange: 0.094,
+                undergrad2026: 20970, undergradChange: 0.047,
+                grad2025: 7664, grad2026: 6738, gradChange: -0.12, professional2026: 2788,
+                applications2026: 47612 },
+  research: { grantsAffected: 70, bridgeAwards: "more than $1M to 48 PIs (UB LAUNCH and UB COMPLETE)",
+              indirectScenario: "planning scenario with indirect revenue down 50%" },
+  listeningTour: { stops: 16, weeks: 16 },
+  ai: { empireAI: "waste heat from Empire AI's chips is captured under the North Campus Clean Energy Master Plan", aiOffice: "Office of AI Innovation and Integration, announced July 2026",
+        institute: "National AI Institute for Exceptional Education" },
+  labor: { uupContract: "five-year UUP contract ratified July 2026" }
+};
+
+/* ---------- content for the calendar, the map and the grid ---------- */
+const LANES = [
+  { id: "plan",   name: "Strategic plan",  c: "var(--plan)" },
+  { id: "state",  name: "New York State",  c: "var(--state)" },
+  { id: "suny",   name: "SUNY",            c: "var(--state)" },
+  { id: "fed",    name: "Federal",         c: "var(--fed)" },
+  { id: "gov",    name: "UB governance",   c: "var(--gov)" },
+  { id: "campus", name: "Campus cycle",    c: "var(--campus)" }
+];
+const MONTHS = ["Dec 2026","Jan 2027","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+/* s = first month column (1 = December 2026), len = months the marker covers (0 = a date),
+   n = columns the label may use, r = row inside the lane, rec = recurring */
+const MILESTONES = [
+  { lane:"plan", s:1, len:0, n:2, r:1, t:"Listening tour complete", when:"Fall 2026",
+    cos:"Turn what the President heard into a clear record of themes and commitments, so every school and group can see its input reflected in the plan." },
+  { lane:"plan", s:2, len:2, n:3, r:2, t:"Draft plan shared", when:"Early in the spring 2027 semester",
+    cos:"Organize how the draft reaches the cabinet, governance groups and the community, and bring the President one summary of the response." },
+  { lane:"plan", s:5, len:2, n:3, r:1, t:"Final plan", when:"Later in spring 2027",
+    cos:"Work with the plan's co-chairs, the Provost and the Vice President for Finance and Administration, so each priority has an owner, a measure and a place in the budget." },
+  { lane:"plan", s:8, len:5, n:5, r:1, t:"Implementation launch", when:"Summer and fall 2027",
+    cos:"Stand up the strategic plan tracker and the reporting rhythm, so the cabinet reviews progress monthly and the community sees it quarterly." },
+
+  { lane:"state", s:2, len:0, n:2, r:1, t:"Governor's executive budget", when:"January", first:true,
+    cos:"Brief the President on what the executive budget means for UB's operating aid, capital and salary costs, and coordinate the response with Government Relations and Finance." },
+  { lane:"state", s:3, len:1, n:3, r:2, t:"Legislative hearings", when:"Late January and February",
+    cos:"Prepare the President and her team for hearings and meetings, with one set of numbers and one message agreed with SUNY." },
+  { lane:"state", s:5, len:0, n:3, r:1, t:"Enacted budget, due April 1", when:"Spring",
+    cos:"Translate the enacted budget into what it means for each division, and make sure UB's 2027-28 budget reflects it." },
+
+  { lane:"suny", s:1, len:13, n:13, r:1, rec:true, t:"SUNY Board of Trustees meetings", when:"Through the year",
+    cos:"Track what is coming before the trustees that touches UB, and have the President's materials and positions ready ahead of each meeting." },
+  { lane:"suny", s:8, len:0, n:3, r:2, t:"SUNY fiscal year begins July 1", when:"July 1",
+    cos:"Confirm that the new year's budget, the plan's first-year priorities and the cabinet's goals line up before the year starts." },
+
+  { lane:"fed", s:1, len:13, n:13, r:1, rec:true, t:"Appropriations for research agencies", when:"Through the year",
+    cos:"Keep the President current on the outlook for federal research funding, with the research office and Government Relations, and ready for conversations with the Western New York delegation." },
+  { lane:"fed", s:11, len:0, n:3, r:2, t:"Federal fiscal year begins October 1", when:"October 1",
+    cos:"Check what the new federal year means for UB's awards and indirect cost recovery, and update the President's planning scenarios." },
+
+  { lane:"gov", s:1, len:13, n:13, r:1, rec:true, t:"UB Council, Research Foundation and UB Foundation board meetings", when:"Recurring, with no specific dates shown",
+    cos:"Prepare board-ready materials, brief the President before each meeting and close every follow-up afterward." },
+  { lane:"gov", s:1, len:13, n:13, r:2, rec:true, t:"Faculty Senate", when:"Monthly",
+    cos:"Make sure the President knows what is on each agenda, and that questions raised in the Senate get a timely answer." },
+
+  { lane:"campus", s:3, len:0, n:2, r:1, t:"Spring census", when:"Early in the spring semester",
+    cos:"Bring the President one view of spring enrollment by level and program, and what it signals for the fall." },
+  { lane:"campus", s:6, len:0, n:2, r:1, t:"Commencement", when:"May",
+    cos:"Coordinate the President's role across the ceremonies, and the visits from trustees, public officials and donors that come with them." },
+  { lane:"campus", s:10, len:0, n:2, r:1, t:"Fall census", when:"Early in the fall semester",
+    cos:"Give the President an early read on the entering class and on graduate and international enrollment, before the numbers are public." },
+  { lane:"campus", s:1, len:7, n:7, r:2, t:"Budget planning for 2027-28", when:"Winter and spring 2027",
+    cos:"Keep budget decisions tied to the strategic plan's priorities, and bring trade-offs to the President early, with options." },
+  { lane:"campus", s:9, len:5, n:5, r:2, t:"Budget planning for 2028-29", when:"Fall 2027",
+    cos:"Start the next cycle with the plan's first-year results in hand, so resources follow what is working." }
+];
+
+const RINGS = [
+  { id:"inside", name:"Inside UB", nodes:[
+    { t:"Cabinet and vice presidents", c:"var(--campus)", cares:"Clear priorities, timely decisions and a fair hearing for their divisions.", how:"A weekly agenda built around decisions, and a short note afterward on what was decided and who owns it." },
+    { t:"Provost and deans", c:"var(--campus)", cares:"Academic quality, faculty hiring, enrollment and the resources their schools need.", how:"Regular time with the President, early notice of decisions that affect the schools, and one place to raise issues." },
+    { t:"Faculty Senate", c:"var(--campus)", cares:"Shared governance, academic standards and a voice in the university's direction.", how:"Consultation before decisions are made, and prompt answers to questions raised in the Senate." },
+    { t:"Professional Staff Senate", c:"var(--campus)", cares:"Workload, career paths and how change will affect daily work.", how:"Regular briefings, and a clear channel for staff questions to reach the President." },
+    { t:"Students and student government", c:"var(--campus)", cares:"Cost, belonging, the quality of teaching and life on campus.", how:"Standing meetings with student leaders, and visible follow-through on what they raise." },
+    { t:"Unions", full:"Unions (UUP and graduate student employees)", c:"var(--campus)", cares:"Pay, workload and working conditions under their contracts.", how:"Respectful, regular contact through the university's labor relations team, with no surprises." }
+  ]},
+  { id:"system", name:"Governance and system", nodes:[
+    { t:"UB Council", c:"var(--gov)", cares:"The university's direction, its leadership and its standing in the community.", how:"Board-ready materials ahead of each meeting, and follow-ups closed before the next one." },
+    { t:"Research Foundation board", c:"var(--gov)", cares:"Sound stewardship of sponsored research, and its growth.", how:"Clear reporting on research activity and compliance, prepared with the research office." },
+    { t:"UB Foundation board", c:"var(--gov)", cares:"Donor trust, the endowment and support for the President's priorities.", how:"Regular updates on how philanthropy is advancing the strategic plan." },
+    { t:"SUNY trustees and Chancellor's office", full:"SUNY Board of Trustees and Office of the Chancellor", c:"var(--state)", cares:"The system's priorities, and UB's role as a flagship.", how:"One coordinated agenda and calendar, and early word on anything that will reach Albany." }
+  ]},
+  { id:"public", name:"Government and community", nodes:[
+    { t:"Governor and Legislature", c:"var(--state)", cares:"Affordability, access, jobs and a return on the state's investment.", how:"A consistent case for UB, made with Government Relations and SUNY, on the state budget's calendar." },
+    { t:"Congressional delegation", full:"Western New York congressional delegation", c:"var(--fed)", cares:"Research funding, students and the region's economy.", how:"Regular briefings on what federal decisions mean for UB and for Western New York." },
+    { t:"City of Buffalo and Erie County", c:"var(--region)", cares:"Neighborhoods, jobs, development and public health.", how:"A reliable point of contact in the President's office, and commitments that are tracked to completion." },
+    { t:"Health system partners", c:"var(--region)", cares:"Patient care, medical education and research on the Downtown Campus.", how:"Close coordination with the Jacobs School, so partners hear one voice from UB." },
+    { t:"Employers and economic development", full:"Regional employers and economic development partners", c:"var(--region)", cares:"Talent, research partnerships and new companies.", how:"A clear front door to UB, and follow-up after every conversation with the President." },
+    { t:"Alumni and donors", c:"var(--region)", cares:"The university's reputation, and the difference their support makes.", how:"Progress they can see, reported with the advancement team." },
+    { t:"Other colleges and universities", full:"The region's other colleges and universities", c:"var(--region)", cares:"Partnership, transfer pathways and the region's shared future.", how:"Open lines between presidents' offices, and collaboration where it helps students." }
+  ]}
+];
+const PRESIDENT_NOTE = { ring:"At the center", t:"The President", cares:"Hearing the whole university early and clearly, and time for her top priorities.", how:"The Chief of Staff makes sure each group below hears from the Office of the President at the right moment, and that what they say reaches her." };
+
+/* st: "in" = worked in, "served" = served through analytics and planning */
+const FUNCTIONS = [
+  { t:"Budget and financial planning", st:"in", where:"NYU Stern; Columbia; NYU central", more:"Led NYU Stern's annual budget process and helped build its five- and ten-year financial plans, then founded NYU's central Decision Support Group, reporting to the Vice President for Budget and Financial Planning." },
+  { t:"Finance, accounting and controls", st:"in", where:"Ernst & Young; MHR Fund Management; Foundation Housing", more:"Began in finance at Ernst & Young and in fund accounting at MHR Fund Management, and later co-founded Foundation Housing." },
+  { t:"Research enterprise and sponsored programs", st:"in", where:"Columbia's College of Physicians & Surgeons, Dean's Office", more:"Worked with the Dean on the research financial model for what became the Zuckerman Mind Brain Behavior Institute." },
+  { t:"Medical school", st:"in", where:"Columbia University Medical Center", more:"Worked in the Dean's Office of Columbia's College of Physicians & Surgeons." },
+  { t:"Institutional research and analytics", st:"in", where:"NYU; CU Boulder; Syracuse", more:"Founding director of NYU's Decision Support Group, Assistant Vice Chancellor for Data Analytics at CU Boulder, and leader of institutional research at Syracuse." },
+  { t:"Enrollment and revenue planning", st:"in", where:"CU Boulder; Syracuse", more:"Worked on enrollment projections at CU Boulder, and at Syracuse presented the enrollment projections behind tuition revenue to the Board of Trustees." },
+  { t:"Budget models and resource allocation", st:"in", where:"NYU (RCM); CU Boulder (enrollment-based model)", more:"Supported NYU's budget model, and at CU Boulder led the design of an enrollment-based funding model and built agreement for it with deans and faculty." },
+  { t:"Board and Chancellor reporting", st:"in", where:"Syracuse", more:"Advised the Chancellor and senior leadership, and presented to the Board of Trustees." },
+  { t:"Accreditation", st:"in", where:"CU Boulder", more:"Worked on the resourcing strategy for CU Boulder's Higher Learning Commission accreditation." },
+  { t:"Crisis response", st:"in", where:"Syracuse, COVID-19", more:"Advised the Chancellor and senior leadership throughout COVID-19." },
+  { t:"Technology and data systems", st:"in", where:"NYU; CU Boulder; Syracuse; Foundation Housing", more:"Supported NYU's Workday implementation and Oracle BI reporting, and led the effort behind a cloud data lake at CU Boulder, Tableau reporting at Syracuse and Foundation Housing's data platform." },
+  { t:"Housing and auxiliaries", st:"in", where:"Foundation Housing; Syracuse", more:"Co-founded Foundation Housing, which works across four university markets, and contributed to Syracuse's long-range housing plan." },
+  { t:"State policy and government relations", st:"in", where:"CU Boulder", more:"With government relations, worked on the strategy, enrollment projections and political and financial forecasts behind SB18-206, the 2018 Colorado law on the in-state and out-of-state enrollment mix at research universities." },
+  { t:"Government and regulatory approvals", st:"in", where:"Foundation Housing", more:"Worked with municipalities, state agencies and the National Park Service on approvals." },
+  { t:"University partnerships", st:"in", where:"Foundation Housing", more:"Built a partnership with a university to redevelop eight university-owned properties." },
+  { t:"Development and advancement", st:"served", where:"Syracuse", more:"Served development and advancement through institutional research, analytics and planning." },
+  { t:"Admissions", st:"served", where:"CU Boulder", more:"Served admissions through data analytics and enrollment planning." },
+  { t:"Faculty affairs and academic units", st:"served", where:"NYU; CU Boulder", more:"Served deans, faculty and academic units through decision support, analytics and planning." }
+];
+
+document.documentElement.classList.add("js");
+const reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const $=id=>document.getElementById(id);
+const NS="http://www.w3.org/2000/svg";
+function el(tag,attrs,parent,text){const n=document.createElementNS(NS,tag);for(const k in attrs)n.setAttribute(k,attrs[k]);if(text!=null)n.textContent=text;if(parent)parent.appendChild(n);return n;}
+function h(tag,cls,parent,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;if(parent)parent.appendChild(n);return n;}
+const N=v=>v.toLocaleString("en-US");
+const INK="#0F1D28", MUTED="#4F5F6B", BLUE="#005BBB", VIOLET="#6E55A3", SLATE="#5B6E7C", PALE="#9FB1BF";
+const widthOf=host=>Math.max(280,Math.round(host.getBoundingClientRect().width)||640);
+function svgIn(host,label){host.querySelectorAll("svg").forEach(s=>s.remove());return el("svg",{role:"img","aria-label":label},host);}
+
+/* ---------- Chart 1: where the budget comes from ---------- */
+const B=DATA.budget2526;
+const BUDGET_ROWS=[
+  {k:"Tuition",amt:B.tuition,share:B.tuitionShare,fill:BLUE},
+  {k:"Direct state support",amt:B.state,share:B.stateShare,fill:VIOLET},
+  {k:"Fees",amt:B.fees,share:B.feesShare,fill:SLATE},
+  {k:"Auxiliaries",amt:B.aux,share:B.auxShare,fill:SLATE},
+  {k:"Grants and contracts",share:B.grantsShare,fill:SLATE},
+  {k:"Investment income",share:B.investShare,fill:SLATE},
+  {k:"Salary recovery, clinic and gifts",share:B.salaryClinicGiftsShare,fill:SLATE,note:"combined"},
+  {k:"Other",share:B.otherShare,fill:PALE}
+];
+const pct=v=>Math.round(v*100)+"%";
+function drawBudget(){
+  const host=$("ch1"), W=widthOf(host), narrow=W<520;
+  const svg=svgIn(host,"UB's 2025-26 all-funds budget by source. Tuition 37 percent, direct state support 21 percent, fees 12 percent, auxiliaries 10 percent, grants and contracts 5 percent, investment income 4 percent, salary recovery, clinic and gifts 5 percent combined, other 6 percent. The figures are in the table below the chart.");
+  const valW=narrow?112:150, R=W-valW, max=0.40, x=v=>v/max*R, rowH=56;
+  BUDGET_ROWS.forEach((r,i)=>{
+    const y=i*rowH+4, by=y+24;
+    const lab=el("text",{x:0,y:y+15,"font-size":16.5,fill:INK,"font-weight":500},svg,r.k);
+    if(r.note) el("tspan",{"font-weight":400,fill:MUTED},lab," ("+r.note+")");
+    el("rect",{x:0,y:by,width:Math.max(3,x(r.share)),height:20,rx:3,fill:r.fill},svg);
+    const vt=el("text",{x:x(r.share)+9,y:by+15.5,"font-size":16,"font-weight":600,fill:INK},svg,pct(r.share));
+    if(r.amt) el("tspan",{"font-weight":400,fill:MUTED},vt," · $"+r.amt+"M");
+  });
+  svg.setAttribute("viewBox",`0 0 ${W} ${BUDGET_ROWS.length*rowH}`);
+}
+
+/* ---------- Chart 2: the enrollment mix ---------- */
+const E=DATA.enrollment;
+const ug2025=Math.round(E.undergrad2026/(1+E.undergradChange)/10)*10; /* estimate */
+const MIX=[
+  {k:"Undergraduate",a:ug2025,aEst:true,b:E.undergrad2026,chg:"+4.7%"},
+  {k:"Graduate",a:E.grad2025,b:E.grad2026,chg:"−12%"}
+];
+function drawMix(){
+  const host=$("ch2"), W=widthOf(host), narrow=W<520;
+  const svg=svgIn(host,"Fall enrollment in 2025 and 2026. Undergraduate: about 20,030 in 2025, an estimate, and 20,970 in 2026, up 4.7 percent. Graduate: 7,664 in 2025 and 6,738 in 2026, down 12 percent.");
+  const valW=narrow?128:190, R=W-valW, max=22000, x=v=>v/max*R, rowH=118;
+  MIX.forEach((r,i)=>{
+    const y=i*rowH+4;
+    el("text",{x:0,y:y+16,"font-size":18,"font-weight":600,fill:INK},svg,r.k);
+    el("text",{x:W,y:y+16,"text-anchor":"end","font-size":18,"font-weight":600,fill:r.b>=r.a?"#2F7D5B":BLUE},svg,r.chg);
+    const y1=y+30, y2=y1+34, bh=26;
+    el("rect",{x:0,y:y1,width:x(r.a),height:bh,rx:3,fill:PALE},svg);
+    el("rect",{x:0,y:y2,width:x(r.b),height:bh,rx:3,fill:BLUE},svg);
+    const t1=el("text",{x:x(r.a)+9,y:y1+18.5,"font-size":16,fill:INK},svg,(r.aEst?"about ":"")+N(r.a));
+    el("tspan",{fill:MUTED},t1,narrow?" · 2025":(r.aEst?" · fall 2025, estimate":" · fall 2025"));
+    const t2=el("text",{x:x(r.b)+9,y:y2+18.5,"font-size":16,"font-weight":600,fill:INK},svg,N(r.b));
+    el("tspan",{"font-weight":400,fill:MUTED},t2,narrow?" · 2026":" · fall 2026");
+  });
+  svg.setAttribute("viewBox",`0 0 ${W} ${MIX.length*rowH-12}`);
+}
+function tables(){
+  $("t1").innerHTML=`<thead><tr><th scope="col">Source</th><th class="v" scope="col">Amount</th><th class="v" scope="col">Share</th></tr></thead><tbody>`+
+    BUDGET_ROWS.map(r=>`<tr><td>${r.k}${r.note?" ("+r.note+")":""}</td><td class="v">${r.amt?"$"+r.amt+"M":"Not shown"}</td><td class="v">${pct(r.share)}</td></tr>`).join("")+
+    `<tr><td><b>All-funds operating budget</b></td><td class="v">$${N(B.allFunds)}M</td><td class="v">100%</td></tr></tbody>`;
+  $("t2").innerHTML=`<thead><tr><th scope="col">Level</th><th class="v" scope="col">Fall 2025</th><th class="v" scope="col">Fall 2026</th><th class="v" scope="col">Change</th></tr></thead><tbody>`+
+    MIX.map(r=>`<tr><td>${r.k}</td><td class="v">${r.aEst?"about ":""}${N(r.a)}${r.aEst?" (estimate)":""}</td><td class="v">${N(r.b)}</td><td class="v">${r.chg}</td></tr>`).join("")+
+    `<tr><td>Professional</td><td class="v">Not shown</td><td class="v">${N(E.professional2026)}</td><td class="v"></td></tr>`+
+    `<tr><td><b>Total</b></td><td class="v"></td><td class="v">${N(E.total2026)}</td><td class="v"></td></tr></tbody>`;
+  $("t3").innerHTML=`<thead><tr><th scope="col">Calendar</th><th scope="col">Milestone</th><th scope="col">When</th><th scope="col">What the Chief of Staff does</th></tr></thead><tbody>`+
+    MILESTONES.map(m=>{const L=LANES.find(l=>l.id===m.lane);return `<tr><td style="white-space:nowrap"><i style="--c:${L.c}"></i>${L.name}</td><td>${m.t}</td><td>${m.when}</td><td>${m.cos}</td></tr>`;}).join("")+"</tbody>";
+}
+
+/* ---------- The calendar ---------- */
+const tlgrid=$("tlgrid"), tldetail=$("tldetail"), tlwrap=$("tlwrap"), tlscroll=$("tlscroll");
+let msButtons=[];
+function buildTimeline(){
+  tlgrid.textContent="";
+  const head=h("div","tlhead",tlgrid);
+  h("div","tllabel",head,"Calendar");
+  const months=h("div","tlmonths",head);
+  MONTHS.forEach((m,i)=>{const s=h("span","",months);if(i<2){h("b","",s,m);}else s.textContent=m;});
+  LANES.forEach(L=>{
+    const lane=h("div","tllane",tlgrid); lane.style.setProperty("--c",L.c);
+    const lab=h("div","tllabel",lane); h("i","",lab); h("span","",lab,L.name);
+    const track=h("div","tltrack",lane); track.setAttribute("role","group"); track.setAttribute("aria-label",L.name+" milestones");
+    MILESTONES.filter(m=>m.lane===L.id).forEach(m=>{
+      const b=h("button","ms"+(m.rec?" rec":""),track); b.type="button";
+      b.style.setProperty("--s",m.s); b.style.setProperty("--n",m.n); b.style.setProperty("--r",m.r);
+      if(m.len>0&&!m.rec) b.style.setProperty("--w",(m.len/m.n*100).toFixed(1)+"%");
+      const mk=h("span","mk",b); mk.setAttribute("aria-hidden","true"); h("i","",mk);
+      h("span","t",b,m.t); h("span","sr",b,". "+m.when+".");
+      b.setAttribute("aria-pressed","false");
+      b.addEventListener("click",()=>selectMilestone(m,b,true));
+      msButtons.push([m,b]);
+    });
+  });
+}
+function selectMilestone(m,b){
+  msButtons.forEach(([,x])=>x.setAttribute("aria-pressed",String(x===b)));
+  const L=LANES.find(l=>l.id===m.lane);
+  tldetail.style.setProperty("--c",L.c);
+  tldetail.innerHTML="";
+  const a=h("div","",tldetail), lane=h("p","lane",a); h("i","",lane); h("span","",lane,L.name);
+  h("h4","",a,m.t); h("p","when",a,m.when);
+  const c=h("div","",tldetail); h("p","k",c,"What the Chief of Staff does"); h("p","what",c,m.cos);
+}
+function scrollState(){
+  const can=tlscroll.scrollWidth>tlscroll.clientWidth+4;
+  tlwrap.classList.toggle("can",can);
+  tlwrap.classList.toggle("end",tlscroll.scrollLeft+tlscroll.clientWidth>=tlscroll.scrollWidth-8);
+}
+tlscroll.addEventListener("scroll",scrollState,{passive:true});
+
+/* ---------- The stakeholder map ---------- */
+const ringmap=$("ringmap"), sdetail=$("sdetail"), sacc=$("sacc");
+let ndButtons=[];
+function showNode(n,ringName,btn){
+  ndButtons.forEach(x=>x.setAttribute("aria-pressed",String(x===btn)));
+  sdetail.innerHTML="";
+  h("p","ringname",sdetail,ringName);
+  h("h4","",sdetail,n.full||n.t);
+  h("p","k",sdetail,n===PRESIDENT_NOTE?"What she needs":"What they care about"); h("p","v",sdetail,n.cares);
+  h("p","k",sdetail,n===PRESIDENT_NOTE?"What the office does":"How the office keeps them informed"); h("p","v",sdetail,n.how);
+}
+function buildMap(){
+  ringmap.textContent="";
+  const chipsFor=(ring,list,parent)=>{
+    const wrap=h("div","chips",parent);
+    list.forEach(n=>{
+      const b=h("button","nd",wrap); b.type="button"; b.style.setProperty("--c",n.c);
+      h("i","",b); h("span","",b,n.t); if(n.full) b.setAttribute("aria-label",n.full);
+      b.setAttribute("aria-pressed","false");
+      b.addEventListener("click",()=>showNode(n,ring.name,b));
+      ndButtons.push(b);
+    });
+  };
+  const [inside,system,pub]=RINGS;
+  const half=a=>Math.ceil(a.length/2);
+  /* outer ring */
+  h("p","bl",ringmap,pub.name);
+  chipsFor(pub,pub.nodes.slice(0,half(pub.nodes)),ringmap);
+  const b2=h("div","band b2",ringmap);
+  chipsFor(pub,pub.nodes.slice(half(pub.nodes)),ringmap);
+  /* middle ring */
+  h("p","bl",b2,system.name);
+  chipsFor(system,system.nodes.slice(0,half(system.nodes)),b2);
+  const b1=h("div","band b1",b2);
+  chipsFor(system,system.nodes.slice(half(system.nodes)),b2);
+  /* inner ring */
+  h("p","bl",b1,inside.name);
+  chipsFor(inside,inside.nodes.slice(0,half(inside.nodes)),b1);
+  const p=h("button","pres",b1,"The President"); p.type="button"; p.setAttribute("aria-pressed","true");
+  p.addEventListener("click",()=>showNode(PRESIDENT_NOTE,PRESIDENT_NOTE.ring,p));
+  ndButtons.push(p);
+  chipsFor(inside,inside.nodes.slice(half(inside.nodes)),b1);
+  showNode(PRESIDENT_NOTE,PRESIDENT_NOTE.ring,p);
+  /* the same content as a list, for small screens and print */
+  sacc.textContent="";
+  RINGS.forEach(r=>{
+    h("h4","",sacc,r.name);
+    r.nodes.forEach(n=>{
+      const d=h("details","",sacc), s=h("summary","",d); s.style.setProperty("--c",n.c);
+      h("i","",s); h("span","",s,n.full||n.t);
+      const dl=h("dl","",d);
+      h("dt","",dl,"What they care about"); h("dd","",dl,n.cares);
+      h("dt","",dl,"How the office keeps them informed"); h("dd","",dl,n.how);
+    });
+  });
+}
+
+/* ---------- The whole university grid ---------- */
+const ugrid=$("ugrid"), uAll=$("uAll");
+let tiles=[];
+function buildGrid(){
+  ugrid.textContent="";
+  FUNCTIONS.forEach((f,i)=>{
+    const b=h("button","tile"+(f.st==="served"?" served":""),ugrid); b.type="button";
+    b.setAttribute("aria-expanded","false");
+    h("span","sr",b,(f.st==="served"?"Served through analytics and planning: ":"Worked in: "));
+    h("b","",b,f.t); h("span","where",b,f.where); h("span","more",b,f.more);
+    b.addEventListener("click",()=>{
+      const open=b.getAttribute("aria-expanded")==="true";
+      b.setAttribute("aria-expanded",String(!open)); syncAll();
+    });
+    tiles.push(b);
+  });
+}
+function syncAll(){
+  const all=tiles.every(t=>t.getAttribute("aria-expanded")==="true");
+  uAll.setAttribute("aria-pressed",String(all));
+  uAll.textContent=all?"Hide the details":"Show every detail";
+}
+uAll.addEventListener("click",()=>{
+  const all=tiles.every(t=>t.getAttribute("aria-expanded")==="true");
+  tiles.forEach(t=>t.setAttribute("aria-expanded",String(!all))); syncAll();
+});
+
+buildTimeline(); buildMap(); buildGrid(); tables(); drawBudget(); drawMix();
+{const first=msButtons.find(([m])=>m.first)||msButtons[0]; selectMilestone(first[0],first[1]);}
+scrollState();
+let rz; addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{drawBudget();drawMix();scrollState();},150);});
+addEventListener("beforeprint",()=>{document.querySelectorAll("details").forEach(d=>d.open=true);});
+
+/* ---------- Smooth, eased navigation between sections ---------- */
+document.documentElement.style.scrollBehavior="auto";
+const veil=$("veil");
+const easeIO=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const easeOut=t=>1-Math.pow(1-t,4);
+let navRaf=0, navving=false;
+function animateTo(y,dur,fn){
+  return new Promise(res=>{cancelAnimationFrame(navRaf);const y0=scrollY,d=y-y0,t0=performance.now();
+    const step=now=>{const k=Math.min(1,(now-t0)/dur);scrollTo(0,y0+d*fn(k));if(k<1)navRaf=requestAnimationFrame(step);else res();};
+    navRaf=requestAnimationFrame(step);});
+}
+const offset=()=>innerWidth<=860?66:80;
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+async function goTo(id,push){
+  const elx=document.getElementById(id); if(!elx) return;
+  const targetOf=()=>Math.max(0,Math.min(elx.getBoundingClientRect().top+scrollY-(id==="overview"?0:offset()),document.documentElement.scrollHeight-innerHeight));
+  let target=targetOf(); const dist=Math.abs(target-scrollY);
+  navving=true;
+  if(reduce){scrollTo(0,target);}
+  else if(dist<innerHeight*2.5){await animateTo(target,Math.min(1000,Math.max(520,360+dist*.3)),easeIO);}
+  else{
+    veil.classList.add("on"); await wait(200);
+    target=targetOf();
+    const lead=Math.min(innerHeight*.35,240)*(target>scrollY?1:-1);
+    scrollTo(0,target-lead);
+    requestAnimationFrame(()=>veil.classList.remove("on"));
+    await animateTo(targetOf(),700,easeOut);
+  }
+  navving=false;
+  if(push) history.pushState(null,"",location.pathname+location.search+"#"+id);
+  if(elx.hasAttribute("tabindex")) elx.focus({preventScroll:true});
+  spy();
+}
+document.addEventListener("click",ev=>{
+  const a=ev.target.closest('a[href^="#"]'); if(!a||ev.defaultPrevented||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.button) return;
+  const id=a.getAttribute("href").slice(1); if(!id||!document.getElementById(id)) return;
+  ev.preventDefault();
+  if(toc.open) closeToc(false).then(()=>goTo(id,true)); else goTo(id,true);
+});
+const stopNav=()=>{if(navving){cancelAnimationFrame(navRaf);veil.classList.remove("on");navving=false;}};
+addEventListener("wheel",stopNav,{passive:true});
+addEventListener("touchstart",stopNav,{passive:true});
+addEventListener("popstate",()=>{const id=location.hash.slice(1); if(id&&document.getElementById(id)) goTo(id,false);});
+
+/* ---------- Header, rail, progress, contents ---------- */
+const topBar=$("top"), here=$("here"), ringFg=$("ringFg"), prog=$("prog"), opening=$("overview");
+const marks=[...document.querySelectorAll("main [data-title]")];
+const railLinks=[...document.querySelectorAll(".rail a")];
+const tocLinks=[...document.querySelectorAll(".toc-col a")];
+let last=null, ticking=false;
+function setHere(text){
+  here.querySelectorAll("span:not(.out)").forEach(old=>{old.classList.add("out");setTimeout(()=>old.remove(),600);});
+  if(!text) return;
+  const s=document.createElement("span"); s.className="pre"; s.textContent=text; here.appendChild(s);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>s.classList.remove("pre")));
+}
+function spy(){
+  ticking=false;
+  const d=document.documentElement, k=Math.min(1,d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight));
+  ringFg.setAttribute("stroke-dashoffset",(50.27*(1-k)).toFixed(2));
+  prog.style.transform="scaleX("+k.toFixed(4)+")";
+  topBar.classList.toggle("dark",opening.getBoundingClientRect().bottom>64); topBar.classList.toggle("lift",scrollY>4);
+  let cur=null; for(const m of marks){ if(m.getBoundingClientRect().top<=innerHeight*.35) cur=m; }
+  const id=cur?cur.id:"overview";
+  if(id!==last){
+    last=id;
+    railLinks.forEach(a=>a.classList.toggle("on",a.dataset.for===id));
+    setHere(cur?cur.dataset.title:"");
+    tocLinks.forEach(a=>a.classList.toggle("now",a.getAttribute("href")==="#"+id));
+  }
+}
+addEventListener("scroll",()=>{if(!ticking){ticking=true;requestAnimationFrame(spy);}},{passive:true});
+const toc=$("toc"), tocBtn=$("tocBtn");
+tocBtn.addEventListener("click",()=>{toc.classList.remove("closing");toc.showModal();});
+function closeToc(restore){
+  return new Promise(res=>{ if(reduce){toc.close();if(restore)tocBtn.focus();res();return;}
+    toc.classList.add("closing"); setTimeout(()=>{toc.close();toc.classList.remove("closing");if(restore)tocBtn.focus();res();},240);});
+}
+$("tocClose").addEventListener("click",()=>closeToc(true));
+toc.addEventListener("cancel",ev=>{ev.preventDefault();closeToc(true);});
+if(location.hash.length>1){const t=document.getElementById(location.hash.slice(1));if(t){requestAnimationFrame(()=>scrollTo(0,t.getBoundingClientRect().top+scrollY-offset()));}}
+spy();
+})();
+</script>
+</body>
+</html>
