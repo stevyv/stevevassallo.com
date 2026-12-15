@@ -1,5 +1,5 @@
-# After every push, make sure every page carries the Cloudflare Web Analytics
-# snippet (tools/add-analytics.py). If a page was missing it, commit the fix and
+# After every push, make sure every page carries the analytics snippets
+# (Cloudflare, Umami, Clarity: tools/add-analytics.py). If a page was missing one, commit the fix and
 # ask GitHub Pages to rebuild, since a commit made here does not start a build.
 name: Add analytics to every page
 

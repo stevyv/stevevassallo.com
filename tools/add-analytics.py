@@ -1,22 +1,47 @@
-"""Add the Cloudflare Web Analytics snippet to every page of sjvassallo.com.
+"""Add the site's analytics snippets to every page of sjvassallo.com.
 
-Every served .html file gets the snippet just before </body>, once. Running it
-again changes nothing. It also runs on GitHub after every push
-(.github/workflows/analytics.yml), so a page added later is tracked even if
-nobody remembers the snippet.
+Three tools, each added just before </body>, once per page:
+  - Cloudflare Web Analytics (no cookies)
+  - Umami (no cookies): unique visitors, sources, and clicks on PDF links
+  - Microsoft Clarity: scroll depth and heatmaps (cookies turned off in its settings)
+A tool whose ID below is empty is skipped. Running this again changes nothing.
+It also runs on GitHub after every push (.github/workflows/analytics.yml), so a
+page added later is tracked even if nobody remembers the snippets.
+
+Umami and Clarity only run on sjvassallo.com, so local previews are not counted.
 
 Run from the repository root:  python tools/add-analytics.py
 """
 from pathlib import Path
 import sys
 
-# The site's Cloudflare Web Analytics token. It is public: it appears in every page's source.
-TOKEN = "303a0c7b43f749b695584abc5d080c18"
+# These IDs are public: they appear in every page's source.
+CLOUDFLARE_TOKEN = "303a0c7b43f749b695584abc5d080c18"
+UMAMI_WEBSITE_ID = ""   # from Umami: Settings > Websites > Edit > Website ID
+CLARITY_PROJECT_ID = ""  # from Clarity: Settings > Overview > Project ID
 
 ROOT = Path(__file__).resolve().parent.parent
-MARK = "static.cloudflareinsights.com/beacon.min.js"
-SNIPPET = ("<!-- Cloudflare Web Analytics --><script type='module' src='https://" + MARK + "' "
-           "data-cf-beacon='{\"token\": \"%s\"}'></script><!-- End Cloudflare Web Analytics -->\n")
+
+# name, marker that shows the tool is already on a page, snippet, ID
+TRACKERS = [
+    ("Cloudflare", "static.cloudflareinsights.com/beacon.min.js",
+     "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
+     "data-cf-beacon='{\"token\": \"%s\"}'></script><!-- End Cloudflare Web Analytics -->\n",
+     CLOUDFLARE_TOKEN),
+    ("Umami", "cloud.umami.is/script.js",
+     "<!-- Umami --><script defer src=\"https://cloud.umami.is/script.js\" data-website-id=\"%s\" "
+     "data-domains=\"sjvassallo.com\"></script>"
+     "<script>document.addEventListener(\"click\",function(e){var a=e.target.closest&&e.target.closest('a[href$=\".pdf\"]');"
+     "if(a&&window.umami)umami.track(\"PDF\",{file:a.getAttribute(\"href\"),page:location.pathname});});</script>"
+     "<!-- End Umami -->\n",
+     UMAMI_WEBSITE_ID),
+    ("Clarity", "www.clarity.ms/tag/",
+     "<!-- Microsoft Clarity --><script>if(location.hostname===\"sjvassallo.com\"){(function(c,l,a,r,i,t,y){"
+     "c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;"
+     "t.src=\"https://www.clarity.ms/tag/\"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);"
+     "})(window,document,\"clarity\",\"script\",\"%s\");}</script><!-- End Microsoft Clarity -->\n",
+     CLARITY_PROJECT_ID),
+]
 SKIP_DIRS = {".git", ".github", "node_modules"}
 # Pages in tools/ are build inputs, not served pages, except the Columbia template,
 # which needs the snippet so a rebuild keeps it.
@@ -34,27 +59,30 @@ def pages():
 
 
 def main():
-    if not TOKEN:
-        print("No token set in tools/add-analytics.py; nothing to do.")
-        return 0
+    active = [t for t in TRACKERS if t[3]]
     changed = []
     for p in pages():
         with open(p, encoding="utf-8", newline="") as f:  # keep the file's own line endings
             text = f.read()
-        if MARK in text:
-            continue
-        i = text.lower().rfind("</body>")
-        if i < 0:
-            print("skipped (no </body>):", p.relative_to(ROOT))
-            continue
         eol = "\r\n" if "\r\n" in text else "\n"
-        with open(p, "w", encoding="utf-8", newline="") as f:
-            f.write(text[:i] + (SNIPPET % TOKEN).replace("\n", eol) + text[i:])
-        changed.append(str(p.relative_to(ROOT)))
+        added = []
+        for name, mark, snippet, ident in active:
+            if mark in text:
+                continue
+            i = text.lower().rfind("</body>")
+            if i < 0:
+                print("skipped (no </body>):", p.relative_to(ROOT))
+                break
+            text = text[:i] + (snippet % ident).replace("\n", eol) + text[i:]
+            added.append(name)
+        if added:
+            with open(p, "w", encoding="utf-8", newline="") as f:
+                f.write(text)
+            changed.append(f"{p.relative_to(ROOT)}: {', '.join(added)}")
     for c in changed:
         print("added to", c)
     if not changed:
-        print("Every page already has the snippet.")
+        print("Every page already has the snippets.")
     return 0
 
 
