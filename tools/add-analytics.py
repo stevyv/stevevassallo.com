@@ -18,7 +18,7 @@ import sys
 # These IDs are public: they appear in every page's source.
 CLOUDFLARE_TOKEN = "303a0c7b43f749b695584abc5d080c18"
 UMAMI_WEBSITE_ID = ""   # from Umami: Settings > Websites > Edit > Website ID
-CLARITY_PROJECT_ID = ""  # from Clarity: Settings > Overview > Project ID
+CLARITY_PROJECT_ID = "ztkoq0f26i"  # from Clarity: Settings > Overview > Project ID
 
 ROOT = Path(__file__).resolve().parent.parent
 
