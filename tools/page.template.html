@@ -254,9 +254,9 @@ table.figs td.t i{display:inline-block;width:10px;height:10px;border-radius:50%;
 .srow .nm{font:500 17.5px/1.25 var(--serif)}
 .srow .tot{font:500 15.5px/1.2 var(--sans);font-variant-numeric:tabular-nums;text-align:right}
 .srow .tot small{display:block;font-weight:400;color:var(--muted);font-size:14.5px}
-.sbar{display:flex;height:22px;border-radius:5px;overflow:hidden;transition:width .8s var(--ease)}
+.sbar{display:flex;gap:1px;height:22px;border-radius:5px;overflow:hidden;transition:width .8s var(--ease)}
 .sbar i{display:block;height:100%}
-.sbar i+i{box-shadow:inset 1px 0 0 #fff}
+.schools.by-ms .sbar .c-ms{order:-1}
 .c-ug{background:#9DB9E2}.c-ms{background:var(--grad)}.c-doc{background:var(--research)}.c-oth{background:#D5DCE1}
 .stags{display:flex;flex-wrap:wrap;gap:5px}
 .stag{font:500 14.5px/1 var(--sans);padding:6px 8px;border-radius:5px;border:1px dashed #A5B1BA;white-space:nowrap;color:var(--body)}
@@ -798,7 +798,7 @@ body.brief .brief-doc{display:block;max-width:1000px;margin:0 auto;padding:6px 8
       <div class="schools" id="schools-list">
 <!--SCHOOLS-->
       </div>
-      <p class="src">Fall 2025 census, <a href="https://opir.columbia.edu/sites/default/files/content/Statistical%20Abstract/opir_enrollment_degree_level.pdf">Columbia Office of Planning and Institutional Research</a>. By size, bar length is total enrollment. By master&rsquo;s share, each bar is the school&rsquo;s full mix and the share is printed beside it. Tags marked &ldquo;hypothesis&rdquo; are my reading of public sources, not Columbia data.</p>
+      <p class="src">Fall 2025 census, <a href="https://opir.columbia.edu/sites/default/files/content/Statistical%20Abstract/opir_enrollment_degree_level.pdf">Columbia Office of Planning and Institutional Research</a>. By size, bar length is total enrollment. By master&rsquo;s share, each bar is the school&rsquo;s full mix with master&rsquo;s students first, and the share is printed beside it. Tags marked &ldquo;hypothesis&rdquo; are my reading of public sources, not Columbia data.</p>
     </div>
     <div class="col rv">
       <h4 class="sub">A joint service agreement, before any promise</h4>
@@ -1298,6 +1298,7 @@ addEventListener("popstate",()=>{const id=location.hash.slice(1); if(id&&documen
   const host=$("schools-list"); const rows=[...host.querySelectorAll(".srow")];
   const max=Math.max(...rows.map(r=>+r.dataset.total));
   function draw(key){
+    host.classList.toggle("by-ms",key==="ms");
     const first=new Map(rows.map(r=>[r,r.getBoundingClientRect().top]));
     [...rows].sort((a,b)=>+b.dataset[key]-+a.dataset[key]).forEach(r=>host.appendChild(r));
     rows.forEach(r=>{
