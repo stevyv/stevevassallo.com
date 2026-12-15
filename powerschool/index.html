@@ -49,7 +49,7 @@ p{margin:0 0 16px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 .cite{font:600 .62em/1 var(--sans);vertical-align:super;margin-left:2px;text-decoration:none;color:var(--accent);white-space:nowrap}
 .cite:hover{text-decoration:underline}
-.cite + .cite::before{content:",\00a0";color:var(--muted)}
+.cite.adj::before{content:",\00a0";color:var(--muted)}
 .open .cite,.chap-head .cite,.insight .cite{color:var(--accent-on-dark)}
 .tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:6px;font:600 12.5px/1 var(--sans);letter-spacing:.02em;background:var(--wash);color:var(--navy);white-space:nowrap;vertical-align:2px}
 .tag.as{background:#FFF4D1;color:#6A4D00}
@@ -647,16 +647,16 @@ dialog.toc::backdrop{background:rgba(0,43,82,.6)}
   <div class="col">
     <p class="eyebrow"><b>3</b> Where ARR growth comes from</p>
     <h2 id="h-bridge">Inside the $105.3M added to ARR in 2023</h2>
-    <p class="lead">Of the $105.3M added to ARR in 2023, existing customers contributed roughly $40M through net expansion. The rest came from new customers and acquisitions. Retention is the quiet engine.</p>
+    <p class="lead">PowerSchool added $105.3M of ARR in 2023 and finished the year with 106.7% net revenue retention.<a class="cite" href="#src-4">4</a> Management identified SchoolMessenger, new customers, cross-selling, upselling and contracted price increases as contributors.<a class="cite" href="#src-14">14</a> The model below illustrates how those sources of growth could fit together.</p>
   </div>
   <figure class="chart" aria-labelledby="h-wf">
-    <div class="fhead"><div><h3 id="h-wf">ARR bridge, end of 2022 to end of 2023 <span class="tag">Estimate</span></h3><p class="sub">$ millions. The axis starts at $500M so both contributions are readable.</p></div></div>
+    <div class="fhead"><div><h3 id="h-wf">Illustrative breakdown of the $105.3M increase <span class="tag">Estimate</span></h3><p class="sub">$ millions, end of 2022 to end of 2023. The axis starts at $500M so both parts are readable.</p></div></div>
     <div class="cv" id="chBridge"></div>
     <div class="share" id="share"></div>
-    <p class="bridge-note">Estimate. Net revenue retention is disclosed as a trailing rate, so applying it to the prior year&rsquo;s ending ARR is an approximation. The split between new customers and acquired ARR is not disclosed. Sources: Q4 and full-year 2022 results<a class="cite" href="#src-3">3</a> and Q4 and full-year 2023 results.<a class="cite" href="#src-4">4</a></p>
+    <p class="bridge-note">Illustrative. This scenario applies the 106.7% rate to the full $596.2M opening balance. PowerSchool measures net revenue retention against ARR scheduled for renewal, excludes changes attributable to Intersect customers and adjusts for acquisitions and other transactions, so its disclosures do not establish this split.<a class="cite" href="#src-13">13</a> Reported figures: Q4 and full-year 2022 results<a class="cite" href="#src-3">3</a> and Q4 and full-year 2023 results.<a class="cite" href="#src-4">4</a></p>
   </figure>
 
-  <h3 id="h-model">Model it: what moves next year&rsquo;s ARR</h3>
+  <h3 id="h-model">Model it: from year-end 2023 to a modeled year-end 2024</h3>
   <p class="col note" style="margin:0">Start from $701.5M of ARR at the end of 2023 and set three assumptions. The defaults reproduce the disclosed 106.7% net revenue retention.</p>
   <div class="model" role="group" aria-labelledby="h-model">
     <div class="mgrid">
@@ -667,7 +667,7 @@ dialog.toc::backdrop{background:rgba(0,43,82,.6)}
           <div class="rng" aria-hidden="true"><span>90%</span><span>99%</span></div>
         </div>
         <div class="slider">
-          <label for="sExp">Expansion from retained customers <span class="tag as">Assumption</span></label>
+          <label for="sExp">Expansion ARR, as a share of starting ARR <span class="tag as">Assumption</span></label>
           <div class="row"><input type="range" id="sExp" min="0" max="15" step="0.1" value="10.7"><output id="oExp" for="sExp"></output></div>
           <div class="rng" aria-hidden="true"><span>0%</span><span>15%</span></div>
         </div>
@@ -677,7 +677,7 @@ dialog.toc::backdrop{background:rgba(0,43,82,.6)}
           <div class="rng" aria-hidden="true"><span>0%</span><span>15%</span></div>
         </div>
         <div class="outs" aria-live="polite">
-          <div class="out"><small>Next-year ARR</small><b id="rArr"></b><em id="dArr"></em></div>
+          <div class="out"><small>Modeled year-end 2024 ARR</small><b id="rArr"></b><em id="dArr"></em></div>
           <div class="out"><small>Net revenue retention</small><b id="rNrr"></b><em id="dNrr"></em></div>
           <div class="out"><small>ARR growth</small><b id="rGr"></b><em id="dGr"></em></div>
         </div>
@@ -691,15 +691,16 @@ dialog.toc::backdrop{background:rgba(0,43,82,.6)}
       </div>
     </div>
     <div class="wf">
-      <h4>From today&rsquo;s ARR to next year&rsquo;s, at your settings</h4>
+      <h4>From year-end 2023 ARR to a modeled year-end 2024, at your settings</h4>
       <p class="ms">$ millions. The axis starts at $600M.</p>
       <div class="cv" id="chWf"></div>
     </div>
     <details class="how">
       <summary>How this works</summary>
       <ul>
-        <li><code>next ARR = start &times; (GRR + expansion) + start &times; new share</code></li>
-        <li><code>NRR = GRR + expansion</code></li>
+        <li><code>modeled year-end 2024 ARR = start &times; (GRR + expansion share) + start &times; new share</code></li>
+        <li><code>NRR = GRR + expansion share</code></li>
+        <li>Expansion is measured as a share of starting ARR, so it adds directly to gross retention. Applying the same 10.7% to the retained balance instead would give about 106.3%.</li>
         <li>All three inputs are assumptions. The gross revenue retention default (96%) is not a disclosed figure; the expansion default (10.7%) is chosen so that default net retention equals the disclosed 106.7% for Q4 2023.<a class="cite" href="#src-4">4</a></li>
         <li>New customer ARR here leaves out acquisitions.</li>
       </ul>
@@ -713,19 +714,19 @@ dialog.toc::backdrop{background:rgba(0,43,82,.6)}
   <div class="col">
     <p class="eyebrow"><b>4</b> The market behind the numbers</p>
     <h2 id="h-market">Fewer students, deeper relationships</h2>
-    <p class="lead">US public school enrollment peaked before the pandemic and is projected to keep declining through 2031. Growth will come from serving each district more completely, not from more students.</p>
+    <p class="lead">US public school enrollment peaked at 50.8 million in fall 2019 and was 49.4 million in fall 2024. The most recent NCES projection shows a continued decline through 2031. With fewer students projected in US public schools, adoption of additional products by existing districts becomes a more important domestic growth opportunity.</p>
   </div>
   <figure class="chart" aria-labelledby="h-enr">
-    <div class="fhead"><div><h3 id="h-enr">US public elementary and secondary enrollment, fall 2010 to fall 2031</h3><p class="sub">Millions of students; projected from fall 2023 onward. Hover, drag or use the arrow keys to read any year.</p></div></div>
-    <div class="legend"><span><i style="--c:var(--navy)"></i>Actual</span><span><i class="dash" style="--c:var(--navy)"></i>Projected</span></div>
+    <div class="fhead"><div><h3 id="h-enr">US public elementary and secondary enrollment, fall 2010 to fall 2031</h3><p class="sub">Millions of students. Actual counts through fall 2024; the dashed line is the most recent NCES projection, published December 2023 from counts through fall 2022. Hover, drag or use the arrow keys to read any year.</p></div></div>
+    <div class="legend"><span><i style="--c:var(--navy)"></i>Actual</span><span><i class="dash" style="--c:var(--navy)"></i>Projected (NCES, December 2023)</span></div>
     <div class="cv" id="chEnroll"></div>
     <details class="data"><summary>Show the data</summary><div class="tblwrap"><table class="figs" id="tEnr"></table></div></details>
-    <figcaption>Source: NCES Digest of Education Statistics, Table 203.10.<a class="cite" href="#src-11">11</a> The change from 2019 to 2031 (about 3.9M fewer students, down 7.7%) is an estimate computed from those figures.</figcaption>
+    <figcaption>Sources: NCES Digest of Education Statistics 2025, Table 203.10, for actual counts<a class="cite" href="#src-11">11</a> and Digest 2023, Table 203.10, for the projection.<a class="cite" href="#src-15">15</a> The change from 2019 to 2031 (about 3.9M fewer students, down 7.7%) is an estimate computed from those figures.</figcaption>
   </figure>
   <div class="cards3">
-    <div class="card"><p class="k">Products per district</p><p class="big">90+ of 100</p><p class="bs">Of the largest US districts by enrollment were customers in 2022<a class="cite" href="#src-3">3</a></p><p class="t">With so many districts already customers, growth comes from attach rate and adoption.</p></div>
+    <div class="card"><p class="k">Reach among the largest US districts</p><p class="big">90+ of 100</p><p class="bs">Of the largest US districts by enrollment were customers in 2022<a class="cite" href="#src-3">3</a></p><p class="t">With so many districts already customers, growth comes from attach rate and adoption.</p></div>
     <div class="card"><p class="k">Retention</p><p class="big">106.7%</p><p class="bs">Net revenue retention, Q4 2023<a class="cite" href="#src-4">4</a></p><p class="t">Each renewal protects a relationship that would be expensive to win back.</p></div>
-    <div class="card"><p class="k">Value per customer</p><p class="big">~$41K</p><p class="bs">Revenue per customer, 2023 <span class="tag">Estimate</span><a class="cite" href="#src-4">4</a></p><p class="t">At roughly $41K of revenue per customer in 2023 ($697.7M &divide; 17,000+ customers), small changes in adoption add up fast.</p></div>
+    <div class="card"><p class="k">Estimated annual revenue per customer</p><p class="big">~$41K</p><p class="bs">2023, an upper bound<a class="cite" href="#src-4">4</a> <span class="tag">Estimate</span></p><p class="t">$697.7M of revenue divided by 17,000 customers. PowerSchool reported more than 17,000, so the true figure is somewhat lower. At that scale, small changes in adoption add up fast.</p></div>
   </div>
 </section>
 
@@ -748,8 +749,8 @@ dialog.toc::backdrop{background:rgba(0,43,82,.6)}
     </div>
     <ul class="tlist" id="tlist" aria-label="Metric tree"></ul>
     <div class="derived">
-      <p class="dh">Measures built from the tree. Select one to trace what it is built from.</p>
-      <div class="chips" id="dchips" role="group" aria-label="Measures built from the tree"></div>
+      <p class="dh">Measures built from or related to the tree. Select one to trace its drivers.</p>
+      <div class="chips" id="dchips" role="group" aria-label="Measures built from or related to the tree"></div>
     </div>
   </figure>
   <p class="closing">A metric layer like this is the foundation for everything else: self-service reporting in Power BI, models that run on governed tables in Snowflake, and AI assistants that answer questions from trusted definitions instead of guessing.</p>
@@ -782,7 +783,7 @@ dialog.toc::backdrop{background:rgba(0,43,82,.6)}
     <div>
       <h3>Toolkit</h3>
       <ul class="tools" aria-label="Toolkit">
-        <li>SQL</li><li>R</li><li>Python</li><li>Tableau</li><li>Oracle Business Intelligence</li><li>Google Cloud and BigQuery</li><li>MongoDB</li><li>Claude and Claude Code</li>
+        <li>SQL</li><li>R</li><li>Python</li><li>Tableau</li><li>Power BI</li><li>Oracle Business Intelligence</li><li>Google Cloud and BigQuery</li><li>AWS</li><li>Azure</li><li>MongoDB</li><li>Microsoft Office</li><li>Claude and Claude Code</li>
       </ul>
       <h3>Training and scholarship</h3>
       <ul class="train">
@@ -804,7 +805,7 @@ dialog.toc::backdrop{background:rgba(0,43,82,.6)}
 <section class="sec" id="sources" data-title="Sources" aria-labelledby="h-sources" tabindex="-1">
   <p class="eyebrow"><b>8</b> Sources</p>
   <h2 id="h-sources">Sources and method</h2>
-  <p class="col note">Every figure on this page comes from a public source below. Derived figures are labeled estimate, and modeling inputs that are not disclosed are labeled assumption.</p>
+  <p class="col note">Reported figures are sourced below. Estimates and scenario assumptions are labeled.</p>
   <ol class="sources">
     <li id="src-1"><a href="https://careers-powerschool.icims.com/jobs/53485/senior-director%2c-data-analytics/job">PowerSchool posting: Senior Director, Data Analytics</a><span>The role&rsquo;s scope and the tools it names.</span></li>
     <li id="src-2"><a href="https://www.sec.gov/Archives/edgar/data/1835681/000119312521197255/d24413ds1a.htm">Registration statement (S-1/A), 2021</a><span>2019 and 2020 revenue; 109% net revenue retention at March 31, 2021; more than 12,000 customers and over 45 million students.</span></li>
@@ -813,21 +814,24 @@ dialog.toc::backdrop{background:rgba(0,43,82,.6)}
     <li id="src-5"><a href="https://www.sec.gov/Archives/edgar/data/1835681/000183568124000099/exhibit991-q224earningsrel.htm">Q2 2024 results (8-K exhibit)</a><span>Q2 2024 adjusted EBITDA margin; over 60 million students and more than 18,000 customers.</span></li>
     <li id="src-6"><a href="https://www.sec.gov/Archives/edgar/data/1835681/000119312524230179/d94063dex991.htm">Completion of the Bain Capital transaction (8-K exhibit, October 2024)</a><span>Bain Capital ownership; over 60 million students in more than 90 countries.</span></li>
     <li id="src-7"><a href="https://listedtech.com/blog/powerschool-the-path-to-dominate-the-k-12-market/">PowerSchool: The Path to Dominate the K-12 Market (ListEdTech)</a><span>Acquisition history through 2022 and ownership history.</span></li>
-    <li id="src-8"><a href="https://www.businesswire.com/news/home/20230929927842/en/PowerSchool-Completes-Acquisition-of-SchoolMessenger-a-Leading-Provider-of-K-12-Communication-Solutions-in-North-America">PowerSchool completes acquisition of SchoolMessenger (Business Wire, September 2023)</a><span>The SchoolMessenger acquisition.</span></li>
+    <li id="src-8"><a href="https://www.businesswire.com/news/home/20230929927842/en/PowerSchool-Completes-Acquisition-of-SchoolMessenger-a-Leading-Provider-of-K-12-Communication-Solutions-in-North-America">PowerSchool completes acquisition of SchoolMessenger (Business Wire, October 2023)</a><span>The SchoolMessenger acquisition.</span></li>
     <li id="src-9"><a href="https://marketbrief.edweek.org/marketplace-k-12/k-12-dealmaking-powerschool-acquires-allovue-k-12-budgeting-software/">PowerSchool acquires Allovue (EdWeek Market Brief, January 2024)</a><span>The Allovue acquisition.</span></li>
     <li id="src-10"><a href="https://www.edsurge.com/news/2021-02-20-hobsons-higher-ed-business-split-and-sold-in-separate-deals-totaling-410m">Hobsons&rsquo; higher ed business split and sold (EdSurge, 2021)</a><span>The Naviance and Intersect acquisition.</span></li>
-    <li id="src-11"><a href="https://nces.ed.gov/programs/digest/d23/tables/dt23_203.10.asp">NCES Digest of Education Statistics, Table 203.10</a><span>Public elementary and secondary enrollment, fall 2010 to fall 2031, projected from fall 2023.</span></li>
+    <li id="src-11"><a href="https://nces.ed.gov/programs/digest/d25/tables/dt25_203.10.asp">NCES Digest of Education Statistics 2025, Table 203.10</a><span>Actual public elementary and secondary enrollment, fall 2010 to fall 2024 (prepared March 2026).</span></li>
     <li id="src-12"><a href="https://www1.powerschool.com/wp-content/uploads/2025/09/PowerSchool_Brand-Guidelines_2025.pdf">PowerSchool Brand Guidelines 2025</a><span>Colour palette reference only. This page uses no logos or brand marks.</span></li>
+    <li id="src-13"><a href="https://www.sec.gov/Archives/edgar/data/1835681/000183568124000016/pwsc-20231231.htm">PowerSchool 2023 annual report (Form 10-K)</a><span>How annualized recurring revenue and net revenue retention are defined and calculated; ARR and NRR at December 31, 2023; the SchoolMessenger acquisition date.</span></li>
+    <li id="src-14"><a href="https://finance.yahoo.com/news/powerschool-holdings-inc-nyse-pwsc-132016818.html">Q4 2023 earnings call transcript (February 2024)</a><span>Management&rsquo;s account of what drove 2023 ARR growth.</span></li>
+    <li id="src-15"><a href="https://nces.ed.gov/programs/digest/d23/tables/dt23_203.10.asp">NCES Digest of Education Statistics 2023, Table 203.10</a><span>Projected public elementary and secondary enrollment through fall 2031 (prepared December 2023), the most recent NCES projection.</span></li>
   </ol>
 
   <details class="methods-d">
     <summary>Method notes</summary>
     <ul class="methods">
       <li><b>Fiscal year</b><span>PowerSchool reported on a calendar-year basis while public (2021 to mid-2024). 2019 and 2020 revenue come from the 2021 registration statement.</span></li>
-      <li><b>ARR bridge (estimate)</b><span>Net expansion = $596.2M &times; (106.7% &minus; 100%) &asymp; $39.9M. The remainder of the $105.3M increase (&asymp; $65.4M) is labeled &ldquo;new customers and acquisitions&rdquo; because the split is not disclosed. The SchoolMessenger acquisition was completed in the fall of 2023 and contributed to 2023 ARR growth.</span></li>
+      <li><b>ARR bridge (illustrative)</b><span>Net expansion in this scenario = $596.2M &times; (106.7% &minus; 100%) &asymp; $39.9M; the remaining increase in this scenario is the rest of the $105.3M (&asymp; $65.4M). PowerSchool calculates net revenue retention on ARR scheduled for renewal, excludes Intersect customers and adjusts for acquisitions,<a class="cite" href="#src-13">13</a> so this split is an illustration, not a disclosed figure. SchoolMessenger was acquired on October 2, 2023.<a class="cite" href="#src-13">13</a></span></li>
       <li><b>Sensitivity model</b><span>All three slider defaults are assumptions. The gross revenue retention default (96%) is not a disclosed figure; expansion is set so that default net retention equals the disclosed 106.7%. Each point of gross retention = 1% &times; $701.5M &asymp; $7.0M.</span></li>
-      <li><b>Revenue per customer (estimate)</b><span>$697.7M &divide; 17,000 &asymp; $41K, using &ldquo;more than 17,000 customers&rdquo; for 2023.</span></li>
-      <li><b>Enrollment change (estimate)</b><span>46,890K (2031, projected) &minus; 50,796K (2019) = &minus;3,906K, or &minus;7.7%.</span></li>
+      <li><b>Revenue per customer (estimate)</b><span>$697.7M &divide; 17,000 &asymp; $41K. PowerSchool reported &ldquo;more than 17,000 customers&rdquo; for 2023, so this is a rounded upper bound.</span></li>
+      <li><b>Enrollment (estimate)</b><span>Actual counts run through fall 2024 (Digest 2025).<a class="cite" href="#src-11">11</a> The projection is the most recent NCES has published (Digest 2023, prepared December 2023, built on counts through fall 2022).<a class="cite" href="#src-15">15</a> Its 2031 figure (46,890K) &minus; 50,796K (2019) = &minus;3,906K, or &minus;7.7%. Actual fall 2023 (49,516K) and fall 2024 (49,387K) came in above that projection (49,012K and 48,707K).</span></li>
       <li><b>Compound growth (estimate)</b><span>($697.7M &divide; $365.0M)<sup>1/4</sup> &minus; 1 &asymp; 17.6%.</span></li>
       <li><b>Growth rates</b><span>Year-over-year growth is computed from reported revenue. The 2024 outlook range ($786M to $792M) was given in February 2024 and is compared with 2023 revenue.</span></li>
       <li><b>Acquisitions</b><span>A selection of acquisitions from 2015 to 2024, plotted by the month each was announced and grouped into capability areas by the product each added. The founding student information system is shown as an open circle and is not counted as an acquisition.</span></li>
@@ -841,7 +845,7 @@ dialog.toc::backdrop{background:rgba(0,43,82,.6)}
 
 <footer class="foot">
   <div class="foot-in">
-    <div><p><b>Independent analysis from public sources by Steve Vassallo. Not affiliated with or endorsed by PowerSchool.</b></p><p>Prepared in December 2026. Every figure comes from a public source and should be validated with company data.</p></div>
+    <div><p><b>Independent analysis from public sources by Steve Vassallo. Not affiliated with or endorsed by PowerSchool.</b></p><p>Prepared in December 2026. Reported figures are sourced. Estimates and scenario assumptions are labeled.</p></div>
     <div><p>Steve Vassallo, New York<br><a href="mailto:steve.vassallo@foundationhousing.co">steve.vassallo@foundationhousing.co</a><br><a href="https://www.linkedin.com/in/steve-vassallo-1895247/">LinkedIn</a> &nbsp; <a href="Steve-Vassallo-Cover-Letter.pdf">Cover letter (PDF)</a> &nbsp; <a href="Steve-Vassallo-Resume.pdf">Resume (PDF)</a></p><p>Designed and built with Claude Code.</p></div>
   </div>
 </footer>
@@ -900,10 +904,11 @@ const DATA = {
   // thousands of students, fall; 2023 onward projected (NCES Digest table 203.10)
   enrollment: [
     [2010,49484],[2011,49522],[2012,49771],[2013,50045],[2014,50313],[2015,50438],[2016,50615],
-    [2017,50686],[2018,50694],[2019,50796],[2020,49375],[2021,49433],[2022,49618],
-    [2023,49012],[2024,48707],[2025,48228],[2026,47644],[2027,47370],[2028,47184],[2029,47028],[2030,46940],[2031,46890]
-  ],
-  enrollmentProjectedFrom: 2023,
+    [2017,50686],[2018,50694],[2019,50796],[2020,49375],[2021,49433],[2022,49618],[2023,49516],[2024,49387]
+  ], // actual, NCES Digest 2025 Table 203.10 (prepared March 2026)
+  enrollmentProjection: [
+    [2022,49618],[2023,49012],[2024,48707],[2025,48228],[2026,47644],[2027,47370],[2028,47184],[2029,47028],[2030,46940],[2031,46890]
+  ], // projected, NCES Digest 2023 Table 203.10 (prepared December 2023; last actual year fall 2022)
   revenuePerCustomer2023k: 41, // estimate: 697.7M / 17,000+
 
   ownership: [
@@ -947,7 +952,7 @@ const DATA = {
     { year: 2021, month: 2,  name: "Naviance and Intersect (from Hobsons)", area: "career", adds: "College and career readiness, and college recruitment.", src: [10, 7] },
     { year: 2021, month: 11, name: "Kickboard", area: "behavior", adds: "Behavior and social-emotional learning tools.", src: [7] },
     { year: 2022, month: 1,  name: "Kinvolved", area: "comms", adds: "Attendance outreach and school-to-home messaging.", src: [7] },
-    { year: 2023, month: 7,  name: "SchoolMessenger", area: "comms", adds: "Mass notification and school-to-home communications.", note: "Completed in the fall of 2023.", src: [8] },
+    { year: 2023, month: 7,  name: "SchoolMessenger", area: "comms", adds: "Mass notification and school-to-home communications.", note: "Announced in July 2023 and completed on October 2, 2023.", src: [8,13] },
     { year: 2024, month: 1,  name: "Allovue", area: "budget", adds: "Budgeting and financial planning for districts.", src: [9] }
   ],
 
@@ -973,9 +978,9 @@ const DATA = {
     NRR: { label: "Net revenue retention (NRR)", definition: "ARR today from customers who were customers 12 months ago, divided by their ARR 12 months ago.", fx: "NRR = (start + expansion − contraction − churn) ÷ start, same customers", grain: "Customer, trailing 12 months", owner: "Finance with Customer Success", source: "ARR snapshots", cadence: "Monthly", gov: "c", from: ["ARR","changes","expansion","crossSell","upsell","priceUp","contraction","churn"] },
     GRR: { label: "Gross revenue retention (GRR)", definition: "Like NRR, but expansion is excluded, so it can never exceed 100%.", fx: "GRR = (start − contraction − churn) ÷ start", grain: "Customer, trailing 12 months", owner: "Customer Success", source: "ARR snapshots", cadence: "Monthly", gov: "c", from: ["ARR","changes","contraction","churn"] },
     logoChurn: { label: "Logo churn rate", definition: "Customers with ARR 12 months ago and none today, divided by customers 12 months ago.", fx: "Logo churn = churned logos ÷ customers 12 months ago", grain: "Customer", owner: "Customer Success", source: "CRM and ARR snapshots", cadence: "Monthly", gov: "c", from: ["customers","churnedLogos"] },
-    pipelineCoverage: { label: "Pipeline coverage", definition: "Qualified pipeline due to close in a period, divided by the bookings target for that period.", fx: "Coverage = qualified pipeline ÷ bookings target", grain: "Opportunity, by quarter", owner: "Sales Operations", source: "CRM", cadence: "Weekly", gov: "r", from: ["changes","newArr","expansion","crossSell","upsell"] },
-    productAdoption: { label: "Product adoption", definition: "Share of licensed users or students active in a product during the period.", fx: "Adoption = active users or students ÷ licensed", grain: "Customer and product, monthly", owner: "Product", source: "Product usage telemetry", cadence: "Weekly", gov: "p", from: ["arrPerCustomer","students","products"] },
-    customerHealth: { label: "Customer health", definition: "A composite of adoption, support, renewal timing and engagement signals, used to prioritize outreach.", grain: "Customer, weekly", owner: "Customer Success with Analytics", source: "Derived", cadence: "Weekly", gov: "p", from: ["arrPerCustomer","students","products","changes","contraction","churn"] }
+    pipelineCoverage: { label: "Pipeline coverage", definition: "Qualified pipeline due to close in a period, divided by the bookings target for that period.", fx: "Coverage = qualified pipeline ÷ bookings target", grain: "Opportunity, by quarter", owner: "Sales Operations", source: "CRM", cadence: "Weekly", gov: "r", calc: "qualified pipeline and period bookings target", from: ["newArr","expansion"] },
+    productAdoption: { label: "Product adoption", definition: "Share of licensed users or students active in a product during the period.", fx: "Adoption = active users or students ÷ licensed", grain: "Customer and product, monthly", owner: "Product", source: "Product usage telemetry", cadence: "Weekly", gov: "p", calc: "active and licensed users or students, by product", from: ["students","products"] },
+    customerHealth: { label: "Customer health", definition: "A composite of adoption, support, renewal timing and engagement signals, used to prioritize outreach.", grain: "Customer, weekly", owner: "Customer Success with Analytics", source: "Derived", cadence: "Weekly", gov: "p", calc: "adoption, support, renewal timing and engagement signals", from: ["products","contraction","churn"] }
   }
 };
 
@@ -1001,9 +1006,9 @@ const easeOut=t=>1-Math.pow(1-t,3);
 const MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
 const WORDS=["zero","one","two","three","four","five","six","seven","eight","nine","ten","eleven","twelve","thirteen","fourteen","fifteen","sixteen","seventeen","eighteen","nineteen","twenty"];
 const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
-const SRC={1:"Job posting",2:"2021 registration statement",3:"Q4 and full-year 2022 results",4:"Q4 and full-year 2023 results",5:"Q2 2024 results",6:"Bain Capital transaction filing",7:"ListEdTech",8:"Business Wire, September 2023",9:"EdWeek Market Brief, January 2024",10:"EdSurge, February 2021",11:"NCES Digest, Table 203.10"};
+const SRC={1:"Job posting",2:"2021 registration statement",3:"Q4 and full-year 2022 results",4:"Q4 and full-year 2023 results",5:"Q2 2024 results",6:"Bain Capital transaction filing",7:"ListEdTech",8:"Business Wire, October 2023",9:"EdWeek Market Brief, January 2024",10:"EdSurge, February 2021",11:"NCES Digest 2025, Table 203.10",13:"2023 Form 10-K",14:"Q4 2023 earnings call",15:"NCES Digest 2023, Table 203.10 (projection)"};
 const srcLine=(ids,pre)=>`<span class="s">${pre?pre+" ":""}Source: ${ids.map(i=>"["+i+"] "+SRC[i]).join("; ")}</span>`;
-const cites=ids=>ids.map(i=>`<a class="cite" href="#src-${i}">${i}</a>`).join("");
+const cites=ids=>ids.map((i,k)=>`<a class="cite${k?" adj":""}" href="#src-${i}">${i}</a>`).join("");
 function tween(dur,fn,done){
   if(reduce){fn(1);if(done)done();return;}
   const t0=performance.now();
@@ -1197,6 +1202,7 @@ function applyFilter(){
   const areas=new Set(list.map(q=>q.area)).size;
   $("counter").innerHTML=`<span>Capability areas:<b>${areas}</b></span><span aria-hidden="true">·</span><span>Acquisitions:<b>${list.length}</b></span>`;
   drawCum();
+  if(selAcq&&filter.size&&!filter.has(selAcq.area)){const vis=dots.map(x=>x.q).filter(q=>filter.has(q.area)).sort((a,b)=>(a.origin?1:0)-(b.origin?1:0)||a.t-b.t);if(vis.length)selectAcq(vis[0]);}
 }
 function selectAcq(q){
   selAcq=q;
@@ -1207,7 +1213,7 @@ function selectAcq(q){
 function eraAt(t){const O=DATA.ownership;let e=O[0];O.forEach(o=>{if(t>=o.at)e=o;});return (e.label.startsWith("Public")?"public company":e.label)+" era";}
 function insight(){
   const n=ACQ.length, m=new Set(ACQ.map(q=>q.area)).size;
-  $("insightText").innerHTML=`${cap(WORDS[n]||String(n))} acquisitions across ${WORDS[m]||m} capability areas means many ways of counting a customer, a student and a dollar. A shared metric layer is what turns a suite into one picture.`;
+  $("insightText").innerHTML=`These ${WORDS[n]||String(n)} acquisitions across ${WORDS[m]||m} capability areas illustrate how differently products can count a customer, a student or a dollar. A shared metric layer is what turns a suite into one picture.`;
 }
 const tlwrap=$("tlwrap"), tlscroll=$("tlscroll");
 function scrollState(){
@@ -1416,14 +1422,14 @@ function drawBridge(){
   const host=$("chBridge"), W=widthOf(host), narrow=W<600;
   const H=narrow?310:350, L=narrow?44:56, R=narrow?6:150, T=30, B=narrow?50:56, pw=W-L-R, ph=H-T-B, base=T+ph;
   const lo=500, hi=720, y=v=>T+(1-(v-lo)/(hi-lo))*ph, slot=pw/4, bw=Math.min(118,slot*.62), cx=i=>L+slot*i+slot/2;
-  const svg=svgIn(host,`ARR bridge, estimate. ARR was $${BR.start} million at the end of 2022. Net expansion from existing customers added about $${BR.netExpansion} million. New customers and acquisitions added about $${BR.newAndAcquired} million. ARR was $${BR.end} million at the end of 2023.`);
+  const svg=svgIn(host,`Illustrative breakdown of the $${f1(BR.end-BR.start)} million ARR increase in 2023. ARR was $${BR.start} million at the end of 2022 and $${BR.end} million at the end of 2023, as reported. In this scenario, net expansion from existing customers accounts for about $${BR.netExpansion} million, leaving a remaining increase in this scenario of about $${BR.newAndAcquired} million.`);
   svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
   [500,550,600,650,700].forEach(v=>{el("line",{x1:L,x2:W-R,y1:y(v),y2:y(v),stroke:v===500?C.ink:C.faint,"stroke-width":v===500?1.2:1},svg);el("text",{x:L-8,y:y(v)+4.5,"text-anchor":"end","font-size":narrow?11.5:13,fill:C.muted},svg,"$"+v+(narrow?"":"M"));});
   const m1=BR.start+BR.netExpansion;
   const S=[
     {k:["End of 2022"],ks:["End 2022"],a:lo,b:BR.start,c:C.navy,v:"$"+f1(BR.start)+"M",tot:1,tip:`<span class="t">ARR, end of 2022</span><b>$${f1(BR.start)}M</b>, as reported${srcLine([3])}`},
-    {k:["Net expansion from","existing customers"],ks:["Net","expansion"],a:BR.start,b:m1,c:C.teal,v:"+$"+f1(BR.netExpansion)+"M",tip:`<span class="t">Net expansion from existing customers</span><b>≈ +$${f1(BR.netExpansion)}M</b> (estimate)<br>$${f1(BR.start)}M × (106.7% ${MINUS} 100%), using the Q4 2023 net revenue retention rate${srcLine([3,4])}`},
-    {k:["New customers","and acquisitions"],ks:["New and","acquired"],a:m1,b:BR.end,c:C.cyan,v:"+$"+f1(BR.newAndAcquired)+"M",tip:`<span class="t">New customers and acquisitions</span><b>≈ +$${f1(BR.newAndAcquired)}M</b> (estimate): the rest of the $${f1(BR.end-BR.start)}M increase. The split is not disclosed; SchoolMessenger joined in the fall of 2023.${srcLine([4,8])}`},
+    {k:["Net expansion from","existing customers"],ks:["Net","expansion"],a:BR.start,b:m1,c:C.teal,v:"+$"+f1(BR.netExpansion)+"M",tip:`<span class="t">Net expansion from existing customers</span><b>≈ +$${f1(BR.netExpansion)}M</b> in this scenario<br>$${f1(BR.start)}M × (106.7% ${MINUS} 100%), using the Q4 2023 net revenue retention rate${srcLine([3,4])}`},
+    {k:["Remaining increase","in this scenario"],ks:["Remaining","increase"],a:m1,b:BR.end,c:C.cyan,v:"+$"+f1(BR.newAndAcquired)+"M",tip:`<span class="t">Remaining increase in this scenario</span><b>≈ +$${f1(BR.newAndAcquired)}M</b>: the rest of the $${f1(BR.end-BR.start)}M increase after modeled net expansion. Management cited SchoolMessenger, new customers, cross-selling, upselling and contracted price increases; the split is not disclosed.${srcLine([4,14])}`},
     {k:["End of 2023"],ks:["End 2023"],a:lo,b:BR.end,c:C.navy,v:"$"+f1(BR.end)+"M",tot:1,tip:`<span class="t">ARR, end of 2023</span><b>$${f1(BR.end)}M</b>, up 18%, as reported${srcLine([4])}`}
   ];
   S.forEach((s,i)=>{
@@ -1444,9 +1450,9 @@ function drawBridge(){
   }
   /* share of the increase */
   const inc=BR.end-BR.start, s1=BR.netExpansion/inc, s2=BR.newAndAcquired/inc;
-  $("share").innerHTML=`<p class="sh-h">Share of the 2023 increase <span class="tag">Estimate</span></p>
-    <div class="bar" role="img" aria-label="Share of the 2023 ARR increase, estimate: about ${Math.round(s1*100)} percent from existing customers and about ${Math.round(s2*100)} percent from new customers and acquisitions."><span style="width:${(s1*100).toFixed(1)}%;background:${C.teal}">≈${Math.round(s1*100)}%</span><span style="width:${(s2*100).toFixed(1)}%;background:${C.cyan};color:${C.deep}">≈${Math.round(s2*100)}%</span></div>
-    <div class="keys"><span><i style="--c:${C.teal}"></i>Existing customers, through net expansion</span><span><i style="--c:${C.cyan}"></i>New customers and acquisitions</span></div>`;
+  $("share").innerHTML=`<p class="sh-h">Share of the 2023 increase, in this scenario <span class="tag">Estimate</span></p>
+    <div class="bar" role="img" aria-label="Share of the 2023 ARR increase in this illustrative scenario: about ${Math.round(s1*100)} percent net expansion from existing customers and about ${Math.round(s2*100)} percent remaining increase."><span style="width:${(s1*100).toFixed(1)}%;background:${C.teal}">≈${Math.round(s1*100)}%</span><span style="width:${(s2*100).toFixed(1)}%;background:${C.cyan};color:${C.deep}">≈${Math.round(s2*100)}%</span></div>
+    <div class="keys"><span><i style="--c:${C.teal}"></i>Existing customers, through net expansion</span><span><i style="--c:${C.cyan}"></i>Remaining increase in this scenario</span></div>`;
 }
 
 /* ---------- sensitivity model ---------- */
@@ -1520,22 +1526,22 @@ function updateHeat(m,r){
   const x=gx(m.grr), y=gy(m.nw);
   el("circle",{cx:x,cy:y,r:12,fill:"none",stroke:"#fff","stroke-width":5},over);
   el("circle",{cx:x,cy:y,r:12,fill:"none",stroke:C.pink,"stroke-width":2.5},over);
-  heat.svg.setAttribute("aria-label",`Heat map of next-year ARR growth across gross revenue retention from 90 to 99 percent and new customer ARR from 0 to 15 percent, at ${pv(m.exp)} expansion. At your settings, growth is ${pct1(r.growth)}.`);
+  heat.svg.setAttribute("aria-label",`Heat map of modeled 2024 ARR growth across gross revenue retention from 90 to 99 percent and new customer ARR from 0 to 15 percent, at ${pv(m.exp)} expansion. At your settings, growth is ${pct1(r.growth)}.`);
 }
 function drawWf(r){
   const host=$("chWf"), W=widthOf(host), narrow=W<640;
   const labW=narrow?0:290, rowH=narrow?56:44, bh=narrow?20:24, T=6, rows=5, H=T+rows*rowH+28, valW=74;
   const lo=600, hi=940, x=v=>labW+(v-lo)/(hi-lo)*(W-labW-valW);
-  const svg=svgIn(host,`From $${f1(r.start)} million ARR: minus $${f1(r.lost)} million lost to churn and contraction, plus $${f1(r.expd)} million expansion, plus $${f1(r.newd)} million new customer ARR, equals $${f1(r.next)} million next year.`);
+  const svg=svgIn(host,`From $${f1(r.start)} million ARR: minus $${f1(r.lost)} million lost to churn and contraction, plus $${f1(r.expd)} million expansion ARR, plus $${f1(r.newd)} million new customer ARR, equals $${f1(r.next)} million at a modeled year-end 2024.`);
   svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
   [600,700,800,900].forEach(v=>{el("line",{x1:x(v),x2:x(v),y1:T,y2:T+rows*rowH,stroke:C.faint},svg);el("text",{x:x(v),y:H-8,"text-anchor":"middle","font-size":12,fill:C.muted},svg,"$"+v+"M");});
   const a1=r.start-r.lost, a2=a1+r.expd;
   const R=[
     {k:"ARR at the end of 2023",a:lo,b:r.start,c:C.navy,v:"$"+f1(r.start)+"M",tot:1},
     {k:"Lost to churn and contraction",a:a1,b:r.start,c:C.pink,v:MINUS+"$"+f1(r.lost)+"M"},
-    {k:"Expansion from retained customers",a:a1,b:a2,c:C.teal,v:"+$"+f1(r.expd)+"M"},
+    {k:"Expansion ARR",a:a1,b:a2,c:C.teal,v:"+$"+f1(r.expd)+"M"},
     {k:"New customer ARR",a:a2,b:r.next,c:C.cyan,v:"+$"+f1(r.newd)+"M"},
-    {k:"Next-year ARR",a:lo,b:r.next,c:C.accent,v:"$"+f1(r.next)+"M",tot:1}
+    {k:"Modeled year-end 2024 ARR",a:lo,b:r.next,c:C.accent,v:"$"+f1(r.next)+"M",tot:1}
   ];
   const conn=[r.start,a1,a2,r.next];
   R.forEach((row,i)=>{
@@ -1551,8 +1557,11 @@ function drawWf(r){
 /* =====================================================================
    4. The market: public school enrollment, actual and projected
    ===================================================================== */
-const EN=DATA.enrollment.map(([y,v])=>({y,v,p:y>=DATA.enrollmentProjectedFrom}));
-const PEAK=EN.find(d=>d.y===2019), LAST=EN[EN.length-1];
+const PROJ=DATA.enrollmentProjection.map(([y,v])=>({y,v})), PV=Object.fromEntries(DATA.enrollmentProjection);
+const LASTACT=DATA.enrollment[DATA.enrollment.length-1][0];
+const EN=DATA.enrollment.map(([y,v])=>({y,v,p:false,pv:PV[y]!==undefined&&y>2022?PV[y]:null})).concat(PROJ.filter(d=>d.y>LASTACT).map(d=>({y:d.y,v:d.v,p:true,pv:null})));
+const PEAK=EN.find(d=>d.y===2019), LAST=EN[EN.length-1], NOW=EN.find(d=>d.y===LASTACT);
+const enrTip=d=>`<span class="t">Fall ${d.y}${d.p?" (projected)":""}</span><b>${mil(d.v)}</b> students<br>${d.y===2019?"The peak year":`${pctS((d.v-PEAK.v)/PEAK.v)} vs the 2019 peak`}${d.pv?`<br>The December 2023 projection for this year was ${mil(d.pv)}`:""}${srcLine(d.p?[15]:d.pv?[11,15]:[11])}`;
 let enrIdx=EN.indexOf(PEAK), ENR=null;
 const mil=v=>(v/1000).toFixed(2)+"M";
 function enrText(d){const ch=d.v-PEAK.v;return `Fall ${d.y}${d.p?" (projected)":""}: ${mil(d.v)} students${d.y===2019?", the peak":`, ${ch<0?MINUS:"+"}${(Math.abs(ch)/1000).toFixed(2)}M (${pctS(ch/PEAK.v)}) vs 2019`}`;}
@@ -1565,17 +1574,23 @@ function drawEnroll(){
   const defs=el("defs",{},svg), lg=el("linearGradient",{id:"enrg",x1:0,y1:0,x2:0,y2:1},defs);
   el("stop",{offset:"0","stop-color":C.navy,"stop-opacity":".16"},lg); el("stop",{offset:"1","stop-color":C.navy,"stop-opacity":"0"},lg);
   /* projected region */
-  const px=X(2022.5);
+  const px=X(LASTACT+0.5);
   el("rect",{x:px,y:T-6,width:W-R-px,height:ph+6,fill:C.wash},svg);
-  el("text",{x:px+8,y:T+10,"font-size":12.5,"font-weight":600,fill:C.accent},svg,"Projected (NCES)");
+  el("text",{x:px+8,y:T+10,"font-size":12.5,"font-weight":600,fill:C.accent},svg,narrow?"Projected":"Projected (NCES, 2023)");
   for(let v=46000;v<=51000;v+=1000){el("line",{x1:L,x2:W-R,y1:Y(v),y2:Y(v),stroke:v===46000?C.ink:"rgba(14,30,44,.08)","stroke-width":v===46000?1.2:1},svg);el("text",{x:L-8,y:Y(v)+4.5,"text-anchor":"end","font-size":narrow?11.5:13,fill:C.muted},svg,(v/1000)+"M");}
   [2010,2013,2016,2019,2022,2025,2028,2031].forEach(y=>{if(narrow&&[2013,2025].includes(y))return;el("text",{x:X(y),y:H-10,"text-anchor":"middle","font-size":narrow?11.5:13,fill:C.muted},svg,String(y));});
-  const act=EN.filter(d=>!d.p), pro=EN.filter(d=>d.p||d.y===2022);
+  const act=EN.filter(d=>!d.p);
   const path=a=>a.map((d,i)=>(i?"L":"M")+X(d.y).toFixed(1)+" "+Y(d.v).toFixed(1)).join("");
-  el("path",{d:path(act)+`L${X(2022)} ${Y(yl)}L${X(2010)} ${Y(yl)}Z`,fill:"url(#enrg)"},svg);
+  el("path",{d:path(act)+`L${X(LASTACT)} ${Y(yl)}L${X(2010)} ${Y(yl)}Z`,fill:"url(#enrg)"},svg);
+  /* the December 2023 projection, drawn in full so the gap to the later actuals shows */
+  el("path",{d:path(PROJ.filter(d=>d.y<=LASTACT)),fill:"none",stroke:C.muted,"stroke-width":2,"stroke-dasharray":"5 5","stroke-linejoin":"round"},svg);
+  el("path",{d:path(PROJ.filter(d=>d.y>=LASTACT)),fill:"none",stroke:C.navy,"stroke-width":3,"stroke-dasharray":"7 6","stroke-linejoin":"round"},svg);
+  PROJ.filter(d=>d.y>2022&&d.y<=LASTACT).forEach(d=>el("circle",{cx:X(d.y),cy:Y(d.v),r:3,fill:"#fff",stroke:C.muted,"stroke-width":1.6},svg));
   el("path",{d:path(act),fill:"none",stroke:C.navy,"stroke-width":3,"stroke-linejoin":"round"},svg);
-  el("path",{d:path(pro),fill:"none",stroke:C.navy,"stroke-width":3,"stroke-dasharray":"7 6","stroke-linejoin":"round"},svg);
-  EN.forEach(d=>el("circle",{cx:X(d.y),cy:Y(d.v),r:d===PEAK||d===LAST?5.5:3,fill:d.p?"#fff":C.navy,stroke:C.navy,"stroke-width":d.p?2:0},svg));
+  EN.forEach(d=>el("circle",{cx:X(d.y),cy:Y(d.v),r:d===PEAK||d===LAST||d===NOW?5.5:3,fill:d.p?"#fff":C.navy,stroke:C.navy,"stroke-width":d.p?2:0},svg));
+  /* latest actual */
+  el("text",{x:narrow?X(LASTACT)+11:X(LASTACT),y:narrow?Y(NOW.v)+5:Y(NOW.v)-13,"text-anchor":narrow?"start":"middle","font-size":narrow?12.5:14,"font-weight":600,fill:C.ink,"paint-order":"stroke",stroke:"#fff","stroke-width":4},svg,(narrow?"":"Fall ")+LASTACT+": "+(NOW.v/1000).toFixed(1)+"M");
+  if(!narrow){const g=PROJ.find(d=>d.y===LASTACT);el("text",{x:X(LASTACT)-8,y:Y(g.v)+20,"text-anchor":"end","font-size":12.5,"font-style":"italic",fill:C.muted,"paint-order":"stroke",stroke:"#fff","stroke-width":4},svg,"2023 projection for "+LASTACT+": "+(g.v/1000).toFixed(1)+"M");}
   /* annotations: the 2019 peak, the 2031 projection and the gap */
   el("line",{x1:X(2019),x2:X(2031),y1:Y(PEAK.v),y2:Y(PEAK.v),stroke:C.muted,"stroke-width":1.2,"stroke-dasharray":"2 4"},svg);
   el("text",{x:X(2019),y:Y(PEAK.v)-13,"text-anchor":"middle","font-size":narrow?12.5:14,"font-weight":600,fill:C.ink,"paint-order":"stroke",stroke:"#fff","stroke-width":4},svg,"2019 peak: "+(PEAK.v/1000).toFixed(1)+"M");
@@ -1595,7 +1610,7 @@ function drawEnroll(){
   const show=(i,fromKey)=>{enrIdx=i;const d=EN[i];cl.setAttribute("x1",X(d.y));cl.setAttribute("x2",X(d.y));cc.setAttribute("cx",X(d.y));cc.setAttribute("cy",Y(d.v));cross.setAttribute("opacity",1);
     hostEl.setAttribute("aria-valuenow",d.y);hostEl.setAttribute("aria-valuetext",enrText(d));
     const sr=svg.getBoundingClientRect(), sc=sr.width/W, px=sr.left+X(d.y)*sc, py=sr.top+Y(d.v)*sc;
-    showTip(`<span class="t">Fall ${d.y}${d.p?" (projected)":""}</span><b>${mil(d.v)}</b> students<br>${d.y===2019?"The peak year":`${pctS((d.v-PEAK.v)/PEAK.v)} vs the 2019 peak`}${srcLine([11])}`,{left:px-1,width:2,top:py-8,bottom:py+8},hostEl);};
+    showTip(enrTip(d),{left:px-1,width:2,top:py-8,bottom:py+8},hostEl);};
   const nearest=cx=>{const sr=svg.getBoundingClientRect(),xv=(cx-sr.left)/(sr.width/W);let best=0,bd=1e9;EN.forEach((d,i)=>{const dd=Math.abs(X(d.y)-xv);if(dd<bd){bd=dd;best=i;}});return best;};
   svg.addEventListener("pointermove",e=>show(nearest(e.clientX)));
   svg.addEventListener("pointerdown",e=>show(nearest(e.clientX)));
@@ -1610,7 +1625,7 @@ function drawEnroll(){
   function showAt(i){enrIdx=i;const d=EN[i],{X,Y,cl,cc,cross,svg,W}=ENR;cl.setAttribute("x1",X(d.y));cl.setAttribute("x2",X(d.y));cc.setAttribute("cx",X(d.y));cc.setAttribute("cy",Y(d.v));cross.setAttribute("opacity",1);
     host.setAttribute("aria-valuenow",d.y);host.setAttribute("aria-valuetext",enrText(d));
     const sr=svg.getBoundingClientRect(),sc=sr.width/W,px=sr.left+X(d.y)*sc,py=sr.top+Y(d.v)*sc;
-    showTip(`<span class="t">Fall ${d.y}${d.p?" (projected)":""}</span><b>${mil(d.v)}</b> students<br>${d.y===2019?"The peak year":`${pctS((d.v-PEAK.v)/PEAK.v)} vs the 2019 peak`}${srcLine([11])}`,{left:px-1,width:2,top:py-8,bottom:py+8},host);}
+    showTip(enrTip(d),{left:px-1,width:2,top:py-8,bottom:py+8},host);}
   host.addEventListener("keydown",e=>{
     const k=e.key; let i=enrIdx;
     if(k==="ArrowRight"||k==="ArrowUp")i++; else if(k==="ArrowLeft"||k==="ArrowDown")i--; else if(k==="Home")i=0; else if(k==="End")i=EN.length-1; else return;
@@ -1644,11 +1659,11 @@ function litSet(){
 }
 function cardHTML(){
   const id=tsel.id, d=M[id], derived=tsel.type==="derived", g=GOVN[d.gov];
-  const kind=derived?"Built from the tree":(id==="ARR"?"The root measure":"Part of "+M[PARENT[id]].label);
+  const kind=derived?(d.calc?"Related to the tree":"Built from the tree"):(id==="ARR"?"The root measure":"Part of "+M[PARENT[id]].label);
   return `<p class="kind">${kind}${govOn?` <span class="gov"><i class="gb ${g[1]}" aria-hidden="true">${g[2]}</i>${g[0]} (illustrative)</span>`:""}</p>
     <h4>${d.label}</h4><p class="def">${d.definition}</p>${d.fx?`<p class="fx">${d.fx}</p>`:""}
     <dl><dt>Grain</dt><dd>${d.grain}</dd><dt>Owner</dt><dd>${d.owner} <small>(illustrative)</small></dd><dt>Source system</dt><dd>${d.source} <small>(illustrative)</small></dd><dt>Refresh</dt><dd>${d.cadence}</dd></dl>
-    ${derived?`<p class="uses">Built from: ${d.from.map(x=>M[x].label).join(", ")}.</p>`:""}`;
+    ${derived?(d.calc?`<p class="uses">Calculated from: ${d.calc}.</p><p class="uses">Related ARR drivers: ${d.from.map(x=>x==="newArr"?"New customer ARR":M[x].label).join(", ")}.</p>`:`<p class="uses">Built from: ${d.from.map(x=>M[x].label).join(", ")}.</p>`):""}`;
 }
 let treeEls={};
 function layoutTree(){
@@ -1733,7 +1748,7 @@ $("govBtn").addEventListener("click",()=>{govOn=!govOn;$("govBtn").setAttribute(
 const JOBS=[
   {org:"Foundation Housing",role:"Chief Data Officer",from:2018,to:null,now:true,d:"Led the build of a Google Cloud data platform with a medallion (bronze, silver, gold) architecture in BigQuery, with automated pipelines from accounting, payments, card transactions, utilities and leasing data; built the financial and scenario models behind the company’s growth."},
   {org:"Syracuse University",role:"Assistant Vice President, Institutional Research",from:2019,to:2023,d:"Led the central analytics office; forecast the enrollment behind tuition revenue for the Chancellor and Board of Trustees; led the university-wide move onto Tableau after ten years of failed attempts."},
-  {org:"University of Colorado Boulder",role:"Assistant Vice Chancellor, Office of Data Analytics",from:2015,to:2019,d:"In the division of the Vice Chancellor for Business, Finance and Infrastructure: led the teams that built a cloud data lake on MongoDB and implemented Tableau; served on Tableau’s first Customer Advisory Board; predictive models for admissions and enrollment."},
+  {org:"University of Colorado Boulder",role:"Assistant Vice Chancellor, Office of Data Analytics",from:2015,to:2019,d:"In the division of the Vice Chancellor for Business, Finance and Infrastructure: led the teams that built a cloud data lake on MongoDB and implemented Tableau; served on Tableau’s first Customer Advisory Board; supported admissions and enrollment planning with predictive models."},
   {org:"New York University",role:"Founding Director, Decision Support Group",from:2012,to:2015,d:"Reporting to the Vice President for Budget and Financial Planning: executive dashboards and predictive models on revenue, expense and student retention for more than 2,000 users; led the effort to rebuild the financial statements in Oracle Business Intelligence."},
   {org:"Earlier",role:"Budget and financial analysis",from:2005,to:2012,d:"Columbia University Medical Center and NYU Stern (budget and financial analysis); Ernst & Young."}
 ];
@@ -1763,8 +1778,8 @@ function tables(){
     DATA.arr.map(d=>`<tr><td>ARR at year end</td><td>${d.label}</td><td class="v">$${f1(d.value)}M</td><td class="v">+${Math.round(d.growth*100)}%</td><td>${cites([d.src])}</td></tr>`).join("")+
     DATA.nrr.map(d=>`<tr><td>Net revenue retention</td><td>${d.label}</td><td class="v">${pct1(d.value)}</td><td class="v"></td><td>${cites([d.src])}</td></tr>`).join("")+
     DATA.adjEbitdaMargin.map(d=>`<tr><td>Adjusted EBITDA margin</td><td>${d.period}</td><td class="v">${pct1(d.value)}</td><td class="v"></td><td>${cites([d.src])}</td></tr>`).join("")+"</tbody>";
-  $("tEnr").innerHTML=`<thead><tr><th scope="col">Fall</th><th class="v" scope="col">Students (thousands)</th><th class="v" scope="col">Change vs 2019</th><th scope="col">Status</th></tr></thead><tbody>`+
-    EN.map(d=>`<tr><td>${d.y}</td><td class="v">${d.v.toLocaleString("en-US")}</td><td class="v">${d.y===2019?"Peak":pctS((d.v-PEAK.v)/PEAK.v)}</td><td>${d.p?"Projected":"Actual"}</td></tr>`).join("")+"</tbody>";
+  $("tEnr").innerHTML=`<thead><tr><th scope="col">Fall</th><th class="v" scope="col">Actual (thousands)</th><th class="v" scope="col">December 2023 projection (thousands)</th><th class="v" scope="col">Change vs 2019</th></tr></thead><tbody>`+
+    EN.map(d=>{const pv=d.p?d.v:d.pv;return `<tr><td>${d.y}</td><td class="v">${d.p?"":d.v.toLocaleString("en-US")}</td><td class="v">${pv?pv.toLocaleString("en-US"):""}</td><td class="v">${d.y===2019?"Peak":pctS((d.v-PEAK.v)/PEAK.v)+(d.p?" (projected)":"")}</td></tr>`;}).join("")+"</tbody>";
 }
 
 /* =====================================================================
