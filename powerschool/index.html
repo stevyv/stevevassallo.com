@@ -1,0 +1,1875 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PowerSchool, by the Numbers: An Independent Data Story | Steve Vassallo</title>
+<meta name="description" content="An independent, interactive data story about PowerSchool built from public filings and data, and how Steve Vassallo would lead its analytics function.">
+<meta name="theme-color" content="#002B52">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PowerSchool, by the Numbers: An Independent Data Story">
+<meta property="og:description" content="An independent, interactive data story about PowerSchool built from public filings and data, and how Steve Vassallo would lead its analytics function.">
+<meta property="og:url" content="https://sjvassallo.com/powerschool/">
+<meta property="og:image" content="https://sjvassallo.com/powerschool/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23002B52'/%3E%3Crect x='13' y='34' width='8' height='17' rx='2' fill='%23fff'/%3E%3Crect x='24' y='25' width='8' height='9' rx='2' fill='%2300B6EF'/%3E%3Crect x='35' y='16' width='8' height='9' rx='2' fill='%2300B6EF'/%3E%3Crect x='46' y='16' width='8' height='35' rx='2' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=Inter+Tight:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  an analytics leader thinking in the open; curious, precise and generous toward the company
+   IDEA   Define. Measure. Decide.: a short, interactive data story from public filings, then how the function would run
+   COLOUR white ground, deep navy #002B52 opening, navy #00427C marks, #006FB8 links, #00B6EF on navy; one hue per capability area
+   TYPE   Inter Tight (display) + Newsreader (reading) + IBM Plex Sans (interface, figures)
+   LAYOUT one reading column for the argument; full width for charts; rail on laptops, contents panel on phones */
+:root{
+  color-scheme:light;
+  --paper:#FFFFFF; --panel:#F3F7FA; --wash:#E4F5FC; --ink:#0E1E2C; --body:#25384A; --muted:#4E6172; --rule:#D3DDE4; --faint:#E7EEF2;
+  --deep:#002B52; --navy:#00427C; --glow:#00427C; --ondark:#E2EEF7; --ondark2:#A9C3D8;
+  --accent:#006FB8; --accent-on-dark:#00B6EF; --tint:#D2ECF9; --loss:#DE4278; --gain:#00AE91;
+  --serif:'Newsreader',Georgia,serif; --display:'Inter Tight','Helvetica Neue',Arial,sans-serif; --sans:'IBM Plex Sans',system-ui,sans-serif;
+  --gut:clamp(18px,4vw,56px); --ease:cubic-bezier(.22,.8,.24,1); --col:48rem;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 21px/1.62 var(--serif);font-optical-sizing:auto;text-rendering:optimizeLegibility}
+::selection{background:var(--tint);color:var(--ink)}
+a{color:var(--ink);text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{color:var(--accent)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:3px}
+[tabindex="-1"]:focus{outline:none}
+.open :focus-visible,.toc :focus-visible,.foot :focus-visible,.chap-head :focus-visible,.top.dark :focus-visible,.insight :focus-visible{outline-color:var(--accent-on-dark)}
+h1,h2,h3,h4,h5{margin:0;font-weight:600}
+p{margin:0 0 16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:16px;top:-80px;z-index:100;background:var(--paper);color:var(--ink);font:600 16px/1 var(--sans);padding:14px 18px;border-radius:10px;box-shadow:0 8px 24px rgba(0,43,82,.3);transition:top .2s}
+.skip:focus{top:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+.cite{font:600 .62em/1 var(--sans);vertical-align:super;margin-left:2px;text-decoration:none;color:var(--accent);white-space:nowrap}
+.cite:hover{text-decoration:underline}
+.cite + .cite::before{content:",\00a0";color:var(--muted)}
+.open .cite,.chap-head .cite,.insight .cite{color:var(--accent-on-dark)}
+.tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:6px;font:600 12.5px/1 var(--sans);letter-spacing:.02em;background:var(--wash);color:var(--navy);white-space:nowrap;vertical-align:2px}
+.tag.as{background:#FFF4D1;color:#6A4D00}
+
+/* ---------- header ---------- */
+#veil{position:fixed;inset:0;z-index:35;background:var(--paper);opacity:0;pointer-events:none;transition:opacity .2s ease}
+#veil.on{opacity:1}
+.top{position:fixed;inset:0 0 auto 0;z-index:40;height:64px;display:flex;align-items:center;gap:20px;padding:0 var(--gut);background:rgba(255,255,255,.93);backdrop-filter:saturate(1.5) blur(14px);-webkit-backdrop-filter:saturate(1.5) blur(14px);border-bottom:1px solid var(--rule);transition:background .5s ease,border-color .5s ease}
+.top.dark{background:rgba(0,43,82,0);border-bottom-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+.top.dark.lift{background:rgba(0,43,82,.9);border-bottom-color:rgba(255,255,255,.12);backdrop-filter:saturate(1.2) blur(14px);-webkit-backdrop-filter:saturate(1.2) blur(14px)}
+.brand{font:600 18px/1 var(--display);letter-spacing:-.02em;color:var(--ink);text-decoration:none;white-space:nowrap;transition:color .5s}
+.top.dark .brand{color:#fff}
+.here{flex:1;overflow:hidden;height:24px;font:500 16px/24px var(--sans);color:var(--ink);text-align:center;position:relative}
+.here span{position:absolute;inset:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:opacity .45s ease,transform .55s var(--ease)}
+.here span.out{opacity:0;transform:translateY(-60%)}
+.here span.pre{opacity:0;transform:translateY(60%)}
+.top.dark .here{visibility:hidden}
+.acts{display:flex;align-items:center;gap:8px;margin-left:auto}
+.btn{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:500 16px/1 var(--sans);text-decoration:none;cursor:pointer;transition:border-color .25s,background .25s,color .25s}
+.btn:hover{border-color:var(--ink);color:var(--ink)}
+.top.dark .btn{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.3);color:#fff}
+.top.dark .btn:hover{border-color:#fff}
+.lnk{display:inline-flex;align-items:center;height:44px;padding:0 12px;font:500 16px/1 var(--sans);color:var(--ink);text-decoration:none;border-radius:999px;transition:color .25s}
+.lnk:hover{text-decoration:underline;text-underline-offset:4px}
+.top.dark .lnk{color:rgba(255,255,255,.88)}
+@media (max-width:1000px){.lnk{display:none}}
+.ring{width:18px;height:18px;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:2.5}
+.ring .bg{stroke:currentColor;opacity:.25}
+.ring .fg{stroke:var(--accent);stroke-linecap:round}
+.top.dark .ring .fg{stroke:var(--accent-on-dark)}
+#prog{position:fixed;left:0;top:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--accent);z-index:41;pointer-events:none}
+.top.dark + #prog{background:var(--accent-on-dark)}
+
+/* ---------- opening: Define. Measure. Decide. ---------- */
+.open{position:relative;overflow:hidden;background:radial-gradient(80% 90% at 92% 0%,var(--glow) 0%,rgba(0,66,124,0) 64%),radial-gradient(60% 60% at 0% 100%,rgba(0,182,239,.10) 0%,rgba(0,182,239,0) 70%),var(--deep);color:#fff;padding:112px var(--gut) 48px;min-height:min(100svh,980px);display:flex;flex-direction:column}
+.motif{position:absolute;right:-2%;bottom:0;width:min(78vw,1100px);height:auto;opacity:.075;pointer-events:none}
+.open-in{position:relative;max-width:1320px;width:100%;margin:0 auto;flex:1;display:flex;flex-direction:column;justify-content:center}
+.open-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:40px clamp(40px,5vw,88px);align-items:center}
+.kick{display:flex;align-items:center;gap:12px;font:500 19px/1.3 var(--sans);letter-spacing:.01em;color:var(--accent-on-dark);margin:0 0 clamp(18px,3vh,30px)}
+.kick::before{content:"";width:28px;height:3px;border-radius:2px;background:var(--accent-on-dark)}
+.hero{font:600 clamp(3.6rem,7.6vw,7.4rem)/.94 var(--display);letter-spacing:-.05em;margin:0}
+.hero span{display:block}
+.hero i{font-style:normal;color:var(--accent-on-dark)}
+.stand{font:400 clamp(21px,1.8vw,25px)/1.5 var(--serif);color:var(--ondark);max-width:36ch;margin:clamp(22px,3.5vh,34px) 0 0}
+.hfigs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.hf{position:relative;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:20px 20px 14px;display:flex;flex-direction:column;container-type:inline-size}
+.hf b{display:block;font:600 clamp(2.3rem,3.6vw,3.3rem)/1 var(--display);font-size:clamp(1.7rem,21cqi,3.3rem);letter-spacing:-.045em;font-variant-numeric:tabular-nums;color:#fff;white-space:nowrap}
+.hf .lab{display:block;font:400 16.5px/1.4 var(--sans);color:var(--ondark2);margin-top:10px;min-height:2.8em}
+.hf svg{display:block;width:100%;height:46px;margin-top:10px;overflow:visible}
+.hf .sp-ax{display:flex;justify-content:space-between;gap:8px;font:500 12.5px/1.2 var(--sans);color:var(--ondark2);margin-top:6px;font-variant-numeric:tabular-nums}
+.hf .sp-ax i{display:block;font-style:normal;font-size:11.5px;color:var(--accent-on-dark);margin-bottom:2px}
+.hf .sp-ax span:last-child{text-align:right}
+.open-foot{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin-top:clamp(30px,5vh,56px);padding-top:clamp(20px,3vh,28px);border-top:1px solid rgba(255,255,255,.16)}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.cta a{display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 24px;border-radius:999px;font:600 17px/1 var(--sans);text-decoration:none;border:1px solid rgba(255,255,255,.35);color:#fff;transition:background .25s,border-color .25s,color .25s}
+.cta a:hover{border-color:#fff}
+.cta a.pri{background:var(--accent-on-dark);border-color:var(--accent-on-dark);color:var(--deep)}
+.cta a.pri:hover{background:#fff;border-color:#fff}
+.cta a i{font-style:normal;transition:transform .3s var(--ease)}
+.cta a:hover i{transform:translateY(3px)}
+.indep{font:400 16.5px/1.55 var(--sans);color:var(--ondark2);margin:0;flex:1 1 320px;max-width:62ch}
+
+/* ---------- shell and rail ---------- */
+.shell{max-width:1360px;margin:0 auto;padding:0 var(--gut)}
+.rail{display:none}
+@media (min-width:1180px){
+  .shell{display:grid;grid-template-columns:184px minmax(0,1fr);gap:64px}
+  .rail{display:block}
+  .here{visibility:hidden}
+}
+.rail nav{position:sticky;top:100px;padding:56px 0 40px;font:400 16.5px/1.35 var(--sans);max-height:calc(100vh - 110px);overflow:auto;scrollbar-width:none}
+.rail ol{list-style:none;margin:0;padding:0}
+.rail a{display:flex;align-items:baseline;padding:8px 0 8px 14px;border-left:2px solid var(--faint);color:var(--muted);text-decoration:none;transition:color .35s,border-color .35s}
+.rail a b{flex:none;width:22px;font-weight:600;color:var(--ink)}
+.rail a:hover{color:var(--ink)}
+.rail a.on{color:var(--accent);border-left-color:var(--accent);font-weight:500}
+.rail a.on b{color:var(--accent)}
+.rail a:focus-visible{outline-offset:-3px}
+
+/* ---------- sections ---------- */
+main{padding-bottom:40px}
+.sec{padding:clamp(72px,8vw,112px) 0 0}
+.col{max-width:var(--col)}
+.eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0 0 18px;font:600 17px/1 var(--sans);color:var(--accent)}
+.eyebrow b{display:inline-grid;place-items:center;height:32px;min-width:32px;padding:0 11px;border-radius:999px;background:var(--deep);color:#fff;font-weight:600}
+h2{font:600 clamp(2.3rem,4.2vw,3.5rem)/1.05 var(--display);letter-spacing:-.035em;max-width:22ch;margin:0 0 24px}
+h3{font:600 clamp(1.55rem,2.3vw,2rem)/1.15 var(--display);letter-spacing:-.025em;margin:clamp(52px,6vw,80px) 0 18px;max-width:34ch}
+h4{font:600 1.3rem/1.25 var(--display);letter-spacing:-.018em}
+.lead{font:400 clamp(1.5rem,2.15vw,1.85rem)/1.42 var(--serif);color:var(--ink);margin:0 0 22px}
+.col p{color:var(--body)}
+.note{font:400 19px/1.55 var(--sans);color:var(--muted)}
+.src{font:400 17px/1.5 var(--sans);color:var(--muted);margin:12px 0 0}
+.closing{margin-top:32px;max-width:var(--col);font:500 clamp(1.3rem,1.9vw,1.55rem)/1.5 var(--serif);color:var(--ink);padding:4px 0 4px 22px;border-left:3px solid var(--accent)}
+.chap-head{margin-top:clamp(72px,9vw,120px);background:var(--deep);color:#fff;border-radius:24px;padding:clamp(28px,4vw,52px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px 48px;align-items:end;position:relative;overflow:hidden}
+.chap-head::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 100% at 100% 0%,var(--glow) 0%,rgba(0,66,124,0) 70%);pointer-events:none}
+.chap-head>*{position:relative}
+.chap-head .eyebrow{margin:0 0 18px;color:var(--accent-on-dark);font:600 17px/1.3 var(--sans)}
+.chap-head .eyebrow b{background:var(--accent-on-dark);color:var(--deep);font:600 17px/1 var(--sans)}
+.chap-head h2{color:#fff;margin:0;font-size:clamp(2.3rem,4.2vw,3.6rem);line-height:1;letter-spacing:-.04em}
+.chap-head p{font:400 clamp(20px,1.7vw,24px)/1.5 var(--serif);color:var(--ondark);margin:0}
+
+/* ---------- charts: shared ---------- */
+figure.chart{margin:44px 0 0;padding:0}
+.fhead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 24px;margin:0 0 14px}
+.fhead h3{margin:0 0 6px}
+.fhead .sub{font:400 18.5px/1.5 var(--sans);color:var(--muted);margin:0;max-width:62ch}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;font:400 16.5px/1.3 var(--sans);color:var(--muted);margin:0 0 10px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;background:var(--c)}
+.legend i.hatch{background:repeating-linear-gradient(135deg,var(--c) 0 2px,#fff 2px 5px);box-shadow:inset 0 0 0 1.5px var(--c)}
+.legend i.dash{height:0;width:22px;border-top:2.5px dashed var(--c);border-radius:0;background:none}
+.cv{width:100%;position:relative}
+.cv svg{width:100%;height:auto;display:block;overflow:visible}
+.cv svg text{font-family:var(--sans)}
+.cv svg [tabindex]{outline:none}
+.cv svg .hit:focus-visible{stroke:var(--accent);stroke-width:3}
+figure.chart figcaption{font:400 16.5px/1.5 var(--sans);color:var(--muted);margin-top:12px;max-width:76ch}
+details.data{margin-top:12px;font:400 17px/1.5 var(--sans)}
+details.data summary{cursor:pointer;color:var(--ink);font-weight:500;width:fit-content}
+details.data summary:hover{color:var(--accent)}
+.tblwrap{overflow-x:auto}
+table.figs{width:100%;border-collapse:collapse;font:400 17px/1.45 var(--sans);margin-top:8px}
+table.figs th,table.figs td{padding:9px 14px 9px 0;border-bottom:1px solid var(--faint);text-align:left;vertical-align:top}
+table.figs th{font-weight:600;color:var(--muted);font-size:16px;border-bottom:1px solid var(--ink)}
+table.figs td.v,table.figs th.v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.figs td.v{font-weight:600}
+table.figs td i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:9px}
+.seg{display:inline-flex;padding:4px;border-radius:999px;background:var(--panel);border:1px solid var(--rule)}
+.seg button{height:40px;padding:0 18px;border:0;border-radius:999px;background:transparent;font:500 16px/1 var(--sans);color:var(--muted);cursor:pointer;transition:background .25s,color .25s,box-shadow .25s}
+.seg button[aria-pressed="true"]{background:var(--paper);color:var(--ink);box-shadow:0 1px 3px rgba(0,43,82,.18)}
+.seg button:hover{color:var(--ink)}
+#tip{position:fixed;left:0;top:0;z-index:60;max-width:300px;background:var(--deep);color:#fff;border-radius:12px;padding:12px 14px 11px;font:400 15.5px/1.45 var(--sans);box-shadow:0 10px 30px rgba(0,43,82,.28);pointer-events:none;opacity:0;transition:opacity .15s}
+#tip.on{opacity:1}
+#tip b{font-weight:600}
+#tip .t{display:block;font:600 16.5px/1.3 var(--display);letter-spacing:-.01em;margin-bottom:4px}
+#tip .s{display:block;margin-top:6px;color:var(--ondark2);font-size:14px}
+#tip .k{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px;vertical-align:0;box-shadow:0 0 0 1.5px #fff}
+
+/* ---------- 1. platform timeline ---------- */
+.chipbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.chip{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 13px;border-radius:999px;border:1px solid var(--rule);background:var(--paper);font:500 15px/1 var(--sans);color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s,color .2s,opacity .2s}
+.chip i{flex:none;width:11px;height:11px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1px rgba(14,30,44,.25)}
+.chip em{font-style:normal;color:var(--muted);font-variant-numeric:tabular-nums}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--deep);border-color:var(--deep);color:#fff}
+.chip[aria-pressed="true"] em{color:var(--ondark2)}
+.chip[aria-pressed="true"] i{box-shadow:0 0 0 2px #fff}
+.chip.all[aria-pressed="true"]{background:var(--accent);border-color:var(--accent)}
+.counter{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;font:500 16.5px/1.3 var(--sans);color:var(--muted);margin:0 0 12px}
+.counter b{font:600 1.5rem/1 var(--display);color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:-.02em;margin-left:6px}
+.tlwrap{position:relative}
+.tlhint{display:none;align-items:center;gap:8px;font:500 15.5px/1.3 var(--sans);color:var(--accent);margin:0 0 10px}
+.tlwrap.can .tlhint{display:flex}
+.tlhint i{font-style:normal;display:inline-block;animation:nudge 1.6s var(--ease) 3}
+@keyframes nudge{50%{transform:translateX(6px)}}
+.tlscroll{overflow-x:auto;border:1px solid var(--rule);border-radius:18px;background:var(--paper);scrollbar-width:thin;position:relative}
+.tlwrap.can::after{content:"";position:absolute;right:1px;bottom:1px;height:calc(100% - 42px);width:44px;border-radius:0 18px 18px 0;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.96));pointer-events:none;transition:opacity .3s}
+.tlwrap.can.end::after{opacity:0}
+.tl{--lab:176px;min-width:960px;position:relative;padding:6px 0 4px}
+.tl-grid{position:absolute;left:calc(var(--lab) + 18px);right:18px;top:0;bottom:0;pointer-events:none}
+.tl-grid i{position:absolute;top:0;bottom:0;width:1px;background:var(--faint)}
+.tl-grid i.brk{width:0;border-left:2px dotted #B8C6D1;background:none}
+.tl-row{display:grid;grid-template-columns:var(--lab) minmax(0,1fr);position:relative}
+.tl-lab{position:sticky;left:0;z-index:3;background:var(--paper);padding:0 10px 0 16px;font:500 14.5px/1.2 var(--sans);color:var(--ink);border-right:1px solid var(--rule);display:flex;gap:9px;align-items:center;transition:opacity .25s}
+.tl-lab .ls{display:none}
+.tl-lab i{flex:none;width:11px;height:11px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1px rgba(14,30,44,.25)}
+.tl-track{position:relative;margin:0 18px}
+.tl-own .tl-track{height:46px}
+.tl-own .tl-lab{font-weight:600;color:var(--muted)}
+.era{position:absolute;top:8px;height:30px;border:0;border-radius:6px;background:var(--navy);color:#fff;font:500 12.5px/30px var(--sans);text-align:left;padding:0 8px;overflow:hidden;white-space:nowrap;cursor:default;box-shadow:inset -2px 0 0 #fff;transition:background .2s}
+.era:hover,.era:focus-visible{background:var(--accent)}
+.era.now{background:var(--accent)}
+.tl-axis .tl-track{height:30px;border-bottom:1px solid var(--rule)}
+.tl-axis .tl-lab{font:500 13px/1.2 var(--sans);color:var(--muted)}
+.tick{position:absolute;top:8px;transform:translateX(-50%);font:500 12.5px/1 var(--sans);color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tick.maj{color:var(--ink);font-weight:600}
+.brkl{position:absolute;top:6px;transform:translateX(-50%);font:600 13px/1 var(--sans);color:#8A9BA8;background:var(--paper);padding:0 3px}
+.lane .tl-track{height:38px;border-bottom:1px solid var(--faint)}
+.lane .tl-lab{border-bottom:1px solid var(--faint)}
+.lane.off .tl-lab{opacity:.38}
+.dot{position:absolute;top:50%;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;border:2.5px solid #fff;background:var(--c);box-shadow:0 0 0 1px rgba(14,30,44,.35),0 2px 6px rgba(0,43,82,.18);cursor:pointer;padding:0;transition:transform .25s var(--ease),opacity .3s,box-shadow .2s;z-index:1}
+.dot:hover{transform:scale(1.3)}
+.dot[aria-pressed="true"]{box-shadow:0 0 0 3px var(--accent),0 0 0 6px rgba(0,111,184,.22);transform:scale(1.2)}
+.dot.origin{background:#fff;border:3px solid var(--c);box-shadow:0 0 0 1px rgba(14,30,44,.2)}
+.dot.origin[aria-pressed="true"]{box-shadow:0 0 0 3px var(--accent),0 0 0 6px rgba(0,111,184,.22)}
+.dot.off{opacity:.12;pointer-events:none}
+.tl-cum .tl-track{height:84px}
+.tl-cum .tl-lab{font:500 14px/1.25 var(--sans);color:var(--muted);align-items:flex-start;padding-top:10px}
+.tl-cum svg{position:absolute;left:0;top:8px;width:100%;height:calc(100% - 14px);overflow:visible}
+.cumlab{position:absolute;font:600 13.5px/1.2 var(--sans);white-space:nowrap;font-variant-numeric:tabular-nums;background:rgba(255,255,255,.9);padding:1px 4px;border-radius:4px;transform:translate(-100%,-50%)}
+.tlfoot{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:14px;margin-top:14px}
+.acq{background:var(--panel);border-radius:18px;padding:22px 24px 20px;border-left:5px solid var(--c);min-height:170px}
+.acq .ar{display:flex;align-items:center;gap:8px;font:600 15.5px/1.2 var(--sans);color:var(--muted);margin:0 0 8px}
+.acq .ar i{width:11px;height:11px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1px rgba(14,30,44,.25)}
+.acq h4{font-size:1.5rem;margin:0 0 4px}
+.acq .when{font:500 16.5px/1.4 var(--sans);color:var(--accent);margin:0 0 10px}
+.acq .what{font:400 20px/1.5 var(--serif);color:var(--ink);margin:0}
+.acq .nt{font:400 15.5px/1.45 var(--sans);color:var(--muted);margin:10px 0 0}
+.insight{background:var(--deep);color:#fff;border-radius:18px;padding:24px 26px;position:relative;overflow:hidden}
+.insight::before{content:"";position:absolute;inset:0;background:radial-gradient(90% 90% at 100% 0%,var(--glow) 0%,rgba(0,66,124,0) 72%);pointer-events:none}
+.insight>*{position:relative}
+.insight .k{font:600 15.5px/1.2 var(--sans);color:var(--accent-on-dark);margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.insight p{font:400 21px/1.5 var(--serif);color:var(--ondark);margin:0}
+
+/* ---------- 2. growth ---------- */
+.mults{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.mult{border:1px solid var(--rule);border-radius:18px;padding:18px 18px 12px}
+.mult h4{font:600 17.5px/1.25 var(--sans);letter-spacing:0;margin:0 0 2px;color:var(--ink)}
+.mult .ms{font:400 15px/1.35 var(--sans);color:var(--muted);margin:0 0 10px;min-height:2.7em}
+
+/* ---------- 3. ARR bridge and model ---------- */
+.bridge-note{font:400 16.5px/1.5 var(--sans);color:var(--muted);margin:14px 0 0;max-width:76ch;padding-left:14px;border-left:3px solid var(--rule)}
+.share{margin-top:22px}
+.share .sh-h{font:600 16px/1.3 var(--sans);color:var(--muted);margin:0 0 8px}
+.share .bar{display:flex;height:40px;border-radius:10px;overflow:hidden;font:600 15px/40px var(--sans);color:#fff;white-space:nowrap}
+.share .bar span{padding:0 12px;overflow:hidden}
+.share .keys{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;margin-top:8px;font:400 15.5px/1.35 var(--sans);color:var(--muted)}
+.share .keys i{display:inline-block;width:11px;height:11px;border-radius:3px;background:var(--c);margin-right:7px}
+.model{margin-top:22px;border:1px solid var(--rule);border-radius:24px;padding:clamp(18px,2.6vw,30px);background:linear-gradient(180deg,var(--panel) 0%,#fff 240px)}
+.mgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(24px,3vw,44px)}
+.slider{margin:0 0 20px}
+.slider label{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font:600 17px/1.3 var(--sans);color:var(--ink);margin:0 0 2px}
+.slider .row{display:flex;align-items:center;gap:14px}
+.slider output{flex:none;min-width:78px;text-align:right;font:600 1.45rem/1 var(--display);letter-spacing:-.02em;color:var(--ink);font-variant-numeric:tabular-nums}
+.slider .rng{display:flex;justify-content:space-between;font:400 13.5px/1 var(--sans);color:var(--muted);margin-top:0;padding-right:92px}
+input[type=range]{-webkit-appearance:none;appearance:none;flex:1;height:44px;background:transparent;margin:0;cursor:pointer;--p:50%}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:linear-gradient(90deg,var(--accent) 0 var(--p),#CBD8E2 var(--p) 100%)}
+input[type=range]::-moz-range-track{height:8px;border-radius:4px;background:#CBD8E2}
+input[type=range]::-moz-range-progress{height:8px;border-radius:4px;background:var(--accent)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-9px;border-radius:50%;background:#fff;border:3px solid var(--accent);box-shadow:0 2px 6px rgba(0,43,82,.3)}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid var(--accent);box-shadow:0 2px 6px rgba(0,43,82,.3)}
+input[type=range]:focus-visible{outline:none}
+input[type=range]:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 5px rgba(0,111,184,.4)}
+input[type=range]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 5px rgba(0,111,184,.4)}
+.outs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:4px 0 0}
+.out{background:var(--deep);color:#fff;border-radius:16px;padding:16px 16px 14px;container-type:inline-size}
+.out small{display:block;font:500 14.5px/1.25 var(--sans);color:var(--ondark2);margin-bottom:8px}
+.out b{display:block;font:600 clamp(1.6rem,2.4vw,2.1rem)/1 var(--display);font-size:min(2.1rem,23cqi);white-space:nowrap;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.out em{display:block;font:500 13.5px/1.3 var(--sans);font-style:normal;color:var(--accent-on-dark);margin-top:8px;font-variant-numeric:tabular-nums;min-height:1.3em}
+.mtools{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:14px}
+.callout{display:flex;align-items:center;gap:14px;margin:18px 0 0;padding:16px 18px;border-radius:16px;background:var(--wash);font:500 18px/1.4 var(--sans);color:var(--ink)}
+.callout b{flex:none;font:600 1.9rem/1 var(--display);letter-spacing:-.04em;color:var(--navy)}
+.callout span small{display:block;font:400 14.5px/1.4 var(--sans);color:var(--muted);margin-top:2px}
+.hm h4,.wf h4{font:600 17.5px/1.25 var(--sans);letter-spacing:0;margin:0 0 2px}
+.hm .ms,.wf .ms{font:400 15px/1.45 var(--sans);color:var(--muted);margin:0 0 8px}
+.hm svg rect.cell{cursor:pointer}
+.wf{margin-top:26px;padding-top:22px;border-top:1px solid var(--rule)}
+details.how{margin-top:20px;font:400 17px/1.55 var(--sans);color:var(--body)}
+details.how summary{cursor:pointer;font-weight:600;color:var(--ink);width:fit-content}
+details.how summary:hover{color:var(--accent)}
+details.how code{font:500 15.5px/1.5 ui-monospace,Menlo,Consolas,monospace;background:var(--panel);border-radius:6px;padding:2px 7px;color:var(--navy)}
+details.how ul{margin:10px 0 0;padding-left:20px}
+details.how li+li{margin-top:6px}
+
+/* ---------- 4. market ---------- */
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.card{border:1px solid var(--rule);border-top:4px solid var(--accent);border-radius:6px 6px 18px 18px;padding:22px 22px 20px}
+.card .k{font:600 15.5px/1.25 var(--sans);color:var(--accent);margin:0 0 10px}
+.card .big{font:600 clamp(1.9rem,2.7vw,2.4rem)/1 var(--display);letter-spacing:-.04em;margin:0 0 6px;font-variant-numeric:tabular-nums;color:var(--navy)}
+.card .bs{font:400 15px/1.4 var(--sans);color:var(--muted);margin:0 0 14px}
+.card p.t{font:400 19px/1.55 var(--serif);color:var(--body);margin:0}
+
+/* ---------- 5. metric tree ---------- */
+.ttools{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin:0 0 16px}
+.switch{display:inline-flex;align-items:center;gap:12px;height:44px;padding:0 16px 0 8px;border-radius:999px;border:1px solid var(--rule);background:var(--paper);font:500 16px/1 var(--sans);color:var(--ink);cursor:pointer}
+.switch:hover{border-color:var(--ink)}
+.switch .tr{position:relative;width:42px;height:24px;border-radius:12px;background:#B9C7D2;transition:background .25s}
+.switch .tr::after{content:"";position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .25s var(--ease)}
+.switch[aria-pressed="true"] .tr{background:var(--accent)}
+.switch[aria-pressed="true"] .tr::after{transform:translateX(18px)}
+.govkey{display:none;flex-wrap:wrap;gap:6px 16px;font:400 15.5px/1.3 var(--sans);color:var(--muted)}
+.gov-on .govkey{display:flex}
+.govkey span{display:inline-flex;align-items:center;gap:7px}
+.gb{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;font:700 11px/1 var(--sans);font-style:normal;color:#fff;flex:none}
+.gb.c{background:#00806B}.gb.r{background:#A86A0C}.gb.p{background:#6E7F8D}
+.treewrap{display:grid;grid-template-columns:minmax(0,1fr) 316px;gap:22px;align-items:start}
+.tree{position:relative}
+.tree svg.links{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.tree svg.links path{fill:none;stroke:#C5D2DC;stroke-width:1.6;transition:stroke .25s,stroke-width .25s}
+.tree svg.links path.on{stroke:var(--accent);stroke-width:2.6}
+.tn{position:absolute;transform:translateY(-50%);display:flex;align-items:center;gap:8px;min-height:38px;padding:6px 10px 6px 12px;border-radius:10px;border:1px solid var(--rule);background:var(--paper);font:500 14.5px/1.2 var(--sans);color:var(--ink);text-align:left;cursor:pointer;box-shadow:0 1px 2px rgba(0,43,82,.06);transition:border-color .2s,background .2s,color .2s,box-shadow .2s,opacity .25s}
+.tn:hover{border-color:var(--accent)}
+.tn.root{background:var(--deep);color:#fff;border-color:var(--deep);font:600 18px/1.2 var(--display);min-height:50px;padding:6px 16px}
+.tn.d1{font-weight:600;background:var(--panel)}
+.tn.lit{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.tn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.tree.tracing .tn:not(.lit):not([aria-pressed="true"]){opacity:.42}
+.tn .gb{display:none;margin-left:auto}
+.gov-on .tn .gb{display:inline-grid}
+.tn .op{font:600 12px/1 var(--sans);color:var(--muted);margin-left:auto;padding-left:6px}
+.tn[aria-pressed="true"] .op,.tn.root .op{color:var(--ondark2)}
+.gov-on .tn .op{display:none}
+.defcard{background:var(--deep);color:#fff;border-radius:20px;padding:24px 24px 20px;position:sticky;top:96px;overflow:hidden}
+.defcard::before{content:"";position:absolute;inset:0;background:radial-gradient(90% 70% at 100% 0%,var(--glow) 0%,rgba(0,66,124,0) 72%);pointer-events:none}
+.defcard>*{position:relative}
+.defcard .kind{font:600 14.5px/1.2 var(--sans);color:var(--accent-on-dark);margin:0 0 8px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.defcard h4{font-size:1.6rem;line-height:1.1;margin:0 0 10px;color:#fff}
+.defcard .def{font:400 19px/1.5 var(--serif);color:var(--ondark);margin:0 0 12px}
+.defcard .fx{font:500 14px/1.45 ui-monospace,Menlo,Consolas,monospace;color:#fff;background:rgba(255,255,255,.08);border-radius:8px;padding:8px 10px;margin:0 0 12px}
+.defcard dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 14px;font:400 15.5px/1.4 var(--sans)}
+.defcard dt{color:var(--ondark2);padding:8px 0;border-top:1px solid rgba(255,255,255,.14)}
+.defcard dd{margin:0;color:#fff;padding:8px 0;border-top:1px solid rgba(255,255,255,.14)}
+.defcard dd small{color:var(--ondark2);font-size:13px}
+.defcard .gov{display:inline-flex;align-items:center;gap:6px;font:500 13.5px/1 var(--sans);color:#fff;background:rgba(255,255,255,.1);border-radius:999px;padding:4px 10px 4px 4px}
+.defcard .uses{font:400 14.5px/1.45 var(--sans);color:var(--ondark2);margin:12px 0 0}
+.derived{margin-top:20px}
+.derived .dh{font:600 16px/1.3 var(--sans);color:var(--muted);margin:0 0 8px}
+.derived .chips{display:flex;flex-wrap:wrap;gap:8px}
+.dchip{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 15px;border-radius:999px;border:1.5px dashed var(--accent);background:var(--paper);font:500 15.5px/1 var(--sans);color:var(--accent);cursor:pointer;transition:background .2s,color .2s}
+.dchip:hover{background:var(--wash)}
+.dchip[aria-pressed="true"]{background:var(--accent);color:#fff;border-style:solid}
+.dchip .gb{display:none}
+.gov-on .dchip .gb{display:inline-grid}
+.tlist{display:none;list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.tlist ul{list-style:none;margin:0 0 0 16px;padding:0 0 0 10px;border-left:2px solid var(--faint)}
+.tlist li{margin:0}
+.tli{display:flex;align-items:center;gap:2px;border-bottom:1px solid var(--faint)}
+.tli .tg{flex:none;width:36px;height:44px;border:0;background:transparent;font:500 20px/1 var(--sans);color:var(--muted);cursor:pointer;border-radius:8px}
+.tli .tg.sp{visibility:hidden}
+.tli .nb{flex:1;display:flex;align-items:center;gap:8px;min-height:46px;padding:6px 8px;border:0;background:transparent;text-align:left;font:500 17px/1.25 var(--sans);color:var(--ink);cursor:pointer;border-radius:8px}
+.tli .nb[aria-expanded="true"]{color:var(--accent);font-weight:600}
+.tli .nb.lit{color:var(--accent);background:var(--wash)}
+.tli .nb::after{content:"";flex:none;margin-left:auto;width:7px;height:7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(-45deg)}
+.tli .nb[aria-expanded="true"]::after{transform:rotate(45deg);border-color:var(--accent)}
+.tli .gb{display:none}
+.gov-on .tli .gb{display:inline-grid}
+.tlist .defcard{position:static;margin:10px 0 14px;border-radius:16px}
+
+/* ---------- 6. approach ---------- */
+.princ{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.pr{border-radius:20px;padding:clamp(22px,3vw,32px);background:var(--panel);position:relative}
+.pr .n{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--deep);color:#fff;font:600 18px/1 var(--display);margin-bottom:16px}
+.pr h4{font-size:clamp(1.4rem,2vw,1.7rem);margin:0 0 10px}
+.pr p{font:400 20px/1.55 var(--serif);color:var(--body);margin:0}
+
+/* ---------- 7. about ---------- */
+.career{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:30px 0 0;list-style:none;padding:0}
+.job{border:1px solid var(--rule);border-radius:18px;padding:20px 24px;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);column-gap:36px;align-content:start;background:var(--paper)}
+.job>*{grid-column:1}
+.job p.d{grid-column:2;grid-row:1/span 5;align-self:center}
+.job.now{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.job .span{position:relative;height:6px;border-radius:3px;background:var(--faint);margin:0 0 6px}
+.job .span i{position:absolute;top:0;bottom:0;border-radius:3px;background:var(--accent)}
+.job .span-ax{display:flex;justify-content:space-between;font:500 11.5px/1 var(--sans);color:var(--muted);margin:0 0 14px}
+.job .yrs{font:600 14.5px/1.2 var(--sans);color:var(--accent);margin:0 0 6px;font-variant-numeric:tabular-nums}
+.job h4{font-size:1.2rem;margin:0 0 4px}
+.job .role{font:500 15.5px/1.35 var(--sans);color:var(--ink);margin:0 0 10px}
+.job p.d{font:400 16.5px/1.55 var(--sans);color:var(--body);margin:0;max-width:62ch}
+.abgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);margin-top:clamp(44px,5vw,64px);align-items:start}
+.abgrid h3{margin-top:0;font-size:clamp(1.35rem,1.9vw,1.6rem)}
+.tools{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 34px;padding:0}
+.tools li{font:500 16px/1 var(--sans);padding:11px 14px;border-radius:999px;background:var(--wash);color:var(--navy)}
+.train{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink);font:400 17.5px/1.5 var(--sans);color:var(--body)}
+.train li{padding:12px 0;border-bottom:1px solid var(--rule)}
+.aboutcard{background:var(--panel);border-radius:20px;padding:28px;position:sticky;top:96px}
+.ac-name{font:600 1.9rem/1.1 var(--display);letter-spacing:-.03em;margin:0 0 6px}
+.ac-sub{font:500 17.5px/1.45 var(--sans);color:var(--accent);margin:0 0 18px}
+.ac-contact{font:500 17px/1.8 var(--sans);margin:0;padding-top:14px;border-top:1px solid var(--rule)}
+.ac-docs{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+
+/* ---------- 8. sources ---------- */
+.sources{font:400 17.5px/1.55 var(--sans);columns:2 380px;column-gap:48px;margin:8px 0 0;padding-left:24px;color:var(--body)}
+.sources li{break-inside:avoid;margin-bottom:12px;scroll-margin-top:96px}
+.sources li:target{background:var(--tint);border-radius:6px;box-shadow:0 0 0 6px var(--tint)}
+.sources li span{display:block;color:var(--muted)}
+.sources a{overflow-wrap:anywhere}
+details.methods-d{margin-top:30px}
+details.methods-d summary{cursor:pointer;font:600 clamp(1.35rem,1.9vw,1.6rem)/1.2 var(--display);letter-spacing:-.02em;width:fit-content}
+details.methods-d summary:hover{color:var(--accent)}
+.methods{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--ink);max-width:58rem}
+.methods li{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:4px 24px;padding:14px 0;border-bottom:1px solid var(--rule);font:400 17.5px/1.55 var(--sans);color:var(--body)}
+.methods b{font-weight:600;color:var(--ink)}
+.foot{background:var(--deep);color:var(--ondark2);margin-top:96px;padding:56px var(--gut) 64px;font:400 17.5px/1.6 var(--sans);border-top:4px solid var(--accent-on-dark)}
+.foot-in{max-width:1360px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 56px}
+.foot b{color:#fff;font-weight:600}
+.foot a{color:#fff;text-decoration-color:var(--accent-on-dark)}
+.foot a:hover{color:var(--accent-on-dark)}
+.foot p{margin:0 0 10px}
+a[href^="mailto:"]{overflow-wrap:anywhere}
+
+/* ---------- contents panel ---------- */
+dialog.toc{border:0;padding:0;margin:0;width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;background:var(--deep);color:#fff;overflow:auto}
+dialog.toc[open]{display:flex;flex-direction:column;animation:tocin .5s var(--ease)}
+dialog.toc.closing{animation:tocout .26s ease forwards}
+dialog.toc::backdrop{background:rgba(0,43,82,.6)}
+@keyframes tocin{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
+@keyframes tocout{to{opacity:0;transform:translateY(-10px)}}
+.toc-top{height:64px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 var(--gut);border-bottom:1px solid rgba(255,255,255,.16)}
+.toc-top .brand{color:#fff}
+.toc-top .btn{background:transparent;border-color:rgba(255,255,255,.3);color:#fff}
+.toc-in{flex:1;max-width:1100px;width:100%;margin:0 auto;padding:clamp(28px,5vh,64px) var(--gut) 56px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px;align-content:center}
+.toc-col h5{font:600 clamp(1.8rem,2.6vw,2.4rem)/1 var(--display);letter-spacing:-.035em;color:#fff;margin:0 0 14px;padding-bottom:14px;border-bottom:3px solid var(--accent-on-dark)}
+.toc-col ol{list-style:none;margin:0;padding:0}
+.toc-col li+li{margin-top:18px}
+.toc-col a{display:block;color:#fff;text-decoration:none}
+.toc-col a b{display:block;font:600 clamp(1.15rem,1.6vw,1.4rem)/1.15 var(--display);letter-spacing:-.02em;transition:color .25s}
+.toc-col a span{display:block;font:400 16.5px/1.45 var(--sans);color:var(--ondark2);margin-top:5px}
+.toc-col a:hover b{color:var(--accent-on-dark)}
+.toc-col a b i.n{font-style:normal;display:inline-block;width:1.1em;color:var(--accent-on-dark)}
+.toc-col a.now b::after{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--accent-on-dark);margin-left:12px;vertical-align:.25em}
+
+/* ---------- narrower screens ---------- */
+@media (max-width:1100px){
+  .open-grid{grid-template-columns:minmax(0,1fr)}
+  .open{min-height:auto}
+  .hfigs{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .treewrap{grid-template-columns:minmax(0,1fr)}
+  .defcard{position:static}
+  .abgrid{grid-template-columns:minmax(0,1fr)}
+  .aboutcard{position:static}
+  .mgrid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:900px){
+  .mults,.cards3{grid-template-columns:minmax(0,1fr)}
+  .tlfoot{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:860px){
+  body{font-size:20px}
+  html{scroll-padding-top:70px}
+  .top{height:58px;gap:12px}
+  .brand{font-size:17px}
+  .btn{height:42px;padding:0 15px;font-size:15.5px}
+  .top:not(.dark) .brand{display:none}
+  .here{text-align:left;font-size:16.5px}
+  .open{padding-top:92px}
+  .hfigs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .chap-head{grid-template-columns:minmax(0,1fr)}
+  .princ{grid-template-columns:minmax(0,1fr)}
+  .methods li{grid-template-columns:minmax(0,1fr)}
+  .foot-in{grid-template-columns:minmax(0,1fr)}
+  .tl{--lab:122px;min-width:980px}
+  .tl-lab{padding-left:10px;font-size:13px;gap:7px}
+}
+@media (max-width:700px){
+  .tl{--lab:136px;min-width:900px}
+  .tl-lab .ln{display:none}
+  .tl-lab .ls{display:inline}
+  .chipbar{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:calc(-1*var(--gut));margin-right:calc(-1*var(--gut));padding:2px var(--gut);scroll-padding:0 var(--gut)}
+  .chipbar::-webkit-scrollbar{display:none}
+  .chip{flex:none}
+}
+@media (max-width:700px){
+  .toc-in{grid-template-columns:minmax(0,1fr);gap:28px}
+  table.figs{font-size:15.5px}
+  .outs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .outs .out:first-child{grid-column:1/-1}
+  .job{grid-template-columns:minmax(0,1fr)}
+  .job p.d{grid-column:1;grid-row:auto;margin-top:4px}
+}
+@media (max-width:639px){
+  .tree,.treewrap>.defcard{display:none}
+  .tlist{display:block}
+  .chip{height:36px;font-size:14.5px;padding:0 11px}
+}
+@media (max-width:480px){
+  .hf{padding:16px 14px 12px;border-radius:16px}
+  .hf .lab{font-size:15px}
+  .slider .rng{padding-right:0}
+  .callout{flex-direction:column;align-items:flex-start;gap:6px}
+  .cta a{height:48px;padding:0 20px}
+}
+@media (max-width:380px){
+  .hfigs{gap:8px}
+}
+
+/* ---------- printing ---------- */
+@media print{
+  .top,.rail,.toc,#veil,#prog,#tip,.skip,.cta,.chipbar,.tlhint,.seg,.mtools,.switch,.motif{display:none!important}
+  .shell{display:block}
+  .open{min-height:0;padding-top:24px}
+  .tlscroll{overflow:visible}
+  .tl{min-width:0}
+  .tlist{display:none!important}
+  .tree{display:block!important}
+  .treewrap{grid-template-columns:minmax(0,1fr)}
+  .defcard,.aboutcard{position:static}
+  .pr,.card,.mult,.job,.acq,.insight,figure.chart,.model,.out,.sources li,.methods li{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<div id="veil" aria-hidden="true"></div>
+<div id="tip" aria-hidden="true"></div>
+
+<header class="top dark" id="top">
+  <a class="brand" href="#overview">Steve Vassallo</a>
+  <div class="here" id="here" aria-hidden="true"></div>
+  <div class="acts">
+    <a class="lnk" href="Steve-Vassallo-Cover-Letter.pdf">Cover letter</a>
+    <a class="lnk" href="Steve-Vassallo-Resume.pdf">Resume</a>
+    <button class="btn" id="tocBtn" type="button" aria-haspopup="dialog" aria-controls="toc">
+      <svg class="ring" viewBox="0 0 20 20" aria-hidden="true"><circle class="bg" cx="10" cy="10" r="8"/><circle class="fg" id="ringFg" cx="10" cy="10" r="8" stroke-dasharray="50.27" stroke-dashoffset="50.27"/></svg>
+      Contents
+    </button>
+  </div>
+</header>
+<div id="prog" aria-hidden="true"></div>
+
+<!-- 0. OPENING -->
+<section class="open" id="overview" data-title="Overview" aria-labelledby="h-open" tabindex="-1">
+  <svg class="motif" viewBox="0 0 1100 520" aria-hidden="true" preserveAspectRatio="xMaxYMax meet">
+    <g fill="#fff"><rect x="40" y="150" width="170" height="370" rx="8"/><rect x="290" y="96" width="170" height="54" rx="8"/><rect x="540" y="8" width="170" height="88" rx="8"/><rect x="790" y="8" width="170" height="512" rx="8"/></g>
+    <g stroke="#fff" stroke-width="3" stroke-dasharray="8 8"><path d="M210 150H290M460 96H540M710 8H790"/></g>
+  </svg>
+  <div class="open-in">
+    <div class="open-grid">
+      <div>
+        <p class="kick">PowerSchool, by the numbers</p>
+        <h1 id="h-open" class="hero"><span>Define<i>.</i></span><span>Measure<i>.</i></span><span>Decide<i>.</i></span></h1>
+        <p class="stand">An independent data story about PowerSchool, built from public filings and public data, and how I would lead its analytics function.</p>
+      </div>
+      <ul class="hfigs" id="hfigs" aria-label="Four headline figures"></ul>
+    </div>
+    <div class="open-foot">
+      <div class="cta">
+        <a class="pri" href="#platform">Start the story <i aria-hidden="true">&darr;</i></a>
+        <a href="#about">About Steve</a>
+      </div>
+      <p class="indep">Independent analysis from public sources by Steve Vassallo. Not affiliated with or endorsed by PowerSchool.</p>
+    </div>
+  </div>
+</section>
+
+<div class="shell">
+<aside class="rail" aria-label="Sections">
+  <nav>
+    <ol>
+      <li><a href="#overview" data-for="overview"><b>0</b> Overview</a></li>
+      <li><a href="#platform" data-for="platform"><b>1</b> Platform</a></li>
+      <li><a href="#growth" data-for="growth"><b>2</b> Growth</a></li>
+      <li><a href="#bridge" data-for="bridge"><b>3</b> ARR bridge</a></li>
+      <li><a href="#market" data-for="market"><b>4</b> Market</a></li>
+      <li><a href="#metrics" data-for="metrics"><b>5</b> Metrics</a></li>
+      <li><a href="#approach" data-for="approach"><b>6</b> Approach</a></li>
+      <li><a href="#about" data-for="about"><b>7</b> About</a></li>
+      <li><a href="#sources" data-for="sources"><b>8</b> Sources</a></li>
+    </ol>
+  </nav>
+</aside>
+
+<main id="main" tabindex="-1">
+
+<!-- ======================= 1. PLATFORM ======================= -->
+<section class="sec" id="platform" data-title="How the platform was built" aria-labelledby="h-platform" tabindex="-1">
+  <div class="col">
+    <p class="eyebrow"><b>1</b> How the platform was built</p>
+    <h2 id="h-platform">A suite assembled over nearly three decades</h2>
+    <p class="lead">PowerSchool was assembled over nearly three decades, from one student information system into a suite that spans a district&rsquo;s whole day. Every product that joined brought its own customers, contracts and data model.</p>
+  </div>
+  <figure class="chart" aria-labelledby="h-tl">
+    <div class="fhead"><div><h3 id="h-tl">Ownership and selected acquisitions, 1997 to 2024</h3><p class="sub">Each dot is an acquisition, in the lane of the capability it added. Hover, tap or tab to a dot for details; choose capability areas to filter.</p></div></div>
+    <div class="chipbar" id="chips" role="group" aria-label="Filter by capability area"></div>
+    <p class="counter" id="counter" aria-live="polite"></p>
+    <div class="tlwrap" id="tlwrap">
+      <p class="tlhint" aria-hidden="true">Scroll the timeline <i>&rarr;</i></p>
+      <div class="tlscroll" id="tlscroll"><div class="tl" id="tl"><noscript><p class="note" style="padding:16px">The timeline needs JavaScript. The table below has the same data.</p></noscript></div></div>
+    </div>
+    <div class="tlfoot">
+      <div class="acq" id="acq" aria-live="polite"></div>
+      <div class="insight"><p class="k">What it means for analytics</p><p id="insightText"></p></div>
+    </div>
+    <details class="data"><summary>Show the data</summary><div class="tblwrap"><table class="figs" id="tAcq"></table></div></details>
+    <figcaption>Acquisitions are plotted by the month each deal was announced; SunGard K-12 was announced in December 2016 and closed in February 2017. The time scale widens from 2015, when the acquisitions begin. Sources: ListEdTech,<a class="cite" href="#src-7">7</a> EdSurge,<a class="cite" href="#src-10">10</a> Business Wire,<a class="cite" href="#src-8">8</a> EdWeek Market Brief,<a class="cite" href="#src-9">9</a> the 2021 registration statement<a class="cite" href="#src-2">2</a> and the 2024 Bain Capital transaction filing.<a class="cite" href="#src-6">6</a></figcaption>
+  </figure>
+</section>
+
+<!-- ======================= 2. GROWTH ======================= -->
+<section class="sec" id="growth" data-title="The growth engine" aria-labelledby="h-growth" tabindex="-1">
+  <div class="col">
+    <p class="eyebrow"><b>2</b> The growth engine</p>
+    <h2 id="h-growth">Recurring revenue at the center</h2>
+    <p class="lead">Revenue nearly doubled from 2019 to 2023, recurring revenue grew faster than total revenue from 2021 to 2023, and margins widened every year.</p>
+  </div>
+  <figure class="chart" aria-labelledby="h-rev">
+    <div class="fhead">
+      <div><h3 id="h-rev">Revenue, 2019 to 2023, and the 2024 outlook</h3><p class="sub" id="revSub"></p></div>
+      <div class="seg" role="group" aria-label="Show values as"><button type="button" id="mUsd" aria-pressed="true">Dollars</button><button type="button" id="mPct" aria-pressed="false">Growth rates</button></div>
+    </div>
+    <div class="legend" id="revLegend"></div>
+    <div class="cv" id="chRev"></div>
+    <div class="mults">
+      <div class="mult"><h4>ARR at year end</h4><p class="ms" id="msArr"></p><div class="cv" id="chArr"></div></div>
+      <div class="mult"><h4>Net revenue retention</h4><p class="ms">A rate in both views. Above 100% means existing customers grew.</p><div class="cv" id="chNrr"></div></div>
+      <div class="mult"><h4>Adjusted EBITDA margin</h4><p class="ms">A rate in both views. Q2 2024 is a single quarter.</p><div class="cv" id="chMargin"></div></div>
+    </div>
+    <details class="data"><summary>Show the data</summary><div class="tblwrap"><table class="figs" id="tRev"></table></div></details>
+    <figcaption>Compound annual revenue growth from 2019 to 2023 of about 17.6% is an estimate computed from reported revenue; year-over-year rates are also computed from reported figures. Sources: 2021 registration statement (2019 and 2020),<a class="cite" href="#src-2">2</a> Q4 and full-year 2022 results,<a class="cite" href="#src-3">3</a> Q4 and full-year 2023 results,<a class="cite" href="#src-4">4</a> Q2 2024 results.<a class="cite" href="#src-5">5</a></figcaption>
+  </figure>
+</section>
+
+<!-- ======================= 3. ARR BRIDGE ======================= -->
+<section class="sec" id="bridge" data-title="Where ARR growth comes from" aria-labelledby="h-bridge" tabindex="-1">
+  <div class="col">
+    <p class="eyebrow"><b>3</b> Where ARR growth comes from</p>
+    <h2 id="h-bridge">Inside the $105.3M added to ARR in 2023</h2>
+    <p class="lead">Of the $105.3M added to ARR in 2023, existing customers contributed roughly $40M through net expansion. The rest came from new customers and acquisitions. Retention is the quiet engine.</p>
+  </div>
+  <figure class="chart" aria-labelledby="h-wf">
+    <div class="fhead"><div><h3 id="h-wf">ARR bridge, end of 2022 to end of 2023 <span class="tag">Estimate</span></h3><p class="sub">$ millions. The axis starts at $500M so both contributions are readable.</p></div></div>
+    <div class="cv" id="chBridge"></div>
+    <div class="share" id="share"></div>
+    <p class="bridge-note">Estimate. Net revenue retention is disclosed as a trailing rate, so applying it to the prior year&rsquo;s ending ARR is an approximation. The split between new customers and acquired ARR is not disclosed. Sources: Q4 and full-year 2022 results<a class="cite" href="#src-3">3</a> and Q4 and full-year 2023 results.<a class="cite" href="#src-4">4</a></p>
+  </figure>
+
+  <h3 id="h-model">Model it: what moves next year&rsquo;s ARR</h3>
+  <p class="col note" style="margin:0">Start from $701.5M of ARR at the end of 2023 and set three assumptions. The defaults reproduce the disclosed 106.7% net revenue retention.</p>
+  <div class="model" role="group" aria-labelledby="h-model">
+    <div class="mgrid">
+      <div>
+        <div class="slider">
+          <label for="sGrr">Gross revenue retention <span class="tag as">Assumption</span></label>
+          <div class="row"><input type="range" id="sGrr" min="90" max="99" step="0.5" value="96"><output id="oGrr" for="sGrr"></output></div>
+          <div class="rng" aria-hidden="true"><span>90%</span><span>99%</span></div>
+        </div>
+        <div class="slider">
+          <label for="sExp">Expansion from retained customers <span class="tag as">Assumption</span></label>
+          <div class="row"><input type="range" id="sExp" min="0" max="15" step="0.1" value="10.7"><output id="oExp" for="sExp"></output></div>
+          <div class="rng" aria-hidden="true"><span>0%</span><span>15%</span></div>
+        </div>
+        <div class="slider">
+          <label for="sNew">New customer ARR, as a share of starting ARR <span class="tag as">Assumption</span></label>
+          <div class="row"><input type="range" id="sNew" min="0" max="15" step="0.5" value="6"><output id="oNew" for="sNew"></output></div>
+          <div class="rng" aria-hidden="true"><span>0%</span><span>15%</span></div>
+        </div>
+        <div class="outs" aria-live="polite">
+          <div class="out"><small>Next-year ARR</small><b id="rArr"></b><em id="dArr"></em></div>
+          <div class="out"><small>Net revenue retention</small><b id="rNrr"></b><em id="dNrr"></em></div>
+          <div class="out"><small>ARR growth</small><b id="rGr"></b><em id="dGr"></em></div>
+        </div>
+        <div class="mtools"><button class="btn" type="button" id="resetModel">Reset to defaults</button></div>
+        <p class="callout"><b>$7.0M</b><span>Each point of gross retention is worth about $7.0M of ARR.<small>Estimate: 1% of $701.5M starting ARR.</small></span></p>
+      </div>
+      <div class="hm">
+        <h4>ARR growth by gross retention and new customer ARR</h4>
+        <p class="ms">At the expansion rate you set. The ring marks your settings; tap a cell to move there. Cells above the dark line reach 18% or more, the reported 2023 ARR growth.</p>
+        <div class="cv" id="chHeat"></div>
+      </div>
+    </div>
+    <div class="wf">
+      <h4>From today&rsquo;s ARR to next year&rsquo;s, at your settings</h4>
+      <p class="ms">$ millions. The axis starts at $600M.</p>
+      <div class="cv" id="chWf"></div>
+    </div>
+    <details class="how">
+      <summary>How this works</summary>
+      <ul>
+        <li><code>next ARR = start &times; (GRR + expansion) + start &times; new share</code></li>
+        <li><code>NRR = GRR + expansion</code></li>
+        <li>All three inputs are assumptions. The gross revenue retention default (96%) is not a disclosed figure; the expansion default (10.7%) is chosen so that default net retention equals the disclosed 106.7% for Q4 2023.<a class="cite" href="#src-4">4</a></li>
+        <li>New customer ARR here leaves out acquisitions.</li>
+      </ul>
+    </details>
+  </div>
+  <p class="closing">This is the kind of model an analytics team should put in leaders&rsquo; hands: simple enough to trust, explicit about its assumptions, and connected to the accounts behind each number.</p>
+</section>
+
+<!-- ======================= 4. MARKET ======================= -->
+<section class="sec" id="market" data-title="The market behind the numbers" aria-labelledby="h-market" tabindex="-1">
+  <div class="col">
+    <p class="eyebrow"><b>4</b> The market behind the numbers</p>
+    <h2 id="h-market">Fewer students, deeper relationships</h2>
+    <p class="lead">US public school enrollment peaked before the pandemic and is projected to keep declining through 2031. Growth will come from serving each district more completely, not from more students.</p>
+  </div>
+  <figure class="chart" aria-labelledby="h-enr">
+    <div class="fhead"><div><h3 id="h-enr">US public elementary and secondary enrollment, fall 2010 to fall 2031</h3><p class="sub">Millions of students; projected from fall 2023 onward. Hover, drag or use the arrow keys to read any year.</p></div></div>
+    <div class="legend"><span><i style="--c:var(--navy)"></i>Actual</span><span><i class="dash" style="--c:var(--navy)"></i>Projected</span></div>
+    <div class="cv" id="chEnroll"></div>
+    <details class="data"><summary>Show the data</summary><div class="tblwrap"><table class="figs" id="tEnr"></table></div></details>
+    <figcaption>Source: NCES Digest of Education Statistics, Table 203.10.<a class="cite" href="#src-11">11</a> The change from 2019 to 2031 (about 3.9M fewer students, down 7.7%) is an estimate computed from those figures.</figcaption>
+  </figure>
+  <div class="cards3">
+    <div class="card"><p class="k">Products per district</p><p class="big">90+ of 100</p><p class="bs">Of the largest US districts by enrollment were customers in 2022<a class="cite" href="#src-3">3</a></p><p class="t">With so many districts already customers, growth comes from attach rate and adoption.</p></div>
+    <div class="card"><p class="k">Retention</p><p class="big">106.7%</p><p class="bs">Net revenue retention, Q4 2023<a class="cite" href="#src-4">4</a></p><p class="t">Each renewal protects a relationship that would be expensive to win back.</p></div>
+    <div class="card"><p class="k">Value per customer</p><p class="big">~$41K</p><p class="bs">Revenue per customer, 2023 <span class="tag">Estimate</span><a class="cite" href="#src-4">4</a></p><p class="t">At roughly $41K of revenue per customer in 2023 ($697.7M &divide; 17,000+ customers), small changes in adoption add up fast.</p></div>
+  </div>
+</section>
+
+<!-- ======================= 5. METRICS ======================= -->
+<section class="sec" id="metrics" data-title="One set of numbers" aria-labelledby="h-metrics" tabindex="-1">
+  <div class="col">
+    <p class="eyebrow"><b>5</b> One set of numbers</p>
+    <h2 id="h-metrics">A metric tree for ARR</h2>
+    <p class="lead">Before a company can forecast retention or pipeline, everyone has to mean the same thing by the same word.</p>
+  </div>
+  <figure class="chart" id="treeFig" aria-labelledby="h-tree">
+    <div class="fhead"><div><h3 id="h-tree">How ARR breaks down, and what each measure means</h3><p class="sub">Select any measure for its definition, grain, owner, source system and refresh cadence. Owners, source systems and governance status are illustrative.</p></div></div>
+    <div class="ttools">
+      <button class="switch" type="button" id="govBtn" aria-pressed="false"><span class="tr" aria-hidden="true"></span>Show governance</button>
+      <div class="govkey"><span><i class="gb c" aria-hidden="true">&#10003;</i>Certified</span><span><i class="gb r" aria-hidden="true">R</i>In review</span><span><i class="gb p" aria-hidden="true">P</i>Proposed</span><span>(illustrative)</span></div>
+    </div>
+    <div class="treewrap">
+      <div class="tree" id="tree" role="group" aria-label="Metric tree"></div>
+      <aside class="defcard" id="defcard" aria-live="polite"></aside>
+    </div>
+    <ul class="tlist" id="tlist" aria-label="Metric tree"></ul>
+    <div class="derived">
+      <p class="dh">Measures built from the tree. Select one to trace what it is built from.</p>
+      <div class="chips" id="dchips" role="group" aria-label="Measures built from the tree"></div>
+    </div>
+  </figure>
+  <p class="closing">A metric layer like this is the foundation for everything else: self-service reporting in Power BI, models that run on governed tables in Snowflake, and AI assistants that answer questions from trusted definitions instead of guessing.</p>
+</section>
+
+<!-- ======================= 6. APPROACH ======================= -->
+<section id="approach" data-title="How I would lead analytics" aria-labelledby="h-approach" tabindex="-1">
+  <div class="chap-head">
+    <div><p class="eyebrow"><b>6</b> Approach</p><h2 id="h-approach">How I would lead analytics</h2></div>
+    <p>The story above is a small version of the work. Here are four principles for leading the function that does it every day.</p>
+  </div>
+  <div class="princ">
+    <div class="pr"><span class="n">1</span><h4>One set of numbers</h4><p>Shared definitions and governed models so finance, sales, product and customer success answer the same question the same way.</p></div>
+    <div class="pr"><span class="n">2</span><h4>Forecasts leaders act on</h4><p>Retention and pipeline models that flag at-risk renewals and expansion opportunities early enough to change the outcome, with honest ranges.</p></div>
+    <div class="pr"><span class="n">3</span><h4>Self-service people actually use</h4><p>Built with the heaviest users first, backed by training and regular showcases of what teams build. Adoption is a change in culture, not a software rollout.</p></div>
+    <div class="pr"><span class="n">4</span><h4>AI that multiplies the team, built on trust</h4><p>Plain-language access to certified data, strong governance and careful stewardship of student data, so analysts spend their time on judgment.</p></div>
+  </div>
+  <p class="closing">And a team that sees itself as a partner to the business, with analysts who understand the customer and leaders who can explain a model to an executive in two minutes.</p>
+</section>
+
+<!-- ======================= 7. ABOUT ======================= -->
+<section class="sec" id="about" data-title="About Steve" aria-labelledby="h-about" tabindex="-1">
+  <div class="col">
+    <p class="eyebrow"><b>7</b> About Steve</p>
+    <h2 id="h-about">Analytics functions, built from the ground up</h2>
+    <p class="lead">I have built central analytics functions three times, at New York University, the University of Colorado Boulder and Syracuse University, and led the build of a cloud data platform as Chief Data Officer at Foundation Housing.</p>
+  </div>
+  <ol class="career" id="career" aria-label="Career, newest first"></ol>
+  <div class="abgrid">
+    <div>
+      <h3>Toolkit</h3>
+      <ul class="tools" aria-label="Toolkit">
+        <li>SQL</li><li>R</li><li>Python</li><li>Tableau</li><li>Oracle Business Intelligence</li><li>Google Cloud and BigQuery</li><li>MongoDB</li><li>Claude and Claude Code</li>
+      </ul>
+      <h3>Training and scholarship</h3>
+      <ul class="train">
+        <li>Doctoral study in higher education at NYU Steinhardt, advanced to candidacy; advanced quantitative coursework including econometrics and structural equation modeling.</li>
+        <li>M.P.A., NYU Wagner; B.S., Finance and Accounting, Syracuse University.</li>
+        <li>Published in <i>The Journal of Higher Education</i> (2016); presented on text analytics at the NACUBO Integrating Analytics Forum (2018).</li>
+      </ul>
+    </div>
+    <aside class="aboutcard" aria-label="Contact">
+      <p class="ac-name">Steve Vassallo</p>
+      <p class="ac-sub">Based in New York and glad to travel.</p>
+      <p class="ac-contact"><a href="mailto:steve.vassallo@foundationhousing.co">steve.vassallo@foundationhousing.co</a><br><a href="https://www.linkedin.com/in/steve-vassallo-1895247/">linkedin.com/in/steve-vassallo-1895247</a></p>
+      <div class="ac-docs"><a class="btn" href="Steve-Vassallo-Resume.pdf">Resume (PDF)</a><a class="btn" href="Steve-Vassallo-Cover-Letter.pdf">Cover letter (PDF)</a></div>
+    </aside>
+  </div>
+</section>
+
+<!-- ======================= 8. SOURCES ======================= -->
+<section class="sec" id="sources" data-title="Sources" aria-labelledby="h-sources" tabindex="-1">
+  <p class="eyebrow"><b>8</b> Sources</p>
+  <h2 id="h-sources">Sources and method</h2>
+  <p class="col note">Every figure on this page comes from a public source below. Derived figures are labeled estimate, and modeling inputs that are not disclosed are labeled assumption.</p>
+  <ol class="sources">
+    <li id="src-1"><a href="https://careers-powerschool.icims.com/jobs/53485/senior-director%2c-data-analytics/job">PowerSchool posting: Senior Director, Data Analytics</a><span>The role&rsquo;s scope and the tools it names.</span></li>
+    <li id="src-2"><a href="https://www.sec.gov/Archives/edgar/data/1835681/000119312521197255/d24413ds1a.htm">Registration statement (S-1/A), 2021</a><span>2019 and 2020 revenue; 109% net revenue retention at March 31, 2021; more than 12,000 customers and over 45 million students.</span></li>
+    <li id="src-3"><a href="https://www.sec.gov/Archives/edgar/data/1835681/000183568123000007/exhibit991-q422earningsrel.htm">Q4 and full-year 2022 results (8-K exhibit)</a><span>2021 and 2022 revenue, subscriptions and support revenue and adjusted EBITDA margin; ARR of $596.2M; net revenue retention of 109.1%; more than 15,000 customers, including over 90 of the top 100 US districts by enrollment.</span></li>
+    <li id="src-4"><a href="https://www.businesswire.com/news/home/20240225048628/en/PowerSchool-Announces-Fourth-Quarter-and-Full-Year-2023-Financial-Results">Q4 and full-year 2023 results (Business Wire)</a>, also filed as an <a href="https://www.sec.gov/Archives/edgar/data/1835681/000183568124000011/exhibit991-q423earningsrel.htm">8-K exhibit</a><span>2023 revenue; ARR of $701.5M, up 18%; net revenue retention of 106.7%; adjusted EBITDA margin of 33.2%; more than 17,000 customers; the 2024 outlook.</span></li>
+    <li id="src-5"><a href="https://www.sec.gov/Archives/edgar/data/1835681/000183568124000099/exhibit991-q224earningsrel.htm">Q2 2024 results (8-K exhibit)</a><span>Q2 2024 adjusted EBITDA margin; over 60 million students and more than 18,000 customers.</span></li>
+    <li id="src-6"><a href="https://www.sec.gov/Archives/edgar/data/1835681/000119312524230179/d94063dex991.htm">Completion of the Bain Capital transaction (8-K exhibit, October 2024)</a><span>Bain Capital ownership; over 60 million students in more than 90 countries.</span></li>
+    <li id="src-7"><a href="https://listedtech.com/blog/powerschool-the-path-to-dominate-the-k-12-market/">PowerSchool: The Path to Dominate the K-12 Market (ListEdTech)</a><span>Acquisition history through 2022 and ownership history.</span></li>
+    <li id="src-8"><a href="https://www.businesswire.com/news/home/20230929927842/en/PowerSchool-Completes-Acquisition-of-SchoolMessenger-a-Leading-Provider-of-K-12-Communication-Solutions-in-North-America">PowerSchool completes acquisition of SchoolMessenger (Business Wire, September 2023)</a><span>The SchoolMessenger acquisition.</span></li>
+    <li id="src-9"><a href="https://marketbrief.edweek.org/marketplace-k-12/k-12-dealmaking-powerschool-acquires-allovue-k-12-budgeting-software/">PowerSchool acquires Allovue (EdWeek Market Brief, January 2024)</a><span>The Allovue acquisition.</span></li>
+    <li id="src-10"><a href="https://www.edsurge.com/news/2021-02-20-hobsons-higher-ed-business-split-and-sold-in-separate-deals-totaling-410m">Hobsons&rsquo; higher ed business split and sold (EdSurge, 2021)</a><span>The Naviance and Intersect acquisition.</span></li>
+    <li id="src-11"><a href="https://nces.ed.gov/programs/digest/d23/tables/dt23_203.10.asp">NCES Digest of Education Statistics, Table 203.10</a><span>Public elementary and secondary enrollment, fall 2010 to fall 2031, projected from fall 2023.</span></li>
+    <li id="src-12"><a href="https://www1.powerschool.com/wp-content/uploads/2025/09/PowerSchool_Brand-Guidelines_2025.pdf">PowerSchool Brand Guidelines 2025</a><span>Colour palette reference only. This page uses no logos or brand marks.</span></li>
+  </ol>
+
+  <details class="methods-d">
+    <summary>Method notes</summary>
+    <ul class="methods">
+      <li><b>Fiscal year</b><span>PowerSchool reported on a calendar-year basis while public (2021 to mid-2024). 2019 and 2020 revenue come from the 2021 registration statement.</span></li>
+      <li><b>ARR bridge (estimate)</b><span>Net expansion = $596.2M &times; (106.7% &minus; 100%) &asymp; $39.9M. The remainder of the $105.3M increase (&asymp; $65.4M) is labeled &ldquo;new customers and acquisitions&rdquo; because the split is not disclosed. The SchoolMessenger acquisition was completed in the fall of 2023 and contributed to 2023 ARR growth.</span></li>
+      <li><b>Sensitivity model</b><span>All three slider defaults are assumptions. The gross revenue retention default (96%) is not a disclosed figure; expansion is set so that default net retention equals the disclosed 106.7%. Each point of gross retention = 1% &times; $701.5M &asymp; $7.0M.</span></li>
+      <li><b>Revenue per customer (estimate)</b><span>$697.7M &divide; 17,000 &asymp; $41K, using &ldquo;more than 17,000 customers&rdquo; for 2023.</span></li>
+      <li><b>Enrollment change (estimate)</b><span>46,890K (2031, projected) &minus; 50,796K (2019) = &minus;3,906K, or &minus;7.7%.</span></li>
+      <li><b>Compound growth (estimate)</b><span>($697.7M &divide; $365.0M)<sup>1/4</sup> &minus; 1 &asymp; 17.6%.</span></li>
+      <li><b>Growth rates</b><span>Year-over-year growth is computed from reported revenue. The 2024 outlook range ($786M to $792M) was given in February 2024 and is compared with 2023 revenue.</span></li>
+      <li><b>Acquisitions</b><span>A selection of acquisitions from 2015 to 2024, plotted by the month each was announced and grouped into capability areas by the product each added. The founding student information system is shown as an open circle and is not counted as an acquisition.</span></li>
+      <li><b>Metric tree</b><span>Definitions are standard recurring-revenue definitions written for this page. Owners, source systems and governance status are illustrative, not PowerSchool&rsquo;s.</span></li>
+    </ul>
+  </details>
+  <p class="src" style="margin-top:28px">Independent analysis from public sources by Steve Vassallo. Not affiliated with or endorsed by PowerSchool.</p>
+</section>
+</main>
+</div>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div><p><b>Independent analysis from public sources by Steve Vassallo. Not affiliated with or endorsed by PowerSchool.</b></p><p>Prepared in December 2026. Every figure comes from a public source and should be validated with company data.</p></div>
+    <div><p>Steve Vassallo, New York<br><a href="mailto:steve.vassallo@foundationhousing.co">steve.vassallo@foundationhousing.co</a><br><a href="https://www.linkedin.com/in/steve-vassallo-1895247/">LinkedIn</a> &nbsp; <a href="Steve-Vassallo-Cover-Letter.pdf">Cover letter (PDF)</a> &nbsp; <a href="Steve-Vassallo-Resume.pdf">Resume (PDF)</a></p><p>Designed and built with Claude Code.</p></div>
+  </div>
+</footer>
+
+<dialog class="toc" id="toc" aria-label="Contents">
+  <div class="toc-top"><span class="brand">Contents</span><button class="btn" type="button" id="tocClose">Close <span aria-hidden="true">&times;</span></button></div>
+  <div class="toc-in">
+    <div class="toc-col"><h5>The data story</h5><ol>
+      <li><a href="#overview"><b><i class="n">0</i>Overview</b><span>Define. Measure. Decide.</span></a></li>
+      <li><a href="#platform"><b><i class="n">1</i>Platform</b><span>A suite assembled over nearly three decades</span></a></li>
+      <li><a href="#growth"><b><i class="n">2</i>Growth</b><span>Recurring revenue at the center</span></a></li>
+      <li><a href="#bridge"><b><i class="n">3</i>ARR bridge</b><span>Where ARR growth comes from, and a model to try</span></a></li>
+      <li><a href="#market"><b><i class="n">4</i>Market</b><span>Fewer students, deeper relationships</span></a></li>
+      <li><a href="#metrics"><b><i class="n">5</i>Metrics</b><span>A metric tree for ARR</span></a></li></ol></div>
+    <div class="toc-col"><h5>The analytics function</h5><ol>
+      <li><a href="#approach"><b><i class="n">6</i>Approach</b><span>How I would lead analytics</span></a></li>
+      <li><a href="#about"><b><i class="n">7</i>About</b><span>Analytics functions, built from the ground up</span></a></li>
+      <li><a href="#sources"><b><i class="n">8</i>Sources</b><span>Sources and method</span></a></li>
+      <li><a href="Steve-Vassallo-Cover-Letter.pdf"><b>Cover letter</b><span>PDF</span></a></li>
+      <li><a href="Steve-Vassallo-Resume.pdf"><b>Resume</b><span>PDF</span></a></li></ol></div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+"use strict";
+
+/* =====================================================================
+   DATA: every figure on the page. Dollar amounts are in $ millions unless
+   noted; fiscal year = calendar year. Numbers in src refer to the Sources
+   list at the bottom of the page. Derived figures are computed below and
+   labeled "estimate" wherever they appear.
+   ===================================================================== */
+const DATA = {
+  asOf: "December 2026",
+  headline: { studentsGlobal: "60M+ (2024)", customers: "18,000+ (2024)", arr2023: 701.5, arrGrowth2023: 0.18, nrrQ4_2023: 1.067 },
+
+  revenue: [
+    { year: 2019, total: 365.0 },
+    { year: 2020, total: 434.9 },
+    { year: 2021, total: 558.6, subsSupport: 477.3 },
+    { year: 2022, total: 630.7, subsSupport: 543.4 },
+    { year: 2023, total: 697.7, subsSupport: 600.2 }
+  ],
+  outlook2024: { low: 786, high: 792, given: "February 2024" },
+  arr: [ { asOf: "2022-12-31", label: "2022", value: 596.2, growth: 0.11, src: 3 }, { asOf: "2023-12-31", label: "2023", value: 701.5, growth: 0.18, src: 4 } ],
+  nrr: [ { asOf: "2021-03-31", label: "Q1 2021", value: 1.09, src: 2 }, { asOf: "2022-12-31", label: "Q4 2022", value: 1.091, src: 3 }, { asOf: "2023-12-31", label: "Q4 2023", value: 1.067, src: 4 } ],
+  adjEbitdaMargin: [ { period: "2021", value: 0.289, src: 3 }, { period: "2022", value: 0.311, src: 3 }, { period: "2023", value: 0.332, src: 4 }, { period: "Q2 2024", value: 0.347, src: 5 } ],
+  customers: [ { year: 2021, value: "12,000+", n: 12000, src: 2 }, { year: 2022, value: "15,000+", n: 15000, src: 3 }, { year: 2023, value: "17,000+", n: 17000, src: 4 }, { year: 2024, value: "18,000+", n: 18000, src: 5 } ],
+  studentsServed: [ { year: 2021, value: "45M+", n: 45, src: 2 }, { year: 2022, value: "50M+", n: 50, src: 3 }, { year: 2023, value: "50M+", n: 50, src: 4 }, { year: 2024, value: "60M+", n: 60, src: 5 } ],
+  topDistricts2022: "over 90 of the top 100 US districts by student enrollment",
+
+  arrBridge2023: { start: 596.2, netExpansion: 39.9, newAndAcquired: 65.4, end: 701.5, estimate: true },
+  sensitivity: { startARR: 701.5, grrDefault: 0.96, expansionDefault: 0.107, newShareDefault: 0.06, onePointGRR: 7.0 },
+
+  // thousands of students, fall; 2023 onward projected (NCES Digest table 203.10)
+  enrollment: [
+    [2010,49484],[2011,49522],[2012,49771],[2013,50045],[2014,50313],[2015,50438],[2016,50615],
+    [2017,50686],[2018,50694],[2019,50796],[2020,49375],[2021,49433],[2022,49618],
+    [2023,49012],[2024,48707],[2025,48228],[2026,47644],[2027,47370],[2028,47184],[2029,47028],[2030,46940],[2031,46890]
+  ],
+  enrollmentProjectedFrom: 2023,
+  revenuePerCustomer2023k: 41, // estimate: 697.7M / 17,000+
+
+  ownership: [
+    { from: 1997, at: 1997, label: "Founded", short: "Founded", note: "PowerSchool’s student information system is created.", src: [7] },
+    { from: 2001, at: 2001.2, label: "Apple", short: "Apple", note: "Apple acquires PowerSchool.", src: [7] },
+    { from: 2006, at: 2006.4, label: "Pearson", short: "Pearson", note: "Pearson acquires PowerSchool.", src: [7] },
+    { from: 2015, at: 2015.6, label: "Vista Equity Partners", short: "Vista Equity Partners", note: "Vista Equity Partners acquires PowerSchool.", src: [7] },
+    { from: 2018, at: 2018.58, label: "Vista and Onex", short: "Vista and Onex", note: "Onex joins Vista as an equal partner.", src: [7] },
+    { from: 2021, at: 2021.57, label: "Public company (NYSE: PWSC)", short: "Public (NYSE: PWSC)", note: "PowerSchool lists on the New York Stock Exchange.", src: [2] },
+    { from: 2024, at: 2024.75, label: "Bain Capital", short: "Bain Capital", note: "Bain Capital acquires PowerSchool, which becomes a private company.", src: [6] }
+  ],
+
+  // capability areas, in the order each first appears; colours from the chart palette
+  areas: [
+    { id: "sis",      name: "Student information", short: "Student info",               c: "#00427C" },
+    { id: "enroll",   name: "Enrollment and registration", short: "Enrollment",       c: "#00B6EF" },
+    { id: "assess",   name: "Assessment and analytics", short: "Assessment",          c: "#2D7EC2" },
+    { id: "sped",     name: "Special education and intervention", short: "Special ed", c: "#8952A1" },
+    { id: "lms",      name: "Learning management", short: "Learning",               c: "#53C0B7" },
+    { id: "erp",      name: "Finance, HR and ERP", short: "Finance and HR",               c: "#F06A32" },
+    { id: "talent",   name: "Talent", short: "Talent",                            c: "#DE4278" },
+    { id: "career",   name: "College and career", short: "College and career",                c: "#F9CE33" },
+    { id: "behavior", name: "Behavior and engagement", short: "Behavior",           c: "#73C26F" },
+    { id: "comms",    name: "Communications", short: "Communications",                    c: "#00AE91" },
+    { id: "budget",   name: "Budgeting", short: "Budgeting",                         c: "#8F9FA6" }
+  ],
+  origin: { year: 1997, month: 6, name: "PowerSchool student information system", area: "sis", adds: "The original product, and the core the suite grew around.", src: [7] },
+
+  // selected acquisitions, by the year and month each was announced
+  acquisitions: [
+    { year: 2015, month: 11, name: "Infosnap", area: "enroll", adds: "Online registration and enrollment forms.", src: [7] },
+    { year: 2016, month: 2,  name: "Interactive Achievement", area: "assess", adds: "Assessment and data analysis tools.", src: [7] },
+    { year: 2016, month: 5,  name: "Tienet", area: "sped", adds: "Special education and intervention management.", src: [7] },
+    { year: 2016, month: 6,  name: "Haiku Learning", area: "lms", adds: "A learning management system.", src: [7] },
+    { year: 2016, month: 8,  name: "SRB Education Solutions", area: "erp", adds: "Finance, payroll and HR systems for school boards in Canada.", src: [7] },
+    { year: 2016, month: 10, name: "Chalkable", area: "sis", adds: "A student information system and behavior tools.", src: [7] },
+    { year: 2016, month: 12, name: "SunGard K-12", area: "erp", adds: "Finance, HR and payroll systems for districts.", note: "Announced in December 2016 and closed in February 2017.", src: [7] },
+    { year: 2018, month: 4,  name: "PeopleAdmin", area: "talent", adds: "Hiring, talent and HR tools for educators.", src: [7] },
+    { year: 2019, month: 10, name: "Schoology", area: "lms", adds: "A learning management system used across K-12.", src: [7] },
+    { year: 2020, month: 10, name: "Hoonuit", area: "assess", adds: "Data management and analytics for districts.", src: [7] },
+    { year: 2021, month: 2,  name: "Naviance and Intersect (from Hobsons)", area: "career", adds: "College and career readiness, and college recruitment.", src: [10, 7] },
+    { year: 2021, month: 11, name: "Kickboard", area: "behavior", adds: "Behavior and social-emotional learning tools.", src: [7] },
+    { year: 2022, month: 1,  name: "Kinvolved", area: "comms", adds: "Attendance outreach and school-to-home messaging.", src: [7] },
+    { year: 2023, month: 7,  name: "SchoolMessenger", area: "comms", adds: "Mass notification and school-to-home communications.", note: "Completed in the fall of 2023.", src: [8] },
+    { year: 2024, month: 1,  name: "Allovue", area: "budget", adds: "Budgeting and financial planning for districts.", src: [9] }
+  ],
+
+  // illustrative definitions for the metric tree (owners, source systems and status are illustrative)
+  metrics: {
+    ARR: { label: "ARR", definition: "Annualized value of active recurring subscription and support contracts at period end.", fx: "ARR = customers × ARR per customer", grain: "Contract line, monthly snapshot", owner: "Finance", source: "Billing and contracts", cadence: "Monthly", gov: "c" },
+    customers: { label: "Customers", definition: "Customer accounts with active recurring contracts at period end.", fx: "End customers = start + new logos − churned logos", grain: "Customer, monthly snapshot", owner: "Finance with Sales Operations", source: "CRM and billing", cadence: "Monthly", gov: "c" },
+    newLogos: { label: "New logos", definition: "Customers with ARR at period end who had none 12 months earlier.", grain: "Customer", owner: "Sales Operations", source: "CRM and ARR snapshots", cadence: "Monthly", gov: "c" },
+    churnedLogos: { label: "Churned logos", definition: "Customers with ARR 12 months ago and none today.", grain: "Customer", owner: "Customer Success", source: "CRM and ARR snapshots", cadence: "Monthly", gov: "c" },
+    arrPerCustomer: { label: "ARR per customer", definition: "ARR divided by customers at period end.", fx: "ARR per customer ≈ students served × products per customer × price per student per product", grain: "Customer, monthly", owner: "Finance", source: "ARR snapshots", cadence: "Monthly", gov: "r" },
+    students: { label: "Students served", definition: "Students enrolled in the schools and districts covered by active contracts.", grain: "Customer, annual count", owner: "Product with Finance", source: "Contracts and student information data", cadence: "Annually, updated each term", gov: "r" },
+    products: { label: "Products per customer", definition: "Distinct products under active contract, averaged across customers.", grain: "Customer and product, monthly", owner: "Product", source: "Billing and contracts", cadence: "Monthly", gov: "r" },
+    price: { label: "Price per student per product", definition: "Annualized contract value per student for one product.", grain: "Contract line", owner: "Finance with Pricing", source: "Billing and contracts", cadence: "Quarterly", gov: "p" },
+    changes: { label: "Changes in ARR", definition: "The bridge from starting ARR to ending ARR over a period.", fx: "End ARR = start + new + expansion − contraction − churn", grain: "Customer and product, monthly", owner: "Finance", source: "ARR snapshots", cadence: "Monthly", gov: "c" },
+    newArr: { label: "New", definition: "ARR from customers who were not customers 12 months earlier.", grain: "Customer and product, monthly", owner: "Sales Operations", source: "ARR snapshots and CRM", cadence: "Monthly", gov: "c" },
+    expansion: { label: "Expansion", definition: "Growth in ARR from existing customers: more products, more students or higher prices.", fx: "Expansion = cross-sell + upsell + price", grain: "Customer and product, monthly", owner: "Finance with Customer Success", source: "ARR snapshots", cadence: "Monthly", gov: "c" },
+    crossSell: { label: "Cross-sell", definition: "ARR from existing customers adding a product they did not have.", grain: "Customer and product, monthly", owner: "Sales Operations", source: "ARR snapshots", cadence: "Monthly", gov: "r" },
+    upsell: { label: "Upsell", definition: "ARR from existing customers adding students, seats or a higher tier of a product they already have.", grain: "Customer and product, monthly", owner: "Sales Operations", source: "ARR snapshots", cadence: "Monthly", gov: "r" },
+    priceUp: { label: "Price", definition: "ARR change from price changes at renewal on the same products and volumes.", grain: "Contract line", owner: "Finance with Pricing", source: "Billing and contracts", cadence: "Quarterly", gov: "p" },
+    contraction: { label: "Contraction", definition: "Decline in ARR from customers who stay: fewer products, fewer students or lower prices.", grain: "Customer and product, monthly", owner: "Customer Success", source: "ARR snapshots", cadence: "Monthly", gov: "r" },
+    churn: { label: "Churn", definition: "ARR lost from customers who leave entirely.", grain: "Customer, monthly", owner: "Customer Success", source: "ARR snapshots", cadence: "Monthly", gov: "c" },
+
+    NRR: { label: "Net revenue retention (NRR)", definition: "ARR today from customers who were customers 12 months ago, divided by their ARR 12 months ago.", fx: "NRR = (start + expansion − contraction − churn) ÷ start, same customers", grain: "Customer, trailing 12 months", owner: "Finance with Customer Success", source: "ARR snapshots", cadence: "Monthly", gov: "c", from: ["ARR","changes","expansion","crossSell","upsell","priceUp","contraction","churn"] },
+    GRR: { label: "Gross revenue retention (GRR)", definition: "Like NRR, but expansion is excluded, so it can never exceed 100%.", fx: "GRR = (start − contraction − churn) ÷ start", grain: "Customer, trailing 12 months", owner: "Customer Success", source: "ARR snapshots", cadence: "Monthly", gov: "c", from: ["ARR","changes","contraction","churn"] },
+    logoChurn: { label: "Logo churn rate", definition: "Customers with ARR 12 months ago and none today, divided by customers 12 months ago.", fx: "Logo churn = churned logos ÷ customers 12 months ago", grain: "Customer", owner: "Customer Success", source: "CRM and ARR snapshots", cadence: "Monthly", gov: "c", from: ["customers","churnedLogos"] },
+    pipelineCoverage: { label: "Pipeline coverage", definition: "Qualified pipeline due to close in a period, divided by the bookings target for that period.", fx: "Coverage = qualified pipeline ÷ bookings target", grain: "Opportunity, by quarter", owner: "Sales Operations", source: "CRM", cadence: "Weekly", gov: "r", from: ["changes","newArr","expansion","crossSell","upsell"] },
+    productAdoption: { label: "Product adoption", definition: "Share of licensed users or students active in a product during the period.", fx: "Adoption = active users or students ÷ licensed", grain: "Customer and product, monthly", owner: "Product", source: "Product usage telemetry", cadence: "Weekly", gov: "p", from: ["arrPerCustomer","students","products"] },
+    customerHealth: { label: "Customer health", definition: "A composite of adoption, support, renewal timing and engagement signals, used to prioritize outreach.", grain: "Customer, weekly", owner: "Customer Success with Analytics", source: "Derived", cadence: "Weekly", gov: "p", from: ["arrPerCustomer","students","products","changes","contraction","churn"] }
+  }
+};
+
+/* =====================================================================
+   Helpers
+   ===================================================================== */
+document.documentElement.classList.add("js");
+const reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const $=id=>document.getElementById(id);
+const NS="http://www.w3.org/2000/svg";
+function el(tag,attrs,parent,text){const n=document.createElementNS(NS,tag);for(const k in attrs)n.setAttribute(k,attrs[k]);if(text!=null)n.textContent=text;if(parent)parent.appendChild(n);return n;}
+function h(tag,cls,parent,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;if(parent)parent.appendChild(n);return n;}
+const C={navy:"#00427C",deep:"#002B52",accent:"#006FB8",cyan:"#00B6EF",blue:"#2D7EC2",gray:"#7D93A6",ink:"#0E1E2C",muted:"#4E6172",rule:"#D3DDE4",faint:"#E7EEF2",pink:"#DE4278",teal:"#00AE91",wash:"#E4F5FC"};
+const widthOf=host=>Math.max(260,Math.round(host.getBoundingClientRect().width)||640);
+function svgIn(host,label){host.querySelectorAll("svg").forEach(s=>s.remove());const s=el("svg",{role:"img","aria-label":label},host);return s;}
+const MINUS="−";
+const f1=v=>v.toFixed(1);
+const pct1=v=>(v*100).toFixed(1)+"%";
+const pctS=v=>(v>=0?"+":MINUS)+(Math.abs(v)*100).toFixed(1)+"%";
+const lerp=(a,b,t)=>a+(b-a)*t;
+const easeIO=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const easeOut=t=>1-Math.pow(1-t,3);
+const MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const WORDS=["zero","one","two","three","four","five","six","seven","eight","nine","ten","eleven","twelve","thirteen","fourteen","fifteen","sixteen","seventeen","eighteen","nineteen","twenty"];
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const SRC={1:"Job posting",2:"2021 registration statement",3:"Q4 and full-year 2022 results",4:"Q4 and full-year 2023 results",5:"Q2 2024 results",6:"Bain Capital transaction filing",7:"ListEdTech",8:"Business Wire, September 2023",9:"EdWeek Market Brief, January 2024",10:"EdSurge, February 2021",11:"NCES Digest, Table 203.10"};
+const srcLine=(ids,pre)=>`<span class="s">${pre?pre+" ":""}Source: ${ids.map(i=>"["+i+"] "+SRC[i]).join("; ")}</span>`;
+const cites=ids=>ids.map(i=>`<a class="cite" href="#src-${i}">${i}</a>`).join("");
+function tween(dur,fn,done){
+  if(reduce){fn(1);if(done)done();return;}
+  const t0=performance.now();
+  const step=now=>{const k=Math.min(1,(now-t0)/dur);fn(easeIO(k));if(k<1)requestAnimationFrame(step);else if(done)done();};
+  requestAnimationFrame(step);
+}
+function setLines(t,lines,x,lh){
+  t.textContent="";
+  lines.forEach((ln,i)=>el("tspan",{x:x,dy:i?lh:0},t,ln));
+}
+
+/* ---------- tooltip: hover, focus or tap ---------- */
+const tip=$("tip");
+let tipOwner=null;
+function showTip(html,r,owner){
+  tip.innerHTML=html; tip.classList.add("on"); tipOwner=owner||null;
+  const tw=tip.offsetWidth, th=tip.offsetHeight;
+  let x=r.left+r.width/2-tw/2; x=Math.max(8,Math.min(innerWidth-tw-8,x));
+  let y=r.top-th-12; if(y<72) y=r.bottom+12;
+  if(y+th>innerHeight-8) y=Math.max(72,innerHeight-th-8);
+  tip.style.transform=`translate(${Math.round(x)}px,${Math.round(y)}px)`;
+}
+function hideTip(){tip.classList.remove("on");tipOwner=null;}
+window.addEventListener("scroll",()=>{if(tip.classList.contains("on"))hideTip();},{passive:true});
+function bindTip(node,html,rect){
+  const show=()=>showTip(typeof html==="function"?html():html,rect?rect():node.getBoundingClientRect(),node);
+  node.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse")show();});
+  node.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse")hideTip();});
+  node.addEventListener("focus",show);
+  node.addEventListener("blur",hideTip);
+  node.addEventListener("pointerup",e=>{if(e.pointerType!=="mouse")show();});
+}
+document.addEventListener("pointerdown",e=>{if(tipOwner&&!tipOwner.contains(e.target))hideTip();},{passive:true});
+addEventListener("scroll",()=>{if(tipOwner&&document.activeElement!==tipOwner)hideTip();},{passive:true});
+addEventListener("keydown",e=>{if(e.key==="Escape")hideTip();});
+
+/* =====================================================================
+   0. Opening: four headline figures that count up once, with sparklines
+   ===================================================================== */
+const HERO=[
+  { to:60, fmt:v=>Math.round(v)+"M+", sr:"More than 60 million", lab:"Students served globally (2024)", src:[5,6], kind:"line",
+    pts:DATA.studentsServed.map(d=>d.n), ax:["2021: 45M+","2024: 60M+"] },
+  { to:18000, fmt:v=>(Math.round(v/100)*100).toLocaleString("en-US")+"+", sr:"More than 18,000", lab:"Customers (2024)", src:[5], kind:"line",
+    pts:DATA.customers.map(d=>d.n), ax:["2021: 12,000+","2024: 18,000+"] },
+  { to:DATA.headline.arr2023, fmt:v=>"$"+v.toFixed(1)+"M", sr:"701.5 million dollars", lab:"Annual recurring revenue (ARR) at the end of 2023, up 18%", src:[4], kind:"bars",
+    pts:DATA.arr.map(d=>d.value), ax:["2022: $596.2M","2023: $701.5M"] },
+  { to:DATA.headline.nrrQ4_2023*100, fmt:v=>v.toFixed(1)+"%", sr:"106.7 percent", lab:"Net revenue retention (Q4 2023)", src:[4], kind:"nrr",
+    pts:DATA.nrr.map(d=>d.value*100), ax:["Q1 2021: 109%","Q4 2023: 106.7%"] }
+];
+const heroEls=[];
+function buildHero(){
+  const ul=$("hfigs");
+  HERO.forEach(f=>{
+    const li=h("li","hf",ul);
+    const b=h("b","",li,f.fmt(reduce?f.to:0)); b.setAttribute("aria-hidden","true");
+    h("span","sr",li,f.sr+": ");
+    const lab=h("span","lab",li); lab.innerHTML=f.lab+cites(f.src);
+    const svg=el("svg",{"aria-hidden":"true"},li);
+    const ax=h("span","sp-ax",li); ax.setAttribute("aria-hidden","true"); f.ax.forEach(t=>{const [yr,v]=t.split(": "); const sp=h("span","",ax); h("i","",sp,yr); sp.append(v);});
+    heroEls.push({f,b,svg});
+  });
+}
+function drawSpark(e,k){
+  const {f,svg}=e, W=Math.max(120,svg.getBoundingClientRect().width||200), H=46, pad=5;
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`); svg.textContent="";
+  const n=f.pts.length, X=i=>pad+(W-2*pad)*(n===1?0:i/(n-1));
+  if(f.kind==="line"){
+    const lo=Math.min(...f.pts)*0.92, hi=Math.max(...f.pts)*1.02, Y=v=>H-4-(v-lo)/(hi-lo)*(H-12);
+    const d=f.pts.map((v,i)=>(i?"L":"M")+X(i).toFixed(1)+" "+Y(v).toFixed(1)).join("");
+    const gid="g"+Math.random().toString(36).slice(2,7);
+    const defs=el("defs",{},svg), lg=el("linearGradient",{id:gid,x1:0,y1:0,x2:0,y2:1},defs);
+    el("stop",{offset:"0","stop-color":"#00B6EF","stop-opacity":".38"},lg); el("stop",{offset:"1","stop-color":"#00B6EF","stop-opacity":"0"},lg);
+    el("path",{d:d+`L${X(n-1)} ${H}L${X(0)} ${H}Z`,fill:`url(#${gid})`,opacity:k},svg);
+    const p=el("path",{d,fill:"none",stroke:"#00B6EF","stroke-width":2.5,"stroke-linejoin":"round","stroke-linecap":"round"},svg);
+    const len=p.getTotalLength(); p.setAttribute("stroke-dasharray",len); p.setAttribute("stroke-dashoffset",len*(1-k));
+    f.pts.forEach((v,i)=>el("circle",{cx:X(i),cy:Y(v),r:i===n-1?4.5:2.6,fill:i===n-1?"#fff":"#00B6EF",stroke:"#00B6EF","stroke-width":i===n-1?2.5:0,opacity:k>=(i/(n-1))*0.98?1:0},svg));
+  } else if(f.kind==="bars"){
+    const hi=Math.max(...f.pts), bw=Math.min(46,(W-2*pad)/n*0.5), gap=(W-2*pad-bw*n)/(n-1||1);
+    f.pts.forEach((v,i)=>{const bh=(v/hi)*(H-6)*k; el("rect",{x:pad+i*(bw+gap),y:H-bh,width:bw,height:bh,rx:3,fill:i===n-1?"#00B6EF":"rgba(0,182,239,.45)"},svg);});
+  } else {
+    const lo=100, hi=110, Y=v=>H-4-(v-lo)/(hi-lo)*(H-12);
+    el("line",{x1:0,x2:W,y1:Y(100),y2:Y(100),stroke:"rgba(255,255,255,.4)","stroke-dasharray":"3 4"},svg);
+    el("text",{x:(X(0)+X(1))/2,y:Y(100)-4,"text-anchor":"middle","font-size":11,fill:"#A9C3D8","font-family":"IBM Plex Sans, sans-serif"},svg,"100%");
+    f.pts.forEach((v,i)=>{const yy=lerp(Y(100),Y(v),k);
+      el("line",{x1:X(i),x2:X(i),y1:Y(100),y2:yy,stroke:"#00B6EF","stroke-width":2.5},svg);
+      el("circle",{cx:X(i),cy:yy,r:i===n-1?4.5:3.2,fill:i===n-1?"#fff":"#00B6EF",stroke:"#00B6EF","stroke-width":i===n-1?2.5:0},svg);});
+  }
+}
+let heroDone=reduce;
+function runHero(){
+  if(reduce){heroEls.forEach(e=>{e.b.textContent=e.f.fmt(e.f.to);drawSpark(e,1);});return;}
+  heroEls.forEach(e=>drawSpark(e,0));
+  const t0=performance.now()+250, dur=1500, lag=110;
+  const step=now=>{
+    let all=true;
+    heroEls.forEach((e,i)=>{const k=Math.max(0,Math.min(1,(now-t0-i*lag)/dur)); if(k<1)all=false; const q=easeOut(k); e.b.textContent=e.f.fmt(e.f.to*q); drawSpark(e,q);});
+    if(!all) requestAnimationFrame(step); else {heroDone=true;heroEls.forEach(e=>e.b.textContent=e.f.fmt(e.f.to));}
+  };
+  requestAnimationFrame(step);
+}
+
+/* =====================================================================
+   1. How the platform was built: ownership eras and acquisitions
+   ===================================================================== */
+const AREAS=DATA.areas, areaOf=id=>AREAS.find(a=>a.id===id);
+const T0=1997, TB=2015, T1=2025.9, BK=0.34;
+const xPct=y=>100*(y<TB?(y-T0)/(TB-T0)*BK:BK+(y-TB)/(T1-TB)*(1-BK));
+const ACQ=DATA.acquisitions.map((a,i)=>Object.assign({},a,{i,t:a.year+(a.month-0.5)/12}));
+const ORIGIN=Object.assign({},DATA.origin,{t:DATA.origin.year+0.5,origin:true});
+const filter=new Set();
+let dots=[], cumTrack=null, selAcq=null;
+const whenOf=q=>q.origin?"Founded in 1997":"Announced "+MONTHS[q.month-1]+" "+q.year;
+function acqTip(q){const a=areaOf(q.area);return `<span class="t"><i class="k" style="background:${a.c}"></i>${q.name}</span>${whenOf(q)} · ${a.name}<br>${q.adds}${q.note?"<br>"+q.note:""}${srcLine(q.src)}`;}
+function buildChips(){
+  const bar=$("chips"); bar.textContent="";
+  const all=h("button","chip all",bar); all.type="button"; all.innerHTML=`All areas <em>${ACQ.length}</em>`; all.dataset.area="";
+  all.addEventListener("click",()=>{filter.clear();applyFilter();});
+  AREAS.forEach(a=>{
+    const n=ACQ.filter(q=>q.area===a.id).length;
+    const b=h("button","chip",bar); b.type="button"; b.style.setProperty("--c",a.c); b.dataset.area=a.id;
+    b.innerHTML=`<i></i>${a.name} <em>${n}</em>`;
+    b.setAttribute("aria-label",`${a.name}, ${n} acquisition${n===1?"":"s"}`);
+    b.addEventListener("click",()=>{if(filter.has(a.id))filter.delete(a.id);else filter.add(a.id);if(filter.size===AREAS.length)filter.clear();applyFilter();});
+  });
+}
+function buildTimeline(){
+  const tl=$("tl"); tl.textContent=""; dots=[];
+  const grid=h("div","tl-grid",tl); grid.setAttribute("aria-hidden","true");
+  [1997,2001,2006,2010].forEach(y=>{const i=h("i","",grid);i.style.left=xPct(y)+"%";});
+  for(let y=2015;y<=2025;y++){const i=h("i",y===2015?"brk":"",grid);i.style.left=xPct(y)+"%";}
+  /* ownership band */
+  const own=h("div","tl-row tl-own",tl); h("div","tl-lab",own,"Ownership");
+  const ot=h("div","tl-track",own); ot.setAttribute("role","group"); ot.setAttribute("aria-label","Ownership eras");
+  const O=DATA.ownership;
+  O.forEach((o,i)=>{
+    const to=i<O.length-1?O[i+1].from:T1, toTxt=i<O.length-1?String(O[i+1].from):"today";
+    const b=h("button","era"+(i===O.length-1?" now":""),ot,o.short); b.type="button";
+    b.style.left=xPct(o.from)+"%"; b.style.width=(xPct(to)-xPct(o.from))+"%";
+    b.setAttribute("aria-label",`${o.label}, ${o.from} to ${toTxt}. ${o.note}`);
+    bindTip(b,()=>`<span class="t">${o.label}</span>${o.from} to ${toTxt}. ${o.note}${srcLine(o.src)}`);
+  });
+  /* year axis */
+  const ax=h("div","tl-row tl-axis",tl); h("div","tl-lab",ax,"Year"); const at=h("div","tl-track",ax); at.setAttribute("aria-hidden","true");
+  [1997,2001,2006,2010].forEach(y=>{const s=h("span","tick",at,String(y));s.style.left=xPct(y)+"%";});
+  for(let y=2015;y<=2025;y++){const s=h("span","tick"+(y===2015?" maj":""),at,String(y));s.style.left=xPct(y)+"%";}
+  /* one lane per capability area */
+  AREAS.forEach(a=>{
+    const row=h("div","tl-row lane",tl); row.dataset.area=a.id; row.style.setProperty("--c",a.c);
+    const lab=h("div","tl-lab",row); h("i","",lab); h("span","ln",lab,a.name); h("span","ls",lab,a.short||a.name);
+    const tr=h("div","tl-track",row); tr.setAttribute("role","group"); tr.setAttribute("aria-label",a.name);
+    const items=ACQ.filter(q=>q.area===a.id); if(ORIGIN.area===a.id) items.unshift(ORIGIN);
+    items.forEach(q=>{
+      const d=h("button","dot"+(q.origin?" origin":""),tr); d.type="button"; d.style.left=xPct(q.t)+"%";
+      d.setAttribute("aria-label",`${q.name}. ${whenOf(q)}. ${a.name}. ${q.adds}`);
+      d.setAttribute("aria-pressed","false");
+      bindTip(d,()=>acqTip(q));
+      d.addEventListener("click",()=>selectAcq(q));
+      d.addEventListener("focus",()=>selectAcq(q));
+      dots.push({q,d,row});
+    });
+  });
+  /* running total */
+  const cum=h("div","tl-row tl-cum",tl); const cl=h("div","tl-lab",cum); cl.innerHTML="Running total";
+  cumTrack=h("div","tl-track",cum); cumTrack.setAttribute("aria-hidden","true");
+}
+function drawCum(){
+  cumTrack.textContent="";
+  const list=ACQ.filter(q=>!filter.size||filter.has(q.area)).sort((a,b)=>a.t-b.t);
+  const max=ACQ.length, svg=el("svg",{viewBox:"0 0 1000 100",preserveAspectRatio:"none"},cumTrack);
+  const X=t=>xPct(t)*10, Y=n=>100-n/max*92;
+  const step=pts=>{let d=`M${X(T0)} ${Y(0)}`;pts.forEach(([t,n])=>{d+=`H${X(t).toFixed(1)}V${Y(n).toFixed(1)}`;});return d+`H${X(T1-0.15)}`;};
+  const acc=list.map((q,i)=>[q.t,i+1]);
+  const dA=step(acc);
+  el("path",{d:dA+`V100H${X(T0)}Z`,fill:"rgba(0,111,184,.12)"},svg);
+  el("path",{d:dA,fill:"none",stroke:C.accent,"stroke-width":2.5,"vector-effect":"non-scaling-stroke"},svg);
+  const lab1=h("span","cumlab",cumTrack,`${list.length} acquisition${list.length===1?"":"s"}`); lab1.style.color=C.accent;
+  lab1.style.left=xPct(T1-0.2)+"%"; lab1.style.top=(8+(Y(list.length)/100)*(cumTrack.clientHeight-14)-10)+"px";
+  if(!filter.size){
+    const seen=new Set([ORIGIN.area]); const ar=[];
+    list.forEach(q=>{if(!seen.has(q.area)){seen.add(q.area);ar.push([q.t,seen.size]);}});
+    const dB=`M${X(ORIGIN.t)} ${Y(1)}`+ar.map(([t,n])=>`H${X(t).toFixed(1)}V${Y(n).toFixed(1)}`).join("")+`H${X(T1-0.15)}`;
+    el("path",{d:dB,fill:"none",stroke:C.navy,"stroke-width":2,"stroke-dasharray":"5 4","vector-effect":"non-scaling-stroke"},svg);
+    const lab2=h("span","cumlab",cumTrack,`${seen.size} capability areas`); lab2.style.color=C.navy;
+    lab2.style.left=xPct(T1-0.2)+"%"; lab2.style.top=(8+(Y(seen.size)/100)*(cumTrack.clientHeight-14)+10)+"px";
+  }
+}
+function applyFilter(){
+  document.querySelectorAll("#chips .chip").forEach(c=>{const id=c.dataset.area;c.setAttribute("aria-pressed",String(id?filter.has(id):filter.size===0));});
+  dots.forEach(({q,d,row})=>{const on=!filter.size||filter.has(q.area);d.classList.toggle("off",!on);d.tabIndex=on?0:-1;if(on)d.removeAttribute("aria-hidden");else d.setAttribute("aria-hidden","true");row.classList.toggle("off",!on);});
+  const list=ACQ.filter(q=>!filter.size||filter.has(q.area));
+  const areas=new Set(list.map(q=>q.area)).size;
+  $("counter").innerHTML=`<span>Capability areas:<b>${areas}</b></span><span aria-hidden="true">·</span><span>Acquisitions:<b>${list.length}</b></span>`;
+  drawCum();
+}
+function selectAcq(q){
+  selAcq=q;
+  dots.forEach(({q:x,d})=>d.setAttribute("aria-pressed",String(x===q)));
+  const a=areaOf(q.area), box=$("acq"); box.style.setProperty("--c",a.c);
+  box.innerHTML=`<p class="ar"><i></i>${a.name}</p><h4>${q.name}</h4><p class="when">${whenOf(q)}${q.origin?"":" \u00b7 "+eraAt(q.t)}</p><p class="what">${q.adds}</p><p class="nt">${q.note?q.note+" ":""}Source${q.src.length>1?"s":""}:${cites(q.src)}</p>`;
+}
+function eraAt(t){const O=DATA.ownership;let e=O[0];O.forEach(o=>{if(t>=o.at)e=o;});return (e.label.startsWith("Public")?"public company":e.label)+" era";}
+function insight(){
+  const n=ACQ.length, m=new Set(ACQ.map(q=>q.area)).size;
+  $("insightText").innerHTML=`${cap(WORDS[n]||String(n))} acquisitions across ${WORDS[m]||m} capability areas means many ways of counting a customer, a student and a dollar. A shared metric layer is what turns a suite into one picture.`;
+}
+const tlwrap=$("tlwrap"), tlscroll=$("tlscroll");
+function scrollState(){
+  const can=tlscroll.scrollWidth>tlscroll.clientWidth+4;
+  tlwrap.classList.toggle("can",can);
+  tlwrap.classList.toggle("end",tlscroll.scrollLeft+tlscroll.clientWidth>=tlscroll.scrollWidth-8);
+}
+tlscroll.addEventListener("scroll",scrollState,{passive:true});
+
+/* =====================================================================
+   2. The growth engine: revenue with a Dollars / Growth rates toggle
+   ===================================================================== */
+const OUT=DATA.outlook2024;
+const REVX=DATA.revenue.map((r,i,a)=>Object.assign({},r,{gT:i?r.total/a[i-1].total-1:null,gS:(i&&r.subsSupport&&a[i-1].subsSupport)?r.subsSupport/a[i-1].subsSupport-1:null}));
+const LASTREV=REVX[REVX.length-1].total;
+const OUTG={lo:OUT.low/LASTREV-1,hi:OUT.high/LASTREV-1};
+const CAGR=Math.pow(LASTREV/REVX[0].total,1/(REVX.length-1))-1;
+const revSrc=y=>y<=2020?[2]:y<=2022?[3]:[4];
+let revMode="usd", RV=null;
+
+function revLayout(W){const narrow=W<560;return {W,narrow,H:narrow?300:370,L:narrow?40:52,R:4,T:36,B:narrow?44:42};}
+function revGeom(mode,Lo){
+  const {W,narrow,H,L,R,T,B}=Lo, pw=W-L-R, ph=H-T-B, n=REVX.length+1, slot=pw/n, base=T+ph, usd=mode==="usd";
+  const max=usd?850:0.32, y=v=>T+(1-v/max)*ph, cx=i=>L+slot*i+slot/2;
+  const bw=usd?Math.min(narrow?30:66,slot*.62):Math.min(narrow?32:104,slot*.8);
+  const G={r:{},t:{},y,cx,slot,base,bw};
+  REVX.forEach((r,i)=>{
+    const x0=cx(i)-bw/2;
+    if(usd){
+      G.r["t"+i]={x:x0,y:y(r.total),w:bw,h:base-y(r.total)};
+      G.r["s"+i]=r.subsSupport?{x:x0,y:y(r.subsSupport),w:bw,h:base-y(r.subsSupport)}:{x:x0,y:base,w:bw,h:0};
+      G.t["l"+i]={x:cx(i),y:y(r.total)-8,t:narrow?"$"+Math.round(r.total):"$"+f1(r.total)+"M",o:1,f:C.ink};
+      G.t["m"+i]=r.subsSupport&&!narrow?{x:cx(i),y:y(r.subsSupport)+19,t:"$"+f1(r.subsSupport)+"M",o:1,f:"#fff"}:{x:cx(i),y:base-6,t:"",o:0,f:"#fff"};
+    } else if(r.gT==null){
+      G.r["t"+i]={x:x0,y:base,w:bw,h:0}; G.r["s"+i]={x:cx(i),y:base,w:0,h:0};
+      G.t["l"+i]={x:cx(i),y:base-8,t:"Base year",o:1,f:C.muted}; G.t["m"+i]={x:cx(i),y:base,t:"",o:0,f:C.ink};
+    } else if(r.gS==null){
+      G.r["t"+i]={x:x0,y:y(r.gT),w:bw,h:base-y(r.gT)}; G.r["s"+i]={x:cx(i),y:base,w:0,h:0};
+      G.t["l"+i]={x:cx(i),y:y(r.gT)-8,t:"+"+pct1(r.gT),o:1,f:C.ink}; G.t["m"+i]={x:cx(i),y:base,t:"",o:0,f:C.ink};
+    } else {
+      const hw=bw/2-1.5;
+      G.r["t"+i]={x:x0,y:y(r.gT),w:hw,h:base-y(r.gT)}; G.r["s"+i]={x:x0+hw+3,y:y(r.gS),w:hw,h:base-y(r.gS)};
+      G.t["l"+i]={x:x0+hw/2,y:y(r.gT)-8,t:"+"+pct1(r.gT),o:1,f:C.ink};
+      G.t["m"+i]={x:x0+hw+3+hw/2,y:y(r.gS)-8,t:"+"+pct1(r.gS),o:narrow?0:1,f:C.navy};
+    }
+  });
+  const i=REVX.length, x0=cx(i)-bw/2;
+  if(usd){
+    G.r.o={x:x0,y:y(OUT.low),w:bw,h:base-y(OUT.low)}; G.r.ob={x:x0-4,y:y(OUT.high),w:bw+8,h:Math.max(3,y(OUT.low)-y(OUT.high))};
+    G.t.ol={x:cx(i),y:y(OUT.high)-9,t:narrow?["$786 to","$792"]:["$786M to $792M"],o:1,f:C.ink};
+  } else {
+    G.r.o={x:x0,y:y(OUTG.lo),w:bw,h:base-y(OUTG.lo)}; G.r.ob={x:x0-4,y:y(OUTG.hi),w:bw+8,h:Math.max(3,y(OUTG.lo)-y(OUTG.hi))};
+    G.t.ol={x:cx(i),y:y(OUTG.hi)-9,t:narrow?["+12.7 to","+13.5%"]:["+12.7% to +13.5%"],o:1,f:C.ink};
+  }
+  return G;
+}
+function mixG(A,B,k){
+  const G={r:{},t:{}};
+  for(const key in B.r){const a=A.r[key]||B.r[key],b=B.r[key];G.r[key]={x:lerp(a.x,b.x,k),y:lerp(a.y,b.y,k),w:lerp(a.w,b.w,k),h:lerp(a.h,b.h,k)};}
+  for(const key in B.t){const a=A.t[key]||B.t[key],b=B.t[key];G.t[key]={x:lerp(a.x,b.x,k),y:lerp(a.y,b.y,k),t:k<.5?a.t:b.t,f:k<.5?a.f:b.f,o:k<.5?a.o*(1-2*k):b.o*(2*k-1)};}
+  return G;
+}
+function applyG(els,G){
+  for(const key in G.r){const n=els[key];if(!n)continue;const r=G.r[key];n.setAttribute("x",r.x.toFixed(2));n.setAttribute("y",r.y.toFixed(2));n.setAttribute("width",Math.max(0,r.w).toFixed(2));n.setAttribute("height",Math.max(0,r.h).toFixed(2));}
+  for(const key in G.t){const n=els[key];if(!n)continue;const t=G.t[key];
+    const lines=Array.isArray(t.t)?t.t:[t.t];
+    if(n.__t!==lines.join("|")){setLines(n,lines,t.x.toFixed(2),14);n.__t=lines.join("|");}
+    n.setAttribute("x",t.x.toFixed(2)); n.querySelectorAll("tspan").forEach(s=>s.setAttribute("x",t.x.toFixed(2)));
+    n.setAttribute("y",(t.y-(lines.length-1)*14).toFixed(2)); n.setAttribute("opacity",Math.max(0,Math.min(1,t.o)).toFixed(3)); n.setAttribute("fill",t.f||C.ink);}
+}
+function revTip(i){
+  if(i===REVX.length) return `<span class="t">2024 outlook</span>Total revenue of <b>$${OUT.low}M to $${OUT.high}M</b>, given in ${OUT.given}<br>${pctS(OUTG.lo)} to ${pctS(OUTG.hi)} over 2023 (computed)${srcLine([4])}`;
+  const r=REVX[i];
+  let s=`<span class="t">${r.year}</span>Total revenue <b>$${f1(r.total)}M</b>${r.gT!=null?` (${pctS(r.gT)} on ${r.year-1})`:""}<br>`;
+  s+=r.subsSupport?`Subscriptions and support <b>$${f1(r.subsSupport)}M</b>${r.gS!=null?` (${pctS(r.gS)})`:""}<br>Other revenue $${f1(r.total-r.subsSupport)}M`:"The source does not split this year’s revenue.";
+  return s+srcLine(revSrc(r.year));
+}
+function revAria(i){
+  if(i===REVX.length) return `2024 outlook given in ${OUT.given}: $${OUT.low} million to $${OUT.high} million, ${pct1(OUTG.lo)} to ${pct1(OUTG.hi)} growth. Source 4.`;
+  const r=REVX[i];
+  return `${r.year}: total revenue $${f1(r.total)} million${r.gT!=null?", up "+pct1(r.gT):""}${r.subsSupport?`; subscriptions and support $${f1(r.subsSupport)} million${r.gS!=null?", up "+pct1(r.gS):""}`:""}. Source ${revSrc(r.year).join(", ")}.`;
+}
+function drawRev(){
+  const host=$("chRev"), Lo=revLayout(widthOf(host)), {W,H,L,T,narrow}=Lo;
+  const svg=svgIn(host,"Revenue by year, 2019 to 2023, with the 2024 outlook range. Values are in the table below the chart.");
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  const defs=el("defs",{},svg), pat=el("pattern",{id:"hatch",width:7,height:7,patternUnits:"userSpaceOnUse",patternTransform:"rotate(45)"},defs);
+  el("rect",{width:7,height:7,fill:"#fff"},pat); el("rect",{width:2.6,height:7,fill:C.blue},pat);
+  const gAx=el("g",{class:"ax"},svg); gAx.style.transition="opacity .3s";
+  const els={};
+  REVX.forEach((r,i)=>{els["t"+i]=el("rect",{rx:3,fill:r.subsSupport?C.blue:C.gray},svg);els["s"+i]=el("rect",{rx:3,fill:C.navy},svg);});
+  els.o=el("rect",{rx:3,fill:"url(#hatch)",stroke:C.blue,"stroke-width":1.5},svg);
+  els.ob=el("rect",{rx:2,fill:C.accent},svg);
+  const tAttrs={"text-anchor":"middle","font-size":narrow?12:13.5,"font-weight":600,"font-variant-numeric":"tabular-nums"};
+  REVX.forEach((r,i)=>{els["l"+i]=el("text",tAttrs,svg);els["m"+i]=el("text",Object.assign({},tAttrs,{"font-size":narrow?11:12.5}),svg);});
+  els.ol=el("text",Object.assign({},tAttrs,{"font-weight":500}),svg);
+  /* compound growth annotations */
+  const G0=revGeom("usd",Lo), G1=revGeom("pct",Lo);
+  const gU=el("g",{},svg), gP=el("g",{},svg); gU.style.transition=gP.style.transition="opacity .45s";
+  {const yb=G0.y(792), xa=G0.cx(0)-G0.bw/2, xb=G0.cx(4)+G0.bw/2;
+   el("path",{d:`M${xa} ${yb+7}V${yb}H${xb}V${yb+7}`,fill:"none",stroke:C.accent,"stroke-width":1.6},gU);
+   el("text",{x:(xa+xb)/2,y:yb-7,"text-anchor":"middle","font-size":narrow?12:13.5,"font-weight":600,fill:C.accent,"paint-order":"stroke",stroke:"#fff","stroke-width":4},gU,narrow?"≈17.6% a year (estimate)":"Compound growth ≈17.6% a year, 2019 to 2023 (estimate)");}
+  {const yl=G1.y(CAGR), xb=G1.cx(4)+G1.slot/2;
+   el("line",{x1:L,x2:xb,y1:yl,y2:yl,stroke:C.accent,"stroke-width":2,"stroke-dasharray":"6 5"},gP);
+   el("text",{x:xb-2,y:narrow?yl+16:yl-7,"text-anchor":"end","font-size":narrow?11.5:13,"font-weight":600,fill:C.accent,"paint-order":"stroke",stroke:"#fff","stroke-width":4},gP,narrow?"≈17.6% compound (estimate)":"2019 to 2023 compound rate ≈17.6% (estimate)");}
+  /* x labels */
+  REVX.forEach((r,i)=>el("text",{x:G0.cx(i),y:G0.base+22,"text-anchor":"middle","font-size":narrow?12.5:14.5,"font-weight":500,fill:C.ink},svg,String(r.year)));
+  {const t=el("text",{x:G0.cx(REVX.length),y:G0.base+22,"text-anchor":"middle","font-size":narrow?12.5:14.5,"font-weight":500,fill:C.ink},svg); setLines(t,["2024",narrow?"range":"outlook"],G0.cx(REVX.length),16);}
+  /* hit areas for hover, focus and tap */
+  const hits=[];
+  for(let i=0;i<=REVX.length;i++){
+    const hr=el("rect",{class:"hit",x:L+G0.slot*i+2,y:T-6,width:G0.slot-4,height:H-T-Lo.B+6,rx:8,fill:"transparent",tabindex:0,role:"img"},svg);
+    bindTip(hr,()=>revTip(i),()=>{const b=hr.getBoundingClientRect(),G=RV.G,key=i===REVX.length?"ob":"t"+i,sr=svg.getBoundingClientRect(),sc=sr.width/W;const top=sr.top+(G.r[key].y-12)*sc;return {left:b.left,width:b.width,top,bottom:top+24};});
+    hits.push(hr);
+  }
+  RV={svg,els,Lo,gAx,gU,gP,hits,G:revGeom(revMode,Lo)};
+  drawRevAxis(revMode);
+  setRevStatic(revMode);
+  applyG(els,RV.G);
+}
+function drawRevAxis(mode){
+  const {gAx,Lo}=RV, G=revGeom(mode,Lo); gAx.textContent="";
+  const ticks=mode==="usd"?[0,200,400,600,800]:[0,0.1,0.2,0.3];
+  ticks.forEach(v=>{const y=G.y(v);
+    el("line",{x1:Lo.L,x2:Lo.W-Lo.R,y1:y,y2:y,stroke:v===0?C.ink:C.faint,"stroke-width":v===0?1.2:1},gAx);
+    el("text",{x:Lo.L-8,y:y+4.5,"text-anchor":"end","font-size":Lo.narrow?11.5:13,fill:C.muted},gAx,mode==="usd"?(v?"$"+v:"0"):Math.round(v*100)+"%");});
+}
+function setRevStatic(mode){
+  const usd=mode==="usd";
+  REVX.forEach((r,i)=>RV.els["t"+i].setAttribute("fill",usd?(r.subsSupport?C.blue:C.gray):C.blue));
+  RV.gU.style.opacity=usd?1:0; RV.gP.style.opacity=usd?0:1;
+  RV.hits.forEach((hr,i)=>hr.setAttribute("aria-label",revAria(i)));
+  $("revSub").textContent=usd?"$ millions, calendar years. Hover, tap or tab to a bar for its value and source.":"Growth over the prior year, computed from reported revenue. Hover, tap or tab to a bar for its value and source.";
+  $("revLegend").innerHTML=usd
+    ?`<span><i style="--c:${C.navy}"></i>Subscriptions and support</span><span><i style="--c:${C.blue}"></i>Other revenue</span><span><i style="--c:${C.gray}"></i>Total (2019 and 2020, not split)</span><span><i class="hatch" style="--c:${C.blue}"></i>2024 outlook range given in February 2024</span>`
+    :`<span><i style="--c:${C.blue}"></i>Total revenue growth</span><span><i style="--c:${C.navy}"></i>Subscriptions and support growth</span><span><i class="hatch" style="--c:${C.blue}"></i>2024 outlook range given in February 2024</span><span><i class="dash" style="--c:${C.accent}"></i>Compound rate, 2019 to 2023 (estimate)</span>`;
+  $("msArr").textContent=usd?"$ millions at December 31. Hover or tap for sources.":"Growth over the prior year, as reported.";
+}
+function setRevMode(mode){
+  if(mode===revMode) return;
+  $("mUsd").setAttribute("aria-pressed",String(mode==="usd")); $("mPct").setAttribute("aria-pressed",String(mode==="pct"));
+  const from=RV.G, to=revGeom(mode,RV.Lo); revMode=mode;
+  RV.gAx.style.opacity=0;
+  setTimeout(()=>{drawRevAxis(mode);RV.gAx.style.opacity=1;},reduce?0:260);
+  setRevStatic(mode);
+  tween(720,k=>applyG(RV.els,mixG(from,to,k)),()=>{RV.G=to;applyG(RV.els,to);});
+  RV.G=to;
+  MINIS.forEach(m=>m.setMode(mode));
+}
+$("mUsd").addEventListener("click",()=>setRevMode("usd"));
+$("mPct").addEventListener("click",()=>setRevMode("pct"));
+
+/* ---------- small multiples ---------- */
+function MiniBars(host,cfg){
+  let Lo=null, G=null, els=null, mode="usd";
+  function geom(m){
+    const {W}=Lo, H=150, L=6, R=6, T=26, B=28, ph=H-T-B, n=cfg.items.length, slot=(W-L-R)/n, bw=Math.min(56,slot*.56), base=T+ph;
+    const usd=m==="usd"||cfg.fixed, lo=cfg.min||0, max=usd?cfg.maxU:cfg.maxP;
+    const y=v=>T+(1-(v-lo)/(max-lo))*ph;
+    const g={r:{},t:{},base,slot,L,T,H,y};
+    cfg.items.forEach((it,i)=>{const v=usd?it.u:it.p, cx=L+slot*i+slot/2;
+      g.r["b"+i]={x:cx-bw/2,y:y(v),w:bw,h:base-y(v)};
+      g.t["v"+i]={x:cx,y:y(v)-7,t:usd?it.fu:it.fp,o:1,f:C.ink};});
+    return g;
+  }
+  function draw(){
+    Lo={W:widthOf(host)}; G=geom(mode); els={};
+    const svg=svgIn(host,cfg.label); svg.setAttribute("viewBox",`0 0 ${Lo.W} ${G.H}`);
+    if(cfg.hatch){const defs=el("defs",{},svg),p=el("pattern",{id:"mh"+cfg.id,width:6,height:6,patternUnits:"userSpaceOnUse",patternTransform:"rotate(45)"},defs);el("rect",{width:6,height:6,fill:"#fff"},p);el("rect",{width:2.4,height:6,fill:cfg.color},p);}
+    el("line",{x1:0,x2:Lo.W,y1:G.base,y2:G.base,stroke:C.ink,"stroke-width":1.2},svg);
+    if(cfg.min){el("text",{x:0,y:G.base-5,"font-size":11.5,fill:C.muted},svg,"100%");}
+    cfg.items.forEach((it,i)=>{
+      const last=cfg.hatch&&i===cfg.items.length-1;
+      els["b"+i]=el("rect",{rx:3,fill:last?`url(#mh${cfg.id})`:(i===cfg.items.length-1?cfg.color:cfg.color2||cfg.color),stroke:last?cfg.color:"none","stroke-width":1.5},svg);
+      els["v"+i]=el("text",{"text-anchor":"middle","font-size":13,"font-weight":600,"font-variant-numeric":"tabular-nums"},svg);
+      el("text",{x:G.L+G.slot*i+G.slot/2,y:G.base+19,"text-anchor":"middle","font-size":13,fill:C.muted},svg,it.k);
+      const hr=el("rect",{class:"hit",x:G.L+G.slot*i+2,y:4,width:G.slot-4,height:G.base,rx:6,fill:"transparent",tabindex:0,role:"img","aria-label":it.aria},svg);
+      bindTip(hr,()=>it.tip);
+    });
+    applyG(els,G);
+  }
+  function setMode(m){if(cfg.fixed){mode=m;return;}const from=G,to=geom(m);mode=m;tween(720,k=>applyG(els,mixG(from,to,k)),()=>{G=to;});G=to;}
+  return {draw,setMode};
+}
+const ARRm=DATA.arr, NRRm=DATA.nrr, MAR=DATA.adjEbitdaMargin;
+const MINIS=[
+  MiniBars($("chArr"),{id:"a",label:"ARR at year end: $596.2 million in 2022, up 11 percent, and $701.5 million in 2023, up 18 percent.",maxU:820,maxP:0.22,color:C.navy,color2:C.blue,
+    items:ARRm.map(d=>({k:d.label,u:d.value,p:d.growth,fu:"$"+f1(d.value)+"M",fp:"+"+Math.round(d.growth*100)+"%",
+      aria:`ARR at the end of ${d.label}: $${f1(d.value)} million, up ${Math.round(d.growth*100)} percent. Source ${d.src}.`,
+      tip:`<span class="t">ARR, end of ${d.label}</span><b>$${f1(d.value)}M</b>, up ${Math.round(d.growth*100)}% on the prior year${srcLine([d.src])}`}))}),
+  MiniBars($("chNrr"),{id:"n",fixed:true,min:1,label:"Net revenue retention: 109 percent at Q1 2021, 109.1 percent at Q4 2022, 106.7 percent at Q4 2023.",maxU:1.115,color:C.teal,color2:"#5CC9B5",
+    items:NRRm.map(d=>({k:d.label,u:d.value,fu:(p=>(p%1===0?p.toFixed(0):p.toFixed(1))+"%")(Math.round(d.value*1000)/10),
+      aria:`Net revenue retention, ${d.label}: ${(d.value*100).toFixed(1)} percent. Source ${d.src}.`,
+      tip:`<span class="t">Net revenue retention, ${d.label}</span><b>${(d.value*100).toFixed(1)}%</b>: existing customers’ ARR grew ${((d.value-1)*100).toFixed(1)}% net of churn and contraction${srcLine([d.src])}`}))}),
+  MiniBars($("chMargin"),{id:"m",fixed:true,hatch:true,label:"Adjusted EBITDA margin: 28.9 percent in 2021, 31.1 percent in 2022, 33.2 percent in 2023 and 34.7 percent in Q2 2024.",maxU:0.42,color:C.navy,color2:C.navy,
+    items:MAR.map(d=>({k:d.period,u:d.value,fu:pct1(d.value),
+      aria:`Adjusted EBITDA margin, ${d.period}: ${pct1(d.value)}. Source ${d.src}.`,
+      tip:`<span class="t">Adjusted EBITDA margin, ${d.period}</span><b>${pct1(d.value)}</b>${d.period.startsWith("Q")?" for the quarter":" for the year"}${srcLine([d.src])}`}))})
+];
+
+/* =====================================================================
+   3. ARR bridge (estimate) and the sensitivity model
+   ===================================================================== */
+const BR=DATA.arrBridge2023;
+function drawBridge(){
+  const host=$("chBridge"), W=widthOf(host), narrow=W<600;
+  const H=narrow?310:350, L=narrow?44:56, R=narrow?6:150, T=30, B=narrow?50:56, pw=W-L-R, ph=H-T-B, base=T+ph;
+  const lo=500, hi=720, y=v=>T+(1-(v-lo)/(hi-lo))*ph, slot=pw/4, bw=Math.min(118,slot*.62), cx=i=>L+slot*i+slot/2;
+  const svg=svgIn(host,`ARR bridge, estimate. ARR was $${BR.start} million at the end of 2022. Net expansion from existing customers added about $${BR.netExpansion} million. New customers and acquisitions added about $${BR.newAndAcquired} million. ARR was $${BR.end} million at the end of 2023.`);
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  [500,550,600,650,700].forEach(v=>{el("line",{x1:L,x2:W-R,y1:y(v),y2:y(v),stroke:v===500?C.ink:C.faint,"stroke-width":v===500?1.2:1},svg);el("text",{x:L-8,y:y(v)+4.5,"text-anchor":"end","font-size":narrow?11.5:13,fill:C.muted},svg,"$"+v+(narrow?"":"M"));});
+  const m1=BR.start+BR.netExpansion;
+  const S=[
+    {k:["End of 2022"],ks:["End 2022"],a:lo,b:BR.start,c:C.navy,v:"$"+f1(BR.start)+"M",tot:1,tip:`<span class="t">ARR, end of 2022</span><b>$${f1(BR.start)}M</b>, as reported${srcLine([3])}`},
+    {k:["Net expansion from","existing customers"],ks:["Net","expansion"],a:BR.start,b:m1,c:C.teal,v:"+$"+f1(BR.netExpansion)+"M",tip:`<span class="t">Net expansion from existing customers</span><b>≈ +$${f1(BR.netExpansion)}M</b> (estimate)<br>$${f1(BR.start)}M × (106.7% ${MINUS} 100%), using the Q4 2023 net revenue retention rate${srcLine([3,4])}`},
+    {k:["New customers","and acquisitions"],ks:["New and","acquired"],a:m1,b:BR.end,c:C.cyan,v:"+$"+f1(BR.newAndAcquired)+"M",tip:`<span class="t">New customers and acquisitions</span><b>≈ +$${f1(BR.newAndAcquired)}M</b> (estimate): the rest of the $${f1(BR.end-BR.start)}M increase. The split is not disclosed; SchoolMessenger joined in the fall of 2023.${srcLine([4,8])}`},
+    {k:["End of 2023"],ks:["End 2023"],a:lo,b:BR.end,c:C.navy,v:"$"+f1(BR.end)+"M",tot:1,tip:`<span class="t">ARR, end of 2023</span><b>$${f1(BR.end)}M</b>, up 18%, as reported${srcLine([4])}`}
+  ];
+  S.forEach((s,i)=>{
+    const x0=cx(i)-bw/2, yt=y(s.b), yb=y(s.a);
+    const g=el("g",{},svg);
+    el("rect",{x:x0,y:yt,width:bw,height:yb-yt,rx:4,fill:s.c},g);
+    if(s.tot){const zz=base-12;let d=`M${x0-1} ${zz}`;for(let k=0;k<=6;k++){d+=`L${(x0+bw*k/6).toFixed(1)} ${zz+(k%2?-5:0)}`;}el("path",{d,fill:"none",stroke:"#fff","stroke-width":3},g);}
+    el("text",{x:cx(i),y:yt-9,"text-anchor":"middle","font-size":narrow?12.5:15,"font-weight":600,fill:C.ink,"font-variant-numeric":"tabular-nums"},g,narrow?s.v.replace(".0M","M"):s.v);
+    const lab=el("text",{x:cx(i),y:base+20,"text-anchor":"middle","font-size":narrow?12:14,"font-weight":500,fill:C.ink},svg); setLines(lab,narrow?s.ks:s.k,cx(i),narrow?14:16);
+    if(i<3){const nx=cx(i+1)-bw/2, yy=y(s.b); el("line",{x1:x0+bw,x2:nx,y1:yy,y2:yy,stroke:C.muted,"stroke-width":1.2,"stroke-dasharray":"3 3"},svg);}
+    const hr=el("rect",{class:"hit",x:cx(i)-slot/2+2,y:T-10,width:slot-4,height:ph+10,rx:8,fill:"transparent",tabindex:0,role:"img","aria-label":s.tip.replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim()},svg);
+    bindTip(hr,()=>s.tip,()=>{const r=hr.getBoundingClientRect(),sc=r.width/(slot-4);const top=r.top+(yt-(T-10)-14)*sc;return {left:r.left,width:r.width,top,bottom:top+20};});
+  });
+  if(!narrow){
+    const x=cx(3)+bw/2+18, ya=y(BR.start), yb2=y(BR.end);
+    el("path",{d:`M${x-6} ${ya}H${x}V${yb2}H${x-6}`,fill:"none",stroke:C.accent,"stroke-width":1.8},svg);
+    const t=el("text",{x:x+10,y:(ya+yb2)/2-10,"font-size":14,"font-weight":600,fill:C.accent},svg); setLines(t,["+$"+f1(BR.end-BR.start)+"M","in 2023, up 18%"],x+10,18);
+  }
+  /* share of the increase */
+  const inc=BR.end-BR.start, s1=BR.netExpansion/inc, s2=BR.newAndAcquired/inc;
+  $("share").innerHTML=`<p class="sh-h">Share of the 2023 increase <span class="tag">Estimate</span></p>
+    <div class="bar" role="img" aria-label="Share of the 2023 ARR increase, estimate: about ${Math.round(s1*100)} percent from existing customers and about ${Math.round(s2*100)} percent from new customers and acquisitions."><span style="width:${(s1*100).toFixed(1)}%;background:${C.teal}">≈${Math.round(s1*100)}%</span><span style="width:${(s2*100).toFixed(1)}%;background:${C.cyan};color:${C.deep}">≈${Math.round(s2*100)}%</span></div>
+    <div class="keys"><span><i style="--c:${C.teal}"></i>Existing customers, through net expansion</span><span><i style="--c:${C.cyan}"></i>New customers and acquisitions</span></div>`;
+}
+
+/* ---------- sensitivity model ---------- */
+const SN=DATA.sensitivity, sG=$("sGrr"), sE=$("sExp"), sN=$("sNew");
+const pv=v=>(Math.round(v*1000)/10)+"%";
+function readM(){return {grr:+sG.value/100,exp:+sE.value/100,nw:+sN.value/100};}
+function runM(m){const s=SN.startARR, next=s*(m.grr+m.exp)+s*m.nw;return {start:s,next,nrr:m.grr+m.exp,growth:next/s-1,lost:s*(1-m.grr),expd:s*m.exp,newd:s*m.nw};}
+const DEFR=runM({grr:SN.grrDefault,exp:SN.expansionDefault,nw:SN.newShareDefault});
+let heat=null;
+function updateModel(){
+  const m=readM(), r=runM(m);
+  [[sG,"oGrr",m.grr],[sE,"oExp",m.exp],[sN,"oNew",m.nw]].forEach(([s,o,v])=>{
+    s.style.setProperty("--p",((s.value-s.min)/(s.max-s.min)*100)+"%");
+    $(o).textContent=pv(v); s.setAttribute("aria-valuetext",(Math.round(v*1000)/10)+" percent");});
+  $("rArr").textContent="$"+f1(r.next)+"M";
+  $("rNrr").textContent=pct1(r.nrr);
+  $("rGr").textContent=pctS(r.growth);
+  const dA=r.next-DEFR.next, dN=(r.nrr-1.067)*100, dG=(r.growth-DEFR.growth)*100;
+  $("dArr").textContent=Math.abs(dA)<0.05?"At the defaults":(dA>0?"+":MINUS)+"$"+f1(Math.abs(dA))+"M vs defaults";
+  $("dNrr").textContent=Math.abs(dN)<0.05?"Matches Q4 2023 (disclosed)":(dN>0?"+":MINUS)+Math.abs(dN).toFixed(1)+" pts vs Q4 2023";
+  $("dGr").textContent=Math.abs(dG)<0.05?"At the defaults":(dG>0?"+":MINUS)+Math.abs(dG).toFixed(1)+" pts vs defaults";
+  updateHeat(m,r); drawWf(r);
+}
+[sG,sE,sN].forEach(s=>s.addEventListener("input",updateModel));
+$("resetModel").addEventListener("click",()=>{sG.value=SN.grrDefault*100;sE.value=SN.expansionDefault*100;sN.value=SN.newShareDefault*100;updateModel();});
+
+const HG={g:Array.from({length:10},(_,i)=>0.90+i*0.01),n:Array.from({length:11},(_,j)=>0.15-j*0.015)};
+function heatColor(v){
+  const mix=(a,b,t)=>a.map((x,i)=>Math.round(x+(b[i]-x)*t));
+  if(v<0){const t=Math.min(1,-v/0.10);return "rgb("+mix([251,233,239],[222,66,120],t)+")";}
+  const S=[[0,[233,245,251]],[0.08,[140,205,238]],[0.16,[45,126,194]],[0.26,[0,66,124]]];
+  for(let i=1;i<S.length;i++){if(v<=S[i][0]){const t=(v-S[i-1][0])/(S[i][0]-S[i-1][0]);return "rgb("+mix(S[i-1][1],S[i][1],t)+")";}}
+  return "rgb(0,52,100)";
+}
+function drawHeatBase(){
+  const host=$("chHeat"), W=widthOf(host), narrow=W<420;
+  const L=narrow?38:44, R=6, T=26, B=44, cw=(W-L-R)/10, ch=Math.min(32,Math.max(23,cw*.8)), H=T+ch*11+B;
+  const svg=svgIn(host,""); svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  el("text",{x:0,y:13,"font-size":12.5,"font-weight":600,fill:C.muted},svg,"New customer ARR ↓");
+  const gx=g=>L+cw*((g-0.90)/0.01+0.5), gy=n=>T+ch*((0.15-n)/0.015+0.5);
+  const cells=[];
+  HG.n.forEach((n,j)=>{
+    if(j%2===0) el("text",{x:L-7,y:gy(n)+4.5,"text-anchor":"end","font-size":12,fill:C.muted},svg,Math.round(n*100)+"%");
+    HG.g.forEach((g,i)=>{
+      const r=el("rect",{class:"cell",x:L+cw*i+1,y:T+ch*j+1,width:cw-2,height:ch-2,rx:3},svg);
+      const t=el("text",{x:gx(g),y:gy(n)+4,"text-anchor":"middle","font-size":narrow?10:11.5,"font-weight":500,"pointer-events":"none","font-variant-numeric":"tabular-nums"},svg);
+      r.addEventListener("click",()=>{sG.value=Math.round(g*100);sN.value=Math.round(n*1000)/10;updateModel();});
+      bindTip(r,()=>{const e=+sE.value/100, gr=g+e+n-1;return `<span class="t">${pctS(gr)} ARR growth</span>Gross retention ${pv(g)}, new customer ARR ${pv(n)}, expansion ${pv(e)} <span class="s">All assumptions. Tap to use these settings.</span>`;});
+      cells.push({r,t,g,n});
+    });
+  });
+  HG.g.forEach((g,i)=>{if(!narrow||i%2===0)el("text",{x:gx(g),y:T+ch*11+16,"text-anchor":"middle","font-size":12,fill:C.muted},svg,Math.round(g*100)+"%");});
+  el("text",{x:L+cw*5,y:T+ch*11+36,"text-anchor":"middle","font-size":12.5,"font-weight":600,fill:C.muted},svg,"Gross revenue retention →");
+  const over=el("g",{"pointer-events":"none"},svg);
+  heat={svg,cells,over,gx,gy,L,T,cw,ch};
+}
+function updateHeat(m,r){
+  if(!heat) return;
+  heat.cells.forEach(c=>{const v=c.g+m.exp+c.n-1;c.r.setAttribute("fill",heatColor(v));c.t.setAttribute("fill",(v>=0.12||v<-0.065)?"#fff":C.ink);c.t.textContent=(v<0?MINUS:"")+Math.abs(Math.round(v*100));});
+  const {over,gx,gy}=heat; over.textContent="";
+  /* the 18% line: a staircase along cell edges; cells above it show 18 or more */
+  const {L,T,cw,ch}=heat; let d="", prev=null;
+  for(let i=0;i<10;i++){
+    const g=HG.g[i]; let k=0;
+    HG.n.forEach(n=>{if(Math.round((g+m.exp+n-1)*100)>=18)k++;});
+    const y=T+ch*k, x0=L+cw*i, x1=L+cw*(i+1);
+    d+=(prev===null?`M${x0},${y}`:`V${y}`)+`H${x1}`; prev=y;
+  }
+  el("path",{d,fill:"none",stroke:"#fff","stroke-width":6,"stroke-linejoin":"round","stroke-linecap":"round"},over);
+  el("path",{d,fill:"none",stroke:C.ink,"stroke-width":2.5,"stroke-linejoin":"round","stroke-linecap":"round"},over);
+  const x=gx(m.grr), y=gy(m.nw);
+  el("circle",{cx:x,cy:y,r:12,fill:"none",stroke:"#fff","stroke-width":5},over);
+  el("circle",{cx:x,cy:y,r:12,fill:"none",stroke:C.pink,"stroke-width":2.5},over);
+  heat.svg.setAttribute("aria-label",`Heat map of next-year ARR growth across gross revenue retention from 90 to 99 percent and new customer ARR from 0 to 15 percent, at ${pv(m.exp)} expansion. At your settings, growth is ${pct1(r.growth)}.`);
+}
+function drawWf(r){
+  const host=$("chWf"), W=widthOf(host), narrow=W<640;
+  const labW=narrow?0:290, rowH=narrow?56:44, bh=narrow?20:24, T=6, rows=5, H=T+rows*rowH+28, valW=74;
+  const lo=600, hi=940, x=v=>labW+(v-lo)/(hi-lo)*(W-labW-valW);
+  const svg=svgIn(host,`From $${f1(r.start)} million ARR: minus $${f1(r.lost)} million lost to churn and contraction, plus $${f1(r.expd)} million expansion, plus $${f1(r.newd)} million new customer ARR, equals $${f1(r.next)} million next year.`);
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  [600,700,800,900].forEach(v=>{el("line",{x1:x(v),x2:x(v),y1:T,y2:T+rows*rowH,stroke:C.faint},svg);el("text",{x:x(v),y:H-8,"text-anchor":"middle","font-size":12,fill:C.muted},svg,"$"+v+"M");});
+  const a1=r.start-r.lost, a2=a1+r.expd;
+  const R=[
+    {k:"ARR at the end of 2023",a:lo,b:r.start,c:C.navy,v:"$"+f1(r.start)+"M",tot:1},
+    {k:"Lost to churn and contraction",a:a1,b:r.start,c:C.pink,v:MINUS+"$"+f1(r.lost)+"M"},
+    {k:"Expansion from retained customers",a:a1,b:a2,c:C.teal,v:"+$"+f1(r.expd)+"M"},
+    {k:"New customer ARR",a:a2,b:r.next,c:C.cyan,v:"+$"+f1(r.newd)+"M"},
+    {k:"Next-year ARR",a:lo,b:r.next,c:C.accent,v:"$"+f1(r.next)+"M",tot:1}
+  ];
+  const conn=[r.start,a1,a2,r.next];
+  R.forEach((row,i)=>{
+    const y0=T+i*rowH, by=narrow?y0+24:y0+(rowH-bh)/2;
+    el("text",{x:narrow?0:labW-14,y:narrow?y0+16:by+bh/2+5,"text-anchor":narrow?"start":"end","font-size":narrow?13.5:15,"font-weight":row.tot?600:500,fill:C.ink},svg,row.k);
+    el("rect",{x:x(row.a),y:by,width:Math.max(2,x(row.b)-x(row.a)),height:bh,rx:3,fill:row.c},svg);
+    if(row.tot){const zx=x(lo)+10;el("path",{d:`M${zx} ${by-1}L${zx-4} ${by+bh*.33}L${zx+4} ${by+bh*.66}L${zx} ${by+bh+1}`,fill:"none",stroke:"#fff","stroke-width":3},svg);}
+    el("text",{x:x(row.b)+8,y:by+bh/2+5,"font-size":narrow?13:14.5,"font-weight":600,fill:C.ink,"font-variant-numeric":"tabular-nums"},svg,row.v);
+    if(i<4){const cxv=x(conn[i]);el("line",{x1:cxv,x2:cxv,y1:by+bh,y2:by+rowH+(narrow?0:0),stroke:C.muted,"stroke-width":1.2,"stroke-dasharray":"2 3"},svg);}
+  });
+}
+
+/* =====================================================================
+   4. The market: public school enrollment, actual and projected
+   ===================================================================== */
+const EN=DATA.enrollment.map(([y,v])=>({y,v,p:y>=DATA.enrollmentProjectedFrom}));
+const PEAK=EN.find(d=>d.y===2019), LAST=EN[EN.length-1];
+let enrIdx=EN.indexOf(PEAK), ENR=null;
+const mil=v=>(v/1000).toFixed(2)+"M";
+function enrText(d){const ch=d.v-PEAK.v;return `Fall ${d.y}${d.p?" (projected)":""}: ${mil(d.v)} students${d.y===2019?", the peak":`, ${ch<0?MINUS:"+"}${(Math.abs(ch)/1000).toFixed(2)}M (${pctS(ch/PEAK.v)}) vs 2019`}`;}
+function drawEnroll(){
+  const host=$("chEnroll"), W=widthOf(host), narrow=W<600;
+  const H=narrow?290:360, L=narrow?40:50, R=narrow?10:20, T=30, B=34, pw=W-L-R, ph=H-T-B;
+  const x0=2010, x1=2031, yl=46000, yh=51500;
+  const X=y=>L+(y-x0)/(x1-x0)*pw, Y=v=>T+(1-(v-yl)/(yh-yl))*ph;
+  const svg=svgIn(host,""); svg.removeAttribute("role"); svg.setAttribute("aria-hidden","true"); svg.setAttribute("viewBox",`0 0 ${W} ${H}`); svg.style.touchAction="pan-y";
+  const defs=el("defs",{},svg), lg=el("linearGradient",{id:"enrg",x1:0,y1:0,x2:0,y2:1},defs);
+  el("stop",{offset:"0","stop-color":C.navy,"stop-opacity":".16"},lg); el("stop",{offset:"1","stop-color":C.navy,"stop-opacity":"0"},lg);
+  /* projected region */
+  const px=X(2022.5);
+  el("rect",{x:px,y:T-6,width:W-R-px,height:ph+6,fill:C.wash},svg);
+  el("text",{x:px+8,y:T+10,"font-size":12.5,"font-weight":600,fill:C.accent},svg,"Projected (NCES)");
+  for(let v=46000;v<=51000;v+=1000){el("line",{x1:L,x2:W-R,y1:Y(v),y2:Y(v),stroke:v===46000?C.ink:"rgba(14,30,44,.08)","stroke-width":v===46000?1.2:1},svg);el("text",{x:L-8,y:Y(v)+4.5,"text-anchor":"end","font-size":narrow?11.5:13,fill:C.muted},svg,(v/1000)+"M");}
+  [2010,2013,2016,2019,2022,2025,2028,2031].forEach(y=>{if(narrow&&[2013,2025].includes(y))return;el("text",{x:X(y),y:H-10,"text-anchor":"middle","font-size":narrow?11.5:13,fill:C.muted},svg,String(y));});
+  const act=EN.filter(d=>!d.p), pro=EN.filter(d=>d.p||d.y===2022);
+  const path=a=>a.map((d,i)=>(i?"L":"M")+X(d.y).toFixed(1)+" "+Y(d.v).toFixed(1)).join("");
+  el("path",{d:path(act)+`L${X(2022)} ${Y(yl)}L${X(2010)} ${Y(yl)}Z`,fill:"url(#enrg)"},svg);
+  el("path",{d:path(act),fill:"none",stroke:C.navy,"stroke-width":3,"stroke-linejoin":"round"},svg);
+  el("path",{d:path(pro),fill:"none",stroke:C.navy,"stroke-width":3,"stroke-dasharray":"7 6","stroke-linejoin":"round"},svg);
+  EN.forEach(d=>el("circle",{cx:X(d.y),cy:Y(d.v),r:d===PEAK||d===LAST?5.5:3,fill:d.p?"#fff":C.navy,stroke:C.navy,"stroke-width":d.p?2:0},svg));
+  /* annotations: the 2019 peak, the 2031 projection and the gap */
+  el("line",{x1:X(2019),x2:X(2031),y1:Y(PEAK.v),y2:Y(PEAK.v),stroke:C.muted,"stroke-width":1.2,"stroke-dasharray":"2 4"},svg);
+  el("text",{x:X(2019),y:Y(PEAK.v)-13,"text-anchor":"middle","font-size":narrow?12.5:14,"font-weight":600,fill:C.ink,"paint-order":"stroke",stroke:"#fff","stroke-width":4},svg,"2019 peak: "+(PEAK.v/1000).toFixed(1)+"M");
+  const ax=X(2031)-(narrow?4:6);
+  el("path",{d:`M${ax} ${Y(PEAK.v)+4}V${Y(LAST.v)-9}`,stroke:C.pink,"stroke-width":2,fill:"none"},svg);
+  el("path",{d:`M${ax-5} ${Y(LAST.v)-14}L${ax} ${Y(LAST.v)-7}L${ax+5} ${Y(LAST.v)-14}`,stroke:C.pink,"stroke-width":2,fill:"none"},svg);
+  const drop=LAST.v-PEAK.v;
+  const at=el("text",{x:ax-10,y:narrow?Y(PEAK.v)+20:(Y(PEAK.v)+Y(LAST.v))/2-6,"text-anchor":"end","font-size":narrow?12.5:14,"font-weight":600,fill:"#B0255A","paint-order":"stroke",stroke:C.wash,"stroke-width":4},svg);
+  setLines(at,[MINUS+(Math.abs(drop)/1000).toFixed(1)+"M students ("+MINUS+(Math.abs(drop)/PEAK.v*100).toFixed(1)+"%)","2019 to 2031, estimate"],ax-10,17);
+  el("text",{x:X(2031),y:Y(LAST.v)+22,"text-anchor":"end","font-size":narrow?12.5:14,"font-weight":600,fill:C.ink,"paint-order":"stroke",stroke:C.wash,"stroke-width":4},svg,"2031: "+(LAST.v/1000).toFixed(1)+"M");
+  /* crosshair */
+  const cross=el("g",{opacity:0},svg);
+  const cl=el("line",{y1:T-6,y2:T+ph,stroke:C.ink,"stroke-width":1},cross);
+  const cc=el("circle",{r:7,fill:C.accent,stroke:"#fff","stroke-width":3},cross);
+  ENR={svg,X,Y,cross,cl,cc,W};
+  const hostEl=host;
+  const show=(i,fromKey)=>{enrIdx=i;const d=EN[i];cl.setAttribute("x1",X(d.y));cl.setAttribute("x2",X(d.y));cc.setAttribute("cx",X(d.y));cc.setAttribute("cy",Y(d.v));cross.setAttribute("opacity",1);
+    hostEl.setAttribute("aria-valuenow",d.y);hostEl.setAttribute("aria-valuetext",enrText(d));
+    const sr=svg.getBoundingClientRect(), sc=sr.width/W, px=sr.left+X(d.y)*sc, py=sr.top+Y(d.v)*sc;
+    showTip(`<span class="t">Fall ${d.y}${d.p?" (projected)":""}</span><b>${mil(d.v)}</b> students<br>${d.y===2019?"The peak year":`${pctS((d.v-PEAK.v)/PEAK.v)} vs the 2019 peak`}${srcLine([11])}`,{left:px-1,width:2,top:py-8,bottom:py+8},hostEl);};
+  const nearest=cx=>{const sr=svg.getBoundingClientRect(),xv=(cx-sr.left)/(sr.width/W);let best=0,bd=1e9;EN.forEach((d,i)=>{const dd=Math.abs(X(d.y)-xv);if(dd<bd){bd=dd;best=i;}});return best;};
+  svg.addEventListener("pointermove",e=>show(nearest(e.clientX)));
+  svg.addEventListener("pointerdown",e=>show(nearest(e.clientX)));
+  svg.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse"){cross.setAttribute("opacity",0);hideTip();}});
+}
+(function(){
+  const host=$("chEnroll");
+  host.tabIndex=0; host.setAttribute("role","slider"); host.setAttribute("aria-label","Public school enrollment by fall year. Use the arrow keys to move between years.");
+  host.setAttribute("aria-valuemin","2010"); host.setAttribute("aria-valuemax","2031"); host.setAttribute("aria-valuenow","2019"); host.setAttribute("aria-valuetext",enrText(PEAK));
+  host.style.outlineOffset="6px";
+  const move=i=>showAt(Math.max(0,Math.min(EN.length-1,i)));
+  function showAt(i){enrIdx=i;const d=EN[i],{X,Y,cl,cc,cross,svg,W}=ENR;cl.setAttribute("x1",X(d.y));cl.setAttribute("x2",X(d.y));cc.setAttribute("cx",X(d.y));cc.setAttribute("cy",Y(d.v));cross.setAttribute("opacity",1);
+    host.setAttribute("aria-valuenow",d.y);host.setAttribute("aria-valuetext",enrText(d));
+    const sr=svg.getBoundingClientRect(),sc=sr.width/W,px=sr.left+X(d.y)*sc,py=sr.top+Y(d.v)*sc;
+    showTip(`<span class="t">Fall ${d.y}${d.p?" (projected)":""}</span><b>${mil(d.v)}</b> students<br>${d.y===2019?"The peak year":`${pctS((d.v-PEAK.v)/PEAK.v)} vs the 2019 peak`}${srcLine([11])}`,{left:px-1,width:2,top:py-8,bottom:py+8},host);}
+  host.addEventListener("keydown",e=>{
+    const k=e.key; let i=enrIdx;
+    if(k==="ArrowRight"||k==="ArrowUp")i++; else if(k==="ArrowLeft"||k==="ArrowDown")i--; else if(k==="Home")i=0; else if(k==="End")i=EN.length-1; else return;
+    e.preventDefault(); move(i);});
+  host.addEventListener("focus",()=>showAt(enrIdx));
+  host.addEventListener("blur",()=>{ENR.cross.setAttribute("opacity",0);hideTip();});
+})();
+
+/* =====================================================================
+   5. One set of numbers: the metric tree
+   ===================================================================== */
+const M=DATA.metrics;
+const TREE={id:"ARR",kids:[
+  {id:"customers",kids:[{id:"newLogos"},{id:"churnedLogos"}]},
+  {id:"arrPerCustomer",kids:[{id:"students"},{id:"products"},{id:"price"}]},
+  {id:"changes",kids:[{id:"newArr"},{id:"expansion",kids:[{id:"crossSell"},{id:"upsell"},{id:"priceUp"}]},{id:"contraction"},{id:"churn"}]}
+]};
+const DERIVED=["NRR","GRR","logoChurn","pipelineCoverage","productAdoption","customerHealth"];
+const PARENT={}, DEPTH={}, NODES=[];
+(function walk(n,p,d){PARENT[n.id]=p;DEPTH[n.id]=d;NODES.push(n);(n.kids||[]).forEach(k=>walk(k,n.id,d+1));})(TREE,null,0);
+const GOVN={c:["Certified","c","✓"],r:["In review","r","R"],p:["Proposed","p","P"]};
+const govBadge=id=>{const g=GOVN[M[id].gov];return `<i class="gb ${g[1]}" aria-hidden="true">${g[2]}</i><span class="sr">, ${g[0]}</span>`;};
+let tsel={type:"node",id:"ARR"}, govOn=false;
+const ancestors=id=>{const a=[];let p=PARENT[id];while(p){a.push(p);p=PARENT[p];}return a;};
+function litSet(){
+  const s=new Set();
+  if(tsel.type==="none") return s;
+  if(tsel.type==="node"){s.add(tsel.id);ancestors(tsel.id).forEach(a=>s.add(a));}
+  else{(M[tsel.id].from||[]).forEach(id=>{s.add(id);ancestors(id).forEach(a=>s.add(a));});}
+  return s;
+}
+function cardHTML(){
+  const id=tsel.id, d=M[id], derived=tsel.type==="derived", g=GOVN[d.gov];
+  const kind=derived?"Built from the tree":(id==="ARR"?"The root measure":"Part of "+M[PARENT[id]].label);
+  return `<p class="kind">${kind}${govOn?` <span class="gov"><i class="gb ${g[1]}" aria-hidden="true">${g[2]}</i>${g[0]} (illustrative)</span>`:""}</p>
+    <h4>${d.label}</h4><p class="def">${d.definition}</p>${d.fx?`<p class="fx">${d.fx}</p>`:""}
+    <dl><dt>Grain</dt><dd>${d.grain}</dd><dt>Owner</dt><dd>${d.owner} <small>(illustrative)</small></dd><dt>Source system</dt><dd>${d.source} <small>(illustrative)</small></dd><dt>Refresh</dt><dd>${d.cadence}</dd></dl>
+    ${derived?`<p class="uses">Built from: ${d.from.map(x=>M[x].label).join(", ")}.</p>`:""}`;
+}
+let treeEls={};
+function layoutTree(){
+  const tree=$("tree"); tree.textContent=""; treeEls={};
+  const W=tree.getBoundingClientRect().width||900;
+  if(W<10){renderTree();return;}
+  const CX=[0,.19,.45,.74].map(f=>Math.round(f*W)), NW=CX.map((x,i)=>Math.min(i===0?150:230,(i<3?CX[i+1]:W+24)-x-26)), rowH=W<900?54:48, gap=16;
+  let y=rowH/2, first=true; const Y={};
+  (function place(n,d){
+    if(d===1&&!first) y+=gap; if(d===1) first=false;
+    if(!n.kids){Y[n.id]=y;y+=rowH;return;}
+    n.kids.forEach(k=>place(k,d+1));
+    Y[n.id]=(Y[n.kids[0].id]+Y[n.kids[n.kids.length-1].id])/2;
+  })(TREE,0);
+  const Ht=y-rowH/2+8; tree.style.height=Ht+"px";
+  const svg=el("svg",{class:"links","aria-hidden":"true"},tree); svg.setAttribute("viewBox",`0 0 ${W} ${Ht}`);
+  NODES.forEach(n=>{
+    const d=DEPTH[n.id], b=h("button","tn"+(d===0?" root":d===1?" d1":""),tree); b.type="button";
+    b.style.left=CX[d]+"px"; b.style.top=Y[n.id]+"px"; b.style.width=NW[d]+"px";
+    b.innerHTML=`<span>${M[n.id].label}</span>${govBadge(n.id)}`;
+    b.addEventListener("click",()=>{tsel={type:"node",id:n.id};renderTree();});
+    treeEls[n.id]={b,x:CX[d],y:Y[n.id],w:NW[d]};
+  });
+  NODES.forEach(n=>{if(!PARENT[n.id])return;const p=treeEls[PARENT[n.id]],c=treeEls[n.id];
+    const x1=p.x+p.w, x2=c.x, xm=(x1+x2)/2;
+    c.path=el("path",{d:`M${x1} ${p.y}C${xm} ${p.y},${xm} ${c.y},${x2} ${c.y}`},svg);});
+  renderTree();
+}
+function buildTList(){
+  const ul=$("tlist"); ul.textContent="";
+  (function add(n,parent){
+    const li=h("li","",parent); li.dataset.id=n.id;
+    const row=h("div","tli",li);
+    const tg=h("button","tg"+(n.kids?"":" sp"),row); tg.type="button";
+    if(n.kids){tg.setAttribute("aria-label","Show or hide the parts of "+M[n.id].label);}else{tg.tabIndex=-1;tg.setAttribute("aria-hidden","true");}
+    const nb=h("button","nb",row); nb.type="button"; nb.innerHTML=`<span>${M[n.id].label}</span>${govBadge(n.id)}`;
+    nb.setAttribute("aria-expanded","false");
+    nb.addEventListener("click",()=>{tsel=(tsel.type==="node"&&tsel.id===n.id)?{type:"none",id:null}:{type:"node",id:n.id};renderTree(true);});
+    if(n.kids){
+      const sub=h("ul","",li); const open=DEPTH[n.id]<1||n.id!=="expansion"&&DEPTH[n.id]<2;
+      sub.hidden=!open; tg.textContent=open?MINUS:"+"; tg.setAttribute("aria-expanded",String(open));
+      tg.addEventListener("click",()=>{sub.hidden=!sub.hidden;tg.textContent=sub.hidden?"+":MINUS;tg.setAttribute("aria-expanded",String(!sub.hidden));});
+      n.kids.forEach(k=>add(k,sub));
+    }
+  })(TREE,ul);
+}
+function renderTree(fromList){
+  const lit=litSet(), tree=$("tree");
+  tree.classList.toggle("tracing",tsel.type==="derived");
+  for(const id in treeEls){const e=treeEls[id];
+    e.b.setAttribute("aria-pressed",String(tsel.type==="node"&&tsel.id===id));
+    e.b.classList.toggle("lit",lit.has(id)&&!(tsel.type==="node"&&tsel.id===id));
+    if(e.path) e.path.classList.toggle("on",lit.has(id)&&lit.has(PARENT[id]));}
+  document.querySelectorAll("#dchips .dchip").forEach(c=>c.setAttribute("aria-pressed",String(tsel.type==="derived"&&tsel.id===c.dataset.id)));
+  const card=$("defcard");
+  if(tsel.type!=="none") card.innerHTML=cardHTML();
+  /* phone list */
+  document.querySelectorAll("#tlist .defcard").forEach(x=>x.remove());
+  document.querySelectorAll("#tlist li").forEach(li=>{
+    const id=li.dataset.id, nb=li.querySelector(":scope > .tli .nb");
+    nb.setAttribute("aria-expanded",String(tsel.type==="node"&&tsel.id===id));
+    nb.classList.toggle("lit",tsel.type==="derived"&&lit.has(id));
+    if(tsel.type==="node"&&tsel.id===id){const c=document.createElement("div");c.className="defcard";c.innerHTML=cardHTML();li.querySelector(":scope > .tli").after(c);}
+  });
+  if(tsel.type==="derived"||fromList){
+    lit.forEach(id=>{ancestors(id).concat([id]).forEach(a=>{const li=document.querySelector(`#tlist li[data-id="${a}"]`);if(!li)return;const sub=li.querySelector(":scope > ul");if(sub&&tsel.type==="derived"&&ancestors(id).includes(a)){sub.hidden=false;const tg=li.querySelector(":scope > .tli .tg");tg.textContent=MINUS;tg.setAttribute("aria-expanded","true");}});});
+  }
+  let dm=$("dcardM");
+  if(!dm){dm=document.createElement("div");dm.id="dcardM";$("dchips").after(dm);}
+  dm.innerHTML=(tsel.type==="derived"&&matchMedia("(max-width:639px)").matches)?`<div class="defcard" style="position:static;margin-top:12px">${cardHTML()}</div>`:"";
+}
+function buildDerived(){
+  const box=$("dchips"); box.textContent="";
+  DERIVED.forEach(id=>{const b=h("button","dchip",box);b.type="button";b.dataset.id=id;b.innerHTML=`${M[id].label.replace(/ \(.+\)/,"")}${govBadge(id)}`;b.setAttribute("aria-pressed","false");
+    b.addEventListener("click",()=>{tsel=(tsel.type==="derived"&&tsel.id===id)?{type:"node",id:"ARR"}:{type:"derived",id};renderTree();});});
+}
+$("govBtn").addEventListener("click",()=>{govOn=!govOn;$("govBtn").setAttribute("aria-pressed",String(govOn));$("treeFig").classList.toggle("gov-on",govOn);renderTree();});
+
+/* =====================================================================
+   7. About: career strip, newest first
+   ===================================================================== */
+const JOBS=[
+  {org:"Foundation Housing",role:"Chief Data Officer",from:2018,to:null,now:true,d:"Led the build of a Google Cloud data platform with a medallion (bronze, silver, gold) architecture in BigQuery, with automated pipelines from accounting, payments, card transactions, utilities and leasing data; built the financial and scenario models behind the company’s growth."},
+  {org:"Syracuse University",role:"Assistant Vice President, Institutional Research",from:2019,to:2023,d:"Led the central analytics office; forecast the enrollment behind tuition revenue for the Chancellor and Board of Trustees; led the university-wide move onto Tableau after ten years of failed attempts."},
+  {org:"University of Colorado Boulder",role:"Assistant Vice Chancellor, Office of Data Analytics",from:2015,to:2019,d:"In the division of the Vice Chancellor for Business, Finance and Infrastructure: led the teams that built a cloud data lake on MongoDB and implemented Tableau; served on Tableau’s first Customer Advisory Board; predictive models for admissions and enrollment."},
+  {org:"New York University",role:"Founding Director, Decision Support Group",from:2012,to:2015,d:"Reporting to the Vice President for Budget and Financial Planning: executive dashboards and predictive models on revenue, expense and student retention for more than 2,000 users; led the effort to rebuild the financial statements in Oracle Business Intelligence."},
+  {org:"Earlier",role:"Budget and financial analysis",from:2005,to:2012,d:"Columbia University Medical Center and NYU Stern (budget and financial analysis); Ernst & Young."}
+];
+function buildCareer(){
+  const ol=$("career"); ol.textContent="";
+  const a0=2005, a1=2027, P=y=>(y-a0)/(a1-a0)*100;
+  JOBS.forEach(j=>{
+    const li=h("li","job"+(j.now?" now":""),ol);
+    const sp=h("div","span",li); sp.setAttribute("aria-hidden","true"); const bar=h("i","",sp); bar.style.left=P(j.from)+"%"; bar.style.width=(P(j.to||a1)-P(j.from))+"%";
+    const ax=h("div","span-ax",li); ax.setAttribute("aria-hidden","true"); h("span","",ax,String(a0)); h("span","",ax,"Today");
+    h("p","yrs",li,j.to?`${j.from} to ${j.to}`:`${j.from} to present`);
+    h("h4","",li,j.org); h("p","role",li,j.role); h("p","d",li,j.d);
+  });
+}
+
+/* =====================================================================
+   Data tables (for screen readers, print and anyone who wants the numbers)
+   ===================================================================== */
+function tables(){
+  $("tAcq").innerHTML=`<thead><tr><th scope="col">Announced</th><th scope="col">Company</th><th scope="col">Capability area</th><th scope="col">What it added</th></tr></thead><tbody>`+
+    [ORIGIN].concat(ACQ).map(q=>{const a=areaOf(q.area);return `<tr><td style="white-space:nowrap">${q.origin?"1997 (founding)":MONTHS[q.month-1].slice(0,3)+" "+q.year}</td><td>${q.name}</td><td style="white-space:nowrap"><i style="--c:${a.c}"></i>${a.name}</td><td>${q.adds}${q.note?" "+q.note:""}${cites(q.src)}</td></tr>`;}).join("")+
+    `</tbody><tbody><tr><th scope="col">From</th><th scope="col" colspan="3">Ownership</th></tr>`+DATA.ownership.map(o=>`<tr><td>${o.from}</td><td colspan="3">${o.label}. ${o.note}${cites(o.src)}</td></tr>`).join("")+"</tbody>";
+  $("tRev").innerHTML=`<thead><tr><th scope="col">Measure</th><th scope="col">Period</th><th class="v" scope="col">Value</th><th class="v" scope="col">Change</th><th scope="col">Source</th></tr></thead><tbody>`+
+    REVX.map(r=>`<tr><td>Total revenue</td><td>${r.year}</td><td class="v">$${f1(r.total)}M</td><td class="v">${r.gT!=null?pctS(r.gT):""}</td><td>${cites(revSrc(r.year))}</td></tr>`+(r.subsSupport?`<tr><td>Subscriptions and support</td><td>${r.year}</td><td class="v">$${f1(r.subsSupport)}M</td><td class="v">${r.gS!=null?pctS(r.gS):""}</td><td>${cites(revSrc(r.year))}</td></tr>`:"")).join("")+
+    `<tr><td>Total revenue outlook</td><td>2024, given ${OUT.given}</td><td class="v">$${OUT.low}M to $${OUT.high}M</td><td class="v">${pctS(OUTG.lo)} to ${pctS(OUTG.hi)}</td><td>${cites([4])}</td></tr>`+
+    `<tr><td>Compound revenue growth (estimate)</td><td>2019 to 2023</td><td class="v">${pct1(CAGR)}</td><td class="v"></td><td>${cites([2,4])}</td></tr>`+
+    DATA.arr.map(d=>`<tr><td>ARR at year end</td><td>${d.label}</td><td class="v">$${f1(d.value)}M</td><td class="v">+${Math.round(d.growth*100)}%</td><td>${cites([d.src])}</td></tr>`).join("")+
+    DATA.nrr.map(d=>`<tr><td>Net revenue retention</td><td>${d.label}</td><td class="v">${pct1(d.value)}</td><td class="v"></td><td>${cites([d.src])}</td></tr>`).join("")+
+    DATA.adjEbitdaMargin.map(d=>`<tr><td>Adjusted EBITDA margin</td><td>${d.period}</td><td class="v">${pct1(d.value)}</td><td class="v"></td><td>${cites([d.src])}</td></tr>`).join("")+"</tbody>";
+  $("tEnr").innerHTML=`<thead><tr><th scope="col">Fall</th><th class="v" scope="col">Students (thousands)</th><th class="v" scope="col">Change vs 2019</th><th scope="col">Status</th></tr></thead><tbody>`+
+    EN.map(d=>`<tr><td>${d.y}</td><td class="v">${d.v.toLocaleString("en-US")}</td><td class="v">${d.y===2019?"Peak":pctS((d.v-PEAK.v)/PEAK.v)}</td><td>${d.p?"Projected":"Actual"}</td></tr>`).join("")+"</tbody>";
+}
+
+/* =====================================================================
+   Build everything
+   ===================================================================== */
+buildHero(); buildChips(); buildTimeline(); applyFilter(); selectAcq(ACQ.find(q=>q.name==="Schoology")); insight();
+drawRev(); MINIS.forEach(m=>m.draw());
+drawBridge(); drawHeatBase(); updateModel();
+drawEnroll();
+buildDerived(); buildTList(); layoutTree();
+buildCareer(); tables(); scrollState();
+/* phones: open the timeline where the acquisitions are */
+if(tlscroll.scrollWidth>tlscroll.clientWidth+4){const tr=$("tl").querySelector(".lane .tl-track"); if(tr) tlscroll.scrollLeft=Math.max(0,18+xPct(2014.6)/100*tr.clientWidth-8); scrollState();}
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(()=>{runHero();});}else runHero();
+let lastW=innerWidth, rz;
+addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{
+  if(Math.abs(innerWidth-lastW)<2) return; lastW=innerWidth;
+  hideTip(); heroEls.forEach(e=>drawSpark(e,heroDone?1:0));
+  drawRev(); MINIS.forEach(m=>m.draw()); drawBridge(); drawHeatBase(); updateModel(); drawEnroll(); layoutTree(); drawCum(); scrollState();
+},150);});
+addEventListener("beforeprint",()=>{document.querySelectorAll("details").forEach(d=>d.open=true);});
+
+/* ---------- Smooth, eased navigation between sections ---------- */
+document.documentElement.style.scrollBehavior="auto";
+const veil=$("veil");
+let navRaf=0, navving=false;
+function animateTo(y,dur,fn){
+  return new Promise(res=>{cancelAnimationFrame(navRaf);const y0=scrollY,d=y-y0,t0=performance.now();
+    const step=now=>{const k=Math.min(1,(now-t0)/dur);scrollTo(0,y0+d*fn(k));if(k<1)navRaf=requestAnimationFrame(step);else res();};
+    navRaf=requestAnimationFrame(step);});
+}
+const offset=()=>innerWidth<=860?66:80;
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+async function goTo(id,push){
+  const elx=document.getElementById(id); if(!elx) return;
+  const targetOf=()=>Math.max(0,Math.min(elx.getBoundingClientRect().top+scrollY-(id==="overview"?0:offset()),document.documentElement.scrollHeight-innerHeight));
+  let target=targetOf(); const dist=Math.abs(target-scrollY);
+  navving=true;
+  if(reduce){scrollTo(0,target);}
+  else if(dist<innerHeight*2.5){await animateTo(target,Math.min(1000,Math.max(520,360+dist*.3)),easeIO);}
+  else{
+    veil.classList.add("on"); await wait(200);
+    target=targetOf();
+    const lead=Math.min(innerHeight*.35,240)*(target>scrollY?1:-1);
+    scrollTo(0,target-lead);
+    requestAnimationFrame(()=>veil.classList.remove("on"));
+    await animateTo(targetOf(),700,t=>1-Math.pow(1-t,4));
+  }
+  navving=false;
+  if(push) history.pushState(null,"",location.pathname+location.search+"#"+id);
+  if(elx.hasAttribute("tabindex")) elx.focus({preventScroll:true});
+  spy();
+}
+document.addEventListener("click",ev=>{
+  const a=ev.target.closest('a[href^="#"]'); if(!a||ev.defaultPrevented||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.button) return;
+  const id=a.getAttribute("href").slice(1); if(!id||!document.getElementById(id)) return;
+  ev.preventDefault();
+  if(toc.open) closeToc(false).then(()=>goTo(id,true)); else goTo(id,true);
+});
+const stopNav=()=>{if(navving){cancelAnimationFrame(navRaf);veil.classList.remove("on");navving=false;}};
+addEventListener("wheel",stopNav,{passive:true});
+addEventListener("touchstart",stopNav,{passive:true});
+addEventListener("popstate",()=>{const id=location.hash.slice(1); if(id&&document.getElementById(id)) goTo(id,false);});
+
+/* ---------- Header, rail, progress, contents ---------- */
+const topBar=$("top"), here=$("here"), ringFg=$("ringFg"), prog=$("prog"), opening=$("overview");
+const marks=[...document.querySelectorAll("main [data-title]")];
+const railLinks=[...document.querySelectorAll(".rail a")];
+const tocLinks=[...document.querySelectorAll(".toc-col a")];
+let last=null, ticking=false;
+function setHere(text){
+  here.querySelectorAll("span:not(.out)").forEach(old=>{old.classList.add("out");setTimeout(()=>old.remove(),600);});
+  if(!text) return;
+  const s=document.createElement("span"); s.className="pre"; s.textContent=text; here.appendChild(s);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>s.classList.remove("pre")));
+}
+function spy(){
+  ticking=false;
+  const d=document.documentElement, k=Math.min(1,d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight));
+  ringFg.setAttribute("stroke-dashoffset",(50.27*(1-k)).toFixed(2));
+  prog.style.transform="scaleX("+k.toFixed(4)+")";
+  topBar.classList.toggle("dark",opening.getBoundingClientRect().bottom>64); topBar.classList.toggle("lift",scrollY>4);
+  let cur=null; for(const m of marks){ if(m.getBoundingClientRect().top<=innerHeight*.35) cur=m; }
+  const id=cur?cur.id:"overview";
+  if(id!==last){
+    last=id;
+    railLinks.forEach(a=>a.classList.toggle("on",a.dataset.for===id));
+    setHere(cur?cur.dataset.title:"");
+    tocLinks.forEach(a=>a.classList.toggle("now",a.getAttribute("href")==="#"+id));
+  }
+}
+addEventListener("scroll",()=>{if(!ticking){ticking=true;requestAnimationFrame(spy);}},{passive:true});
+const toc=$("toc"), tocBtn=$("tocBtn");
+tocBtn.addEventListener("click",()=>{toc.classList.remove("closing");toc.showModal();});
+function closeToc(restore){
+  return new Promise(res=>{ if(reduce){toc.close();if(restore)tocBtn.focus();res();return;}
+    toc.classList.add("closing"); setTimeout(()=>{toc.close();toc.classList.remove("closing");if(restore)tocBtn.focus();res();},240);});
+}
+$("tocClose").addEventListener("click",()=>closeToc(true));
+toc.addEventListener("cancel",ev=>{ev.preventDefault();closeToc(true);});
+if(location.hash.length>1){const t=document.getElementById(location.hash.slice(1));if(t){requestAnimationFrame(()=>scrollTo(0,t.getBoundingClientRect().top+scrollY-offset()));}}
+spy();
+})();
+
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "303a0c7b43f749b695584abc5d080c18"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
