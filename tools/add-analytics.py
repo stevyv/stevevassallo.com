@@ -52,6 +52,20 @@ TRACKERS = [
      "if(a&&window.umami)umami.track(\"PDF\",{file:a.getAttribute(\"href\"),page:location.pathname});});</script>"
      "<!-- End Umami -->\n",
      UMAMI_WEBSITE_ID),
+    # Shows "Tracking is off/on in this browser" for a few seconds after ?notrack or ?track,
+    # so the owner can see the opt-out took. Visitors without those words never see it.
+    ("Opt-out notice", "sjv-optout-note",
+     "<!-- Opt-out notice --><script data-notice=\"%s\">(function(){try{var n=performance.getEntriesByType&&performance.getEntriesByType(\"navigation\")[0],"
+     "q=location.search+\"&\"+((n&&n.name)||\"\").split(\"#\")[0].replace(/^[^?]*\\??/,\"\"),"
+     "off=/[?&]notrack(&|=|$)/.test(q),on=/[?&]track(&|=|$)/.test(q);if(!off&&!on)return;"
+     "var d=document.createElement(\"div\");d.id=\"sjv-optout-note\";d.setAttribute(\"role\",\"status\");"
+     "d.textContent=off?\"Tracking is off in this browser. Your visits will not be counted.\":\"Tracking is back on in this browser.\";"
+     "d.style.cssText=\"position:fixed;left:50%%;bottom:24px;transform:translateX(-50%%);z-index:2147483647;"
+     "background:#fff;color:#0F1D28;border:1px solid #C8D0D6;font:500 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:12px 18px;"
+     "border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.25);max-width:90vw;text-align:center;transition:opacity .6s\";"
+     "document.body.appendChild(d);setTimeout(function(){d.style.opacity=\"0\";setTimeout(function(){d.remove()},700)},5000);"
+     "}catch(e){}})();</script><!-- End Opt-out notice -->\n",
+     "on"),
     ("Clarity", "www.clarity.ms/tag/",
      "<!-- Microsoft Clarity --><script>if(location.hostname===\"sjvassallo.com\"&&!" + OPTOUT.replace("%", "%%") + "){(function(c,l,a,r,i,t,y){"
      "c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;"
