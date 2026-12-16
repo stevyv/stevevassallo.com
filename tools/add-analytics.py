@@ -10,8 +10,8 @@ page added later is tracked even if nobody remembers the snippets.
 
 Umami and Clarity only run on sjvassallo.com, so local previews are not counted.
 To stop counting your own visits in a browser, open any page once with ?notrack
-at the end of the address (sjvassallo.com/columbia/?notrack). Umami and Clarity
-then skip that browser until it is opened once with ?track. Cloudflare still counts it.
+at the end of the address (sjvassallo.com/columbia/?notrack). Cloudflare, Umami and
+Clarity then skip that browser until it is opened once with ?track.
 
 A page that already has a tool's block (between its start and end comments) gets
 the block updated to the current snippet; a page without it gets it added.
@@ -29,7 +29,9 @@ CLARITY_PROJECT_ID = "ztkoq0f26i"  # from Clarity: Settings > Overview > Project
 ROOT = Path(__file__).resolve().parent.parent
 
 # Reads ?notrack / ?track and remembers the choice in this browser; true when opted out.
-OPTOUT = ("(function(){try{var q=location.search,k=\"umami.disabled\";"
+# Reads the address as first requested (some pages tidy the address bar before this runs).
+OPTOUT = ("(function(){try{var n=performance.getEntriesByType&&performance.getEntriesByType(\"navigation\")[0],"
+          "q=location.search+\"&\"+((n&&n.name)||\"\").split(\"#\")[0].replace(/^[^?]*\\??/,\"\"),k=\"umami.disabled\";"
           "if(/[?&]notrack(&|=|$)/.test(q))localStorage.setItem(k,\"1\");"
           "if(/[?&]track(&|=|$)/.test(q))localStorage.removeItem(k);"
           "return !!localStorage.getItem(k);}catch(e){return false;}})()")
@@ -37,8 +39,10 @@ OPTOUT = ("(function(){try{var q=location.search,k=\"umami.disabled\";"
 # name, marker that shows the tool is already on a page, snippet, ID
 TRACKERS = [
     ("Cloudflare", "static.cloudflareinsights.com/beacon.min.js",
-     "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
-     "data-cf-beacon='{\"token\": \"%s\"}'></script><!-- End Cloudflare Web Analytics -->\n",
+     "<!-- Cloudflare Web Analytics --><script>if(!" + OPTOUT + "){(function(){var s=document.createElement(\"script\");"
+     "s.defer=true;s.src=\"https://static.cloudflareinsights.com/beacon.min.js\";"
+     "s.setAttribute(\"data-cf-beacon\",'{\"token\": \"%s\"}');document.head.appendChild(s);})();}</script>"
+     "<!-- End Cloudflare Web Analytics -->\n",
      CLOUDFLARE_TOKEN),
     ("Umami", "cloud.umami.is/script.js",
      "<!-- Umami --><script>" + OPTOUT + ";</script>"
