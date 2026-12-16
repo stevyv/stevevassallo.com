@@ -1,0 +1,1133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Steward. Invest. Serve.: Finance and Administration at Le Moyne | Steve Vassallo</title>
+<meta name="description" content="An independent look at Le Moyne College's enrollment, finances, programs and campus, and how Steve Vassallo would lead finance and administration.">
+<meta name="theme-color" content="#0F3B2A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Steward. Invest. Serve.: Finance and Administration at Le Moyne">
+<meta property="og:description" content="An independent look at Le Moyne College's enrollment, finances, programs and campus, and how Steve Vassallo would lead finance and administration.">
+<meta property="og:url" content="https://sjvassallo.com/lemoyne/">
+<meta property="og:image" content="https://sjvassallo.com/lemoyne/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F3B2A'/%3E%3Cpath d='M14 46h36' stroke='%23B09247' stroke-width='4'/%3E%3Crect x='16' y='26' width='8' height='14' rx='1.5' fill='%23fff'/%3E%3Crect x='28' y='20' width='8' height='20' rx='1.5' fill='%23fff'/%3E%3Crect x='40' y='14' width='8' height='26' rx='1.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=Inter+Tight:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  warm, mission-centered, quantitative but plain; a candidate reasoning in the open with Le Moyne's own public numbers
+   IDEA   Steward. Invest. Serve.: enrollment, finances, a shared model, growth, campus, then the portfolio and the person
+   COLOUR white ground, deep green #0F3B2A bands, green #006838 for marks and links, gold #B09247 for rules and the second series
+   TYPE   Inter Tight (display) + Newsreader (reading) + IBM Plex Sans (interface, figures)
+   LAYOUT one reading column for the argument; full width for charts; rail on laptops, contents panel on phones */
+:root{
+  color-scheme:light;
+  --paper:#FFFFFF; --wash:#F6F4EC; --ink:#14201A; --body:#26332C; --muted:#56635B; --rule:#D9DDD6; --faint:#ECEEE8;
+  --base:#0F3B2A; --base-2:#0B2E21; --accent:#006838; --gold:#B09247; --gold-ink:#7A6327; --gold-lt:#D4BC7E;
+  --mint:#DCE8E0; --mintmuted:#A9C3B4; --slate:#3E5A4C;
+  --serif:'Newsreader',Georgia,serif; --display:'Inter Tight','Helvetica Neue',Arial,sans-serif; --sans:'IBM Plex Sans',system-ui,sans-serif;
+  --gut:clamp(18px,4vw,56px); --ease:cubic-bezier(.22,.8,.24,1); --col:44rem;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 20px/1.62 var(--serif);font-optical-sizing:auto;text-rendering:optimizeLegibility}
+::selection{background:var(--gold-lt);color:var(--ink)}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:3px}
+[tabindex="-1"]:focus{outline:none}
+.open :focus-visible,.commit :focus-visible,.toc :focus-visible,.foot :focus-visible,.top.dark :focus-visible{outline-color:var(--gold-lt)}
+h1,h2,h3,h4,h5{margin:0;font-weight:600}
+p{margin:0 0 16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:16px;top:-80px;z-index:100;background:var(--paper);color:var(--ink);font:600 16px/1 var(--sans);padding:14px 18px;border-radius:10px;box-shadow:0 8px 24px rgba(15,59,42,.3);transition:top .2s}
+.skip:focus{top:12px}
+sup.fn{font:600 .62em/1 var(--sans);vertical-align:super;margin-left:2px}
+sup.fn a{text-decoration:none;color:inherit;padding:0 1px}
+sup.fn a:hover{text-decoration:underline}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* ---------- header and progress ---------- */
+.top{position:fixed;inset:0 0 auto 0;z-index:40;height:64px;display:flex;align-items:center;gap:20px;padding:0 var(--gut);background:rgba(255,255,255,.93);backdrop-filter:saturate(1.5) blur(14px);-webkit-backdrop-filter:saturate(1.5) blur(14px);border-bottom:1px solid var(--rule);transition:background .5s ease,border-color .5s ease}
+.top.dark{background:rgba(15,59,42,0);border-bottom-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+.top.dark.lift{background:rgba(15,59,42,.92);border-bottom-color:rgba(255,255,255,.12);backdrop-filter:saturate(1.2) blur(14px);-webkit-backdrop-filter:saturate(1.2) blur(14px)}
+.brand{font:600 18px/1 var(--display);letter-spacing:-.02em;color:var(--ink);text-decoration:none;white-space:nowrap;transition:color .5s}
+.top.dark .brand{color:#fff}
+.here{flex:1;overflow:hidden;height:24px;font:500 16px/24px var(--sans);color:var(--ink);text-align:center;position:relative}
+.here span{position:absolute;inset:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:opacity .45s ease,transform .55s var(--ease)}
+.here span.out{opacity:0;transform:translateY(-60%)}
+.here span.pre{opacity:0;transform:translateY(60%)}
+.top.dark .here{visibility:hidden}
+.acts{display:flex;align-items:center;gap:8px;margin-left:auto}
+.btn{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:500 16px/1 var(--sans);text-decoration:none;cursor:pointer;transition:border-color .25s,background .25s,color .25s}
+.btn:hover{border-color:var(--ink)}
+.lnk{display:inline-flex;align-items:center;height:44px;padding:0 12px;font:500 16px/1 var(--sans);color:var(--ink);text-decoration:none;border-radius:999px}
+.lnk:hover{text-decoration:underline;text-underline-offset:4px}
+.top.dark .lnk{color:rgba(255,255,255,.9)}
+.top.dark .lnk:hover{color:#fff}
+@media (max-width:1000px){.lnk{display:none}}
+.top.dark .btn{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.3);color:#fff}
+.top.dark .btn:hover{border-color:#fff}
+.ring{width:18px;height:18px;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:2.5}
+.ring .bg{stroke:currentColor;opacity:.25}
+.ring .fg{stroke:var(--accent);stroke-linecap:round}
+.top.dark .ring .fg{stroke:var(--gold-lt)}
+.prog{position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--gold);transform-origin:left;transform:scaleX(0)}
+
+/* ---------- opening ---------- */
+.open{position:relative;background:radial-gradient(90% 80% at 88% 0%,#1C5A40 0%,rgba(28,90,64,0) 62%),var(--base);color:#fff;padding:120px var(--gut) 56px;min-height:min(100svh,980px);display:flex;flex-direction:column;border-bottom:4px solid var(--gold)}
+.open-in{max-width:1320px;width:100%;margin:0 auto;flex:1;display:flex;flex-direction:column;justify-content:center}
+.kick{font:500 18px/1.45 var(--sans);color:var(--gold-lt);margin:0 0 clamp(18px,3vh,30px);letter-spacing:.01em}
+.open h1{font:600 clamp(3.4rem,9.2vw,8.6rem)/.95 var(--display);letter-spacing:-.045em;margin:0}
+.stand{font:400 clamp(21px,1.9vw,26px)/1.5 var(--serif);color:var(--mint);max-width:46ch;margin:clamp(22px,3.4vh,36px) 0 0}
+.figs{list-style:none;margin:clamp(36px,6vh,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(212,188,126,.4)}
+.figs li{padding:20px 24px 4px 0}
+.figs li+li{padding-left:24px;border-left:1px solid rgba(212,188,126,.25)}
+.figs b{display:block;font:500 clamp(2.3rem,4vw,3.6rem)/1 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums;color:#fff;white-space:nowrap}
+.figs span{display:block;font:400 16px/1.4 var(--sans);color:var(--mintmuted);margin-top:10px}
+.figs sup.fn{color:var(--gold-lt);font-size:12px;vertical-align:super;margin-left:3px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:clamp(30px,5vh,48px) 0 0}
+.cta{display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 24px;border-radius:999px;border:1px solid rgba(212,188,126,.55);color:#fff;text-decoration:none;font:500 17px/1 var(--sans);transition:background .25s,border-color .25s,color .25s}
+.cta:hover{border-color:#fff}
+.cta.primary{background:var(--gold-lt);border-color:var(--gold-lt);color:var(--base)}
+.cta.primary:hover{background:#fff;border-color:#fff}
+.indep{font:400 15.5px/1.55 var(--sans);color:var(--mintmuted);margin:26px 0 0;max-width:70ch}
+
+/* ---------- shell and rail ---------- */
+.shell{max-width:1360px;margin:0 auto;padding:0 var(--gut)}
+.rail{display:none}
+@media (min-width:1180px){
+  .shell{display:grid;grid-template-columns:200px minmax(0,1fr);gap:72px}
+  .rail{display:block}
+  .here{visibility:hidden}
+}
+.rail nav{position:sticky;top:100px;padding:8px 0 40px;font:400 15.5px/1.35 var(--sans);max-height:calc(100vh - 110px);overflow:auto;scrollbar-width:none}
+.rail ol{list-style:none;margin:0;padding:0}
+.rail a{display:flex;align-items:baseline;padding:8px 0 8px 14px;border-left:2px solid var(--faint);color:var(--muted);text-decoration:none;transition:color .35s,border-color .35s}
+.rail a b{flex:none;width:22px;font-weight:600;color:var(--gold-ink)}
+.rail a:hover{color:var(--ink)}
+.rail a.on{color:var(--ink);border-left-color:var(--accent);font-weight:500}
+
+/* ---------- sections ---------- */
+main{padding-bottom:40px}
+.sec{padding:clamp(72px,8vw,112px) 0 0}
+.col{max-width:var(--col)}
+.eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 18px;font:600 16px/1 var(--sans);color:var(--accent)}
+.eyebrow b{display:inline-grid;place-items:center;min-width:32px;height:32px;padding:0 11px;border-radius:999px;background:var(--base);color:#fff;font-weight:600}
+.eyebrow::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--gold),rgba(176,146,71,0))}
+h2{font:600 clamp(2.3rem,4.2vw,3.5rem)/1.05 var(--display);letter-spacing:-.035em;max-width:22ch;margin:0 0 24px}
+h3{font:600 clamp(1.45rem,2.1vw,1.85rem)/1.18 var(--display);letter-spacing:-.025em;margin:clamp(48px,6vw,72px) 0 12px;max-width:34ch}
+h4{font:600 1.25rem/1.25 var(--display);letter-spacing:-.018em}
+.lead{font:400 clamp(1.35rem,1.95vw,1.65rem)/1.45 var(--serif);color:var(--ink);margin:0 0 22px;max-width:var(--col)}
+.col p{color:var(--body)}
+.take{font:500 clamp(1.1rem,1.5vw,1.25rem)/1.45 var(--serif);color:var(--ink);margin:0 0 6px;max-width:var(--col);padding-left:16px;border-left:3px solid var(--gold)}
+.note{font:400 16px/1.55 var(--sans);color:var(--muted)}
+.src{font:400 15px/1.5 var(--sans);color:var(--muted);margin:12px 0 0}
+.after{font:400 19px/1.6 var(--serif);color:var(--body);max-width:var(--col);margin:28px 0 0}
+
+/* ---------- charts ---------- */
+.chart{margin-top:18px;position:relative}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart text{font-family:var(--sans);font-size:13px;fill:var(--muted)}
+.chart text.v{font-weight:600;fill:var(--ink);font-variant-numeric:tabular-nums}
+.chart text.vw{font-weight:600;fill:#fff;font-variant-numeric:tabular-nums}
+.chart text.lab{font-weight:600;font-size:13.5px}
+.chart text.ann{font-weight:600;fill:var(--gold-ink);font-size:13.5px}
+.chart .grid{stroke:var(--faint);stroke-width:1}
+.chart .base{stroke:var(--ink);stroke-width:1}
+.chart text{paint-order:stroke;stroke:var(--paper);stroke-width:3px;stroke-linejoin:round}
+.chart text.vw,.chart text.vin{stroke:none}
+.panel-bg .chart text{stroke:var(--wash)}
+.chart-tools{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;margin:22px 0 0}
+.chart-tools h4{font-size:1.1rem}
+.toggle{display:inline-flex;border:1px solid var(--rule);border-radius:999px;padding:3px;background:var(--paper)}
+.toggle button{font:500 15px/1 var(--sans);padding:10px 14px;border-radius:999px;border:0;background:transparent;color:var(--muted);cursor:pointer;transition:background .3s,color .3s;min-height:40px}
+.toggle button[aria-pressed="true"]{background:var(--base);color:#fff}
+.mults{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:20px}
+.mults>div{border-top:2px solid var(--ink);padding-top:12px}
+.mults h4{font:600 1.02rem/1.3 var(--display);letter-spacing:-.01em;margin:0}
+.mults h4 small{display:block;font:400 14.5px/1.4 var(--sans);color:var(--muted);letter-spacing:0;margin-top:2px}
+.annot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.annot div{border-top:3px solid var(--gold);padding-top:10px}
+.annot b{display:block;font:500 clamp(1.8rem,2.6vw,2.3rem)/1 var(--display);letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.annot span{display:block;font:400 15px/1.4 var(--sans);color:var(--muted);margin-top:8px}
+details.data{margin-top:14px;font:400 15.5px/1.5 var(--sans)}
+details.data summary{cursor:pointer;color:var(--accent);font-weight:500;display:inline-flex;align-items:center;gap:8px;min-height:40px}
+.tblwrap{overflow-x:auto}
+table.dt{width:100%;border-collapse:collapse;font:400 15px/1.4 var(--sans);margin-top:8px}
+table.dt th,table.dt td{padding:9px 14px 9px 0;border-bottom:1px solid var(--faint);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.dt th:first-child,table.dt td:first-child{text-align:left}
+table.dt th{color:var(--muted);font-weight:600;border-bottom:1px solid var(--ink)}
+.method{margin-top:24px;padding:18px 22px;background:var(--wash);border-radius:16px;font:400 16px/1.55 var(--sans);color:var(--body);max-width:var(--col)}
+.method b{color:var(--ink)}
+
+/* ---------- model ---------- */
+.illus{display:inline-flex;align-items:center;gap:10px;margin:6px 0 0;padding:9px 14px;border-radius:999px;background:#FBF5E4;border:1px solid #E6D6A8;font:600 15px/1.2 var(--sans);color:var(--gold-ink)}
+.lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:40px;margin-top:24px;align-items:start}
+.ctl{padding:14px 0;border-bottom:1px solid var(--rule)}
+.mini+.ctl{border-top:2px solid var(--ink)}
+.ctl label{display:flex;justify-content:space-between;gap:12px;font:500 17px/1.35 var(--sans)}
+.ctl output{font:600 17px/1.35 var(--sans);font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--accent)}
+.ctl .why{font:400 14.5px/1.45 var(--sans);color:var(--muted);margin:4px 0 0}
+.ctl .why i{font-style:normal;font-weight:600;color:var(--gold-ink)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:40px;margin:2px 0 0;background:transparent;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:var(--rule);border-radius:2px}
+input[type=range]::-moz-range-track{height:4px;background:var(--rule);border-radius:2px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--accent);border:3px solid var(--paper);box-shadow:0 0 0 1px var(--accent);margin-top:-11px}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--accent);border:3px solid var(--paper);box-shadow:0 0 0 1px var(--accent)}
+input[type=range]:focus-visible{outline-offset:2px}
+.reset{margin-top:16px}
+.mini{display:none}
+@media (max-width:860px){.mini{display:block;position:sticky;top:58px;z-index:5;margin:0 calc(-1 * var(--gut));padding:10px var(--gut);background:rgba(255,255,255,.96);border-bottom:1px solid var(--rule);font:500 15px/1.4 var(--sans);color:var(--muted)}.mini b{color:var(--ink);font-weight:600}}
+.out-box{position:sticky;top:92px;background:var(--wash);border-radius:20px;padding:22px 24px 20px}
+.callout{font:600 clamp(1.25rem,1.8vw,1.5rem)/1.3 var(--display);letter-spacing:-.02em;color:var(--ink);margin:0 0 4px}
+.callout b{color:var(--accent);font-weight:600;font-variant-numeric:tabular-nums}
+.callout.neg b{color:var(--gold-ink)}
+.callsub{font:400 15px/1.45 var(--sans);color:var(--muted);margin:0}
+.enr-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin-top:14px;border-top:1px solid var(--rule);padding-top:10px}
+.enr-row div{font:400 13.5px/1.3 var(--sans);color:var(--muted);text-align:center}
+.enr-row b{display:block;font:600 16px/1.3 var(--sans);color:var(--ink);font-variant-numeric:tabular-nums}
+.enr-cap{font:600 14.5px/1.3 var(--sans);color:var(--ink);margin:14px 0 0}
+details.how{margin-top:28px;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);max-width:var(--col)}
+details.how summary,details.mnote summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 2px;font:600 1.1rem/1.3 var(--display);letter-spacing:-.012em;min-height:44px}
+details.how summary::-webkit-details-marker,details.mnote summary::-webkit-details-marker{display:none}
+details.how summary::after,details.mnote summary::after{content:"+";font:300 26px/1 var(--sans);color:var(--muted);transition:transform .35s var(--ease)}
+details.how[open] summary::after,details.mnote[open] summary::after{transform:rotate(45deg)}
+details.how ul,details.mnote ul{margin:0 0 20px;padding-left:20px;font:400 16.5px/1.6 var(--sans);color:var(--body)}
+details.how li+li,details.mnote li+li{margin-top:8px}
+
+/* ---------- growth ---------- */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.card{border:1px solid var(--rule);border-top:4px solid var(--accent);border-radius:6px 6px 18px 18px;padding:22px 22px 20px;background:var(--paper);display:flex;flex-direction:column}
+.card:nth-child(even){border-top-color:var(--gold)}
+.card h4{margin:0 0 14px;font-size:1.22rem}
+.card dl{margin:0;display:flex;flex-direction:column;gap:12px}
+.card dt{font:600 14px/1.2 var(--sans);color:var(--gold-ink);letter-spacing:.01em}
+.card dd{margin:2px 0 0;font:400 16.5px/1.5 var(--sans);color:var(--body)}
+.card dd.q{font:400 17.5px/1.5 var(--serif);color:var(--ink)}
+.closer{margin-top:28px;font:500 clamp(1.25rem,1.8vw,1.5rem)/1.45 var(--serif);color:var(--ink);padding:4px 0 4px 22px;border-left:3px solid var(--accent);max-width:var(--col)}
+
+/* ---------- campus ---------- */
+.cycle{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;counter-reset:c}
+.cycle li{counter-increment:c;position:relative;background:var(--wash);border-radius:14px;padding:18px 16px 16px;font:500 16px/1.35 var(--sans);color:var(--ink)}
+.cycle li::before{content:counter(c);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--base);color:#fff;font:600 14px/1 var(--sans);margin-bottom:12px}
+.cycle li:not(:last-child)::after{content:"";position:absolute;right:-8px;top:32px;width:8px;height:2px;background:var(--gold)}
+.cycle li small{display:block;font:400 14.5px/1.4 var(--sans);color:var(--muted);margin-top:6px}
+.cycle li:last-child{background:var(--base);color:#fff}
+.cycle li:last-child::before{background:var(--gold-lt);color:var(--base)}
+.cycle li:last-child small{color:var(--mintmuted)}
+.cycle-back{font:400 15px/1.4 var(--sans);color:var(--muted);margin:10px 0 0;display:flex;align-items:center;gap:8px}
+.campus-two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;margin-top:36px;align-items:start}
+.campus-two p{font:400 19px/1.6 var(--serif);color:var(--body)}
+.lesson{border:1px solid var(--rule);border-left:4px solid var(--gold);border-radius:6px 18px 18px 6px;padding:clamp(20px,3vw,28px);background:var(--paper)}
+.lesson .k{font:600 14px/1.2 var(--sans);color:var(--gold-ink);margin:0 0 8px;letter-spacing:.02em}
+.lesson h4{margin:0 0 12px}
+.lesson p{font:400 17.5px/1.55 var(--serif);color:var(--body);margin:0 0 12px}
+.lesson p:last-child{margin:0}
+.lesson p.big{font:500 1.2rem/1.45 var(--serif);color:var(--ink)}
+
+/* ---------- portfolio map ---------- */
+.pmap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-flow:row dense;gap:10px;margin-top:24px}
+.tile{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:6px;padding:16px 16px 14px;border:1px solid var(--rule);border-radius:14px;background:var(--paper);color:var(--ink);cursor:pointer;font:600 16.5px/1.25 var(--sans);transition:border-color .25s,background .25s,box-shadow .25s;min-height:96px}
+.tile small{font:400 14px/1.35 var(--sans);color:var(--muted)}
+.tile:hover{border-color:var(--accent)}
+.tile[aria-expanded="true"]{background:var(--base);border-color:var(--base);color:#fff;box-shadow:0 14px 30px -22px rgba(15,59,42,.8)}
+.tile[aria-expanded="true"] small{color:var(--mintmuted)}
+.tile .ind{display:none}
+.pd{grid-column:1/-1;background:var(--wash);border-radius:16px;padding:20px 24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:12px 36px;border-top:3px solid var(--gold)}
+.pd[hidden]{display:none}
+.pd h5{font:600 14px/1.25 var(--sans);color:var(--gold-ink);margin:0 0 6px;letter-spacing:.01em}
+.pd p{margin:0;font:400 17.5px/1.55 var(--serif);color:var(--ink)}
+.pmap-hint{font:400 15px/1.4 var(--sans);color:var(--muted);margin:10px 0 0}
+
+/* ---------- commitments ---------- */
+.commit{margin-top:clamp(56px,7vw,88px);background:var(--base);color:#fff;border-radius:24px;padding:clamp(28px,4.4vw,56px);position:relative;overflow:hidden}
+.commit::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 90% at 100% 0%,#1C5A40 0%,rgba(28,90,64,0) 70%);pointer-events:none}
+.commit>*{position:relative}
+.commit .k{font:600 15px/1.2 var(--sans);color:var(--gold-lt);margin:0 0 12px}
+.commit h3{color:#fff;margin:0 0 24px}
+.c4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1px solid rgba(212,188,126,.4)}
+.c4 div{padding:22px 28px 22px 0;border-bottom:1px solid rgba(212,188,126,.2)}
+.c4 div:nth-child(even){padding-left:28px;padding-right:0;border-left:1px solid rgba(212,188,126,.2)}
+.c4 b{display:block;font:600 clamp(1.2rem,1.7vw,1.45rem)/1.2 var(--display);letter-spacing:-.02em;margin-bottom:8px}
+.c4 b i{font-style:normal;color:var(--gold-lt);margin-right:10px}
+.c4 p{font:400 18px/1.55 var(--serif);color:var(--mint);margin:0}
+.commit .cp{margin:22px 0 0;font:400 16px/1.5 var(--sans);color:var(--mintmuted)}
+
+/* ---------- about ---------- */
+.about{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:56px;align-items:start;margin-top:12px}
+.career{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.career li{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:6px 24px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.career .org{font:600 1.05rem/1.3 var(--display);letter-spacing:-.01em}
+.career .org small{display:block;font:400 14.5px/1.4 var(--sans);color:var(--muted);letter-spacing:0;margin-top:4px}
+.career .what{font:400 17.5px/1.55 var(--serif);color:var(--body)}
+.career .what em{display:block;font:500 15.5px/1.4 var(--sans);font-style:normal;color:var(--accent);margin-bottom:4px}
+.aboutcard{background:var(--wash);border-radius:20px;padding:26px 28px}
+.ac-name{font:600 1.6rem/1.1 var(--display);letter-spacing:-.03em;margin:0 0 14px}
+.aboutcard h5{font:600 14px/1.2 var(--sans);color:var(--gold-ink);margin:18px 0 8px;letter-spacing:.01em}
+.aboutcard ul{list-style:none;margin:0;padding:0;font:400 15.5px/1.5 var(--sans);color:var(--body)}
+.aboutcard li{padding:8px 0;border-top:1px solid var(--rule)}
+.ac-contact{font:400 16.5px/1.75 var(--sans);margin:0}
+.ac-home{font:500 16px/1.5 var(--sans);color:var(--accent);margin:12px 0 0}
+
+/* ---------- sources ---------- */
+.sources{font:400 16px/1.55 var(--sans);margin:8px 0 0;padding-left:24px;color:var(--body);max-width:56rem}
+.sources li{margin-bottom:12px;scroll-margin-top:96px}
+.sources li:target{background:#FBF5E4;border-radius:6px;outline:4px solid #FBF5E4}
+.sources span{color:var(--muted)}
+details.mnote{margin-top:28px;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);max-width:56rem}
+.indep-b{margin-top:28px;font:500 16px/1.55 var(--sans);color:var(--ink);padding:14px 18px;border-left:3px solid var(--gold);background:var(--wash);border-radius:4px 14px 14px 4px;max-width:56rem}
+
+.foot{background:var(--base);color:var(--mint);margin-top:96px;padding:56px var(--gut) 64px;font:400 16.5px/1.6 var(--sans);border-top:4px solid var(--gold)}
+.foot-in{max-width:1360px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 56px}
+.foot b{color:#fff;font-weight:600}
+.foot a{color:var(--gold-lt)}
+.foot p{margin:0 0 10px}
+a[href^="mailto:"]{overflow-wrap:anywhere}
+
+/* ---------- contents panel ---------- */
+dialog.toc{border:0;padding:0;margin:0;width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;background:var(--base);color:#fff;overflow:auto}
+dialog.toc[open]{display:flex;flex-direction:column;animation:tocin .5s var(--ease)}
+dialog.toc.closing{animation:tocout .26s ease forwards}
+dialog.toc::backdrop{background:rgba(15,59,42,.6)}
+@keyframes tocin{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
+@keyframes tocout{to{opacity:0;transform:translateY(-10px)}}
+.toc-top{height:64px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 var(--gut);border-bottom:1px solid rgba(212,188,126,.25)}
+.toc-top .brand{color:#fff}
+.toc-top .btn{background:transparent;border-color:rgba(255,255,255,.3);color:#fff}
+.toc-in{flex:1;max-width:1100px;width:100%;margin:0 auto;padding:clamp(28px,5vh,64px) var(--gut) 56px;align-content:center;display:grid}
+.toc-in ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 36px}
+.toc-in a{display:block;color:#fff;text-decoration:none;border-top:1px solid rgba(212,188,126,.3);padding-top:14px}
+.toc-in a b{display:block;font:600 clamp(1.3rem,1.9vw,1.7rem)/1.15 var(--display);letter-spacing:-.025em;transition:color .25s}
+.toc-in a b i{font-style:normal;color:var(--gold-lt);margin-right:10px}
+.toc-in a span{display:block;font:400 15px/1.45 var(--sans);color:var(--mintmuted);margin-top:6px}
+.toc-in a:hover b{color:var(--gold-lt)}
+.toc-in a.now b::after{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--gold-lt);margin-left:12px;vertical-align:.25em}
+
+/* ---------- narrower screens ---------- */
+@media (max-width:1100px){
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cycle{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cycle li:nth-child(3)::after{display:none}
+  .figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .figs li:nth-child(3){padding-left:0;border-left:0}
+  .figs li:nth-child(n+3){border-top:1px solid rgba(212,188,126,.25)}
+  .toc-in ol{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:860px){
+  body{font-size:19px}
+  html{scroll-padding-top:70px}
+  .top{height:58px;gap:12px}
+  .brand{font-size:17px}
+  .btn{height:42px;padding:0 15px;font-size:15.5px}
+  .top:not(.dark) .brand{display:none}
+  .here{text-align:left;font-size:16.5px}
+  .open{padding-top:96px;min-height:auto}
+  .mults{grid-template-columns:minmax(0,1fr);gap:22px}
+  .lab,.campus-two,.about{grid-template-columns:minmax(0,1fr)}
+  .out-box{position:static}
+  .pmap{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pd{grid-template-columns:minmax(0,1fr)}
+  .c4{grid-template-columns:minmax(0,1fr)}
+  .c4 div:nth-child(even){padding-left:0;border-left:0}
+  .c4 div{padding-right:0}
+  .foot-in{grid-template-columns:minmax(0,1fr)}
+  .about{gap:28px}
+}
+@media (max-width:700px){
+  .cards{grid-template-columns:minmax(0,1fr)}
+  .cycle{grid-template-columns:minmax(0,1fr)}
+  .cycle li::after{display:none}
+  .cycle li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:0 14px;align-items:start}
+  .cycle li::before{margin:0;grid-row:1/span 2}
+  .annot{grid-template-columns:minmax(0,1fr)}
+  .toc-in ol{grid-template-columns:minmax(0,1fr);gap:18px}
+  .career li{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:639px){
+  .pmap{grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--ink)}
+  .tile{display:grid;grid-template-columns:minmax(0,1fr) 24px;align-items:center;gap:2px 12px;min-height:0;border:0;border-bottom:1px solid var(--rule);border-radius:0;padding:14px 2px;background:transparent}
+  .tile small{grid-column:1}
+  .tile .ind{display:block;grid-column:2;grid-row:1/span 2;font:300 26px/1 var(--sans);color:var(--muted);transition:transform .35s var(--ease)}
+  .tile[aria-expanded="true"]{background:transparent;color:var(--ink);box-shadow:none;border-bottom-color:transparent}
+  .tile[aria-expanded="true"] small{color:var(--muted)}
+  .tile[aria-expanded="true"] .ind{transform:rotate(45deg)}
+  .pd{border-radius:12px;margin:0 0 12px}
+  .pmap-hint{display:none}
+}
+@media (max-width:520px){
+  .figs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .figs li{padding-right:12px}
+  .figs li+li{padding-left:12px}
+  .figs li:nth-child(3){padding-left:0}
+  .figs b{font-size:clamp(1.9rem,9vw,2.4rem)}
+  .figs span{font-size:14.5px}
+  .open h1{font-size:clamp(2.9rem,14.5vw,4.2rem)}
+}
+
+/* ---------- printing ---------- */
+@media print{
+  .top,.rail,.toc,.skip,.ctas,.toggle,.reset,input[type=range],.pmap-hint{display:none!important}
+  .shell{display:block}
+  .open{min-height:0;padding-top:24px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .commit,.foot,.cycle li,.tile[aria-expanded="true"],.toggle button{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .out-box{position:static}
+  .pd[hidden]{display:grid!important}
+  .card,.cycle li,.c4 div,.career li,.lesson,.mults>div,.chart,.pd{break-inside:avoid}
+  .sec{padding-top:40px}
+  a{color:inherit}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the analysis</a>
+
+<header class="top dark" id="top">
+  <a class="brand" href="#overview">Steve Vassallo</a>
+  <div class="here" id="here" aria-hidden="true"></div>
+  <div class="acts">
+    <a class="lnk" href="#about">About Steve</a>
+    <a class="lnk" href="#sources">Sources</a>
+    <a class="lnk" href="Steve-Vassallo-Cover-Letter.pdf">Cover letter</a>
+    <a class="lnk" href="Steve-Vassallo-Resume.pdf">Resume</a>
+    <button class="btn" id="tocBtn" type="button" aria-haspopup="dialog" aria-controls="toc">
+      <svg class="ring" viewBox="0 0 20 20" aria-hidden="true"><circle class="bg" cx="10" cy="10" r="8"/><circle class="fg" id="ringFg" cx="10" cy="10" r="8" stroke-dasharray="50.27" stroke-dashoffset="50.27"/></svg>
+      Contents
+    </button>
+  </div>
+  <div class="prog" id="prog" aria-hidden="true"></div>
+</header>
+
+<!-- 0. OPENING -->
+<section class="open" id="overview" data-title="Overview" aria-labelledby="h-open">
+  <div class="open-in">
+    <p class="kick">Le Moyne College &middot; Finance and Administration</p>
+    <h1 id="h-open">Steward. Invest. Serve.</h1>
+    <p class="stand">How I would help keep Le Moyne&rsquo;s mission possible: a look at the college&rsquo;s enrollment, finances, programs and campus, built from public data.</p>
+    <ul class="figs" aria-label="Le Moyne College at a glance">
+      <li><b data-count="2911" data-fmt="int">2,911</b><span>students, fall 2026<sup class="fn"><a href="#s3" aria-label="Source 3">3</a></sup></span></li>
+      <li><b data-count="160.4" data-fmt="m1">$160.4M</b><span>total revenue, fiscal 2025 (Form 990)<sup class="fn"><a href="#s4" aria-label="Source 4">4</a></sup></span></li>
+      <li><b data-count="347.6" data-fmt="m1">$347.6M</b><span>net assets, fiscal 2025 (Form 990)<sup class="fn"><a href="#s4" aria-label="Source 4">4</a></sup></span></li>
+      <li><b data-count="300" data-fmt="mplus">$300M+</b><span>endowment<sup class="fn"><a href="#s6" aria-label="Source 6">6</a></sup></span></li>
+    </ul>
+    <p class="indep">Independent analysis from public sources by Steve Vassallo. Not affiliated with or endorsed by Le Moyne College.</p>
+    <div class="ctas">
+      <a class="cta primary" href="#enrollment">Start <span aria-hidden="true">&darr;</span></a>
+      <a class="cta" href="#about">About Steve</a>
+    </div>
+  </div>
+</section>
+
+<div class="shell">
+<aside class="rail" aria-label="Sections">
+  <nav>
+    <ol>
+      <li><a href="#overview" data-for="overview"><b>0</b> Overview</a></li>
+      <li><a href="#enrollment" data-for="enrollment"><b>1</b> Enrollment</a></li>
+      <li><a href="#finances" data-for="finances"><b>2</b> Finances</a></li>
+      <li><a href="#model" data-for="model"><b>3</b> Model</a></li>
+      <li><a href="#growth" data-for="growth"><b>4</b> Growth</a></li>
+      <li><a href="#campus" data-for="campus"><b>5</b> Campus</a></li>
+      <li><a href="#approach" data-for="approach"><b>6</b> Approach</a></li>
+      <li><a href="#about" data-for="about"><b>7</b> About</a></li>
+      <li><a href="#sources" data-for="sources"><b>8</b> Sources</a></li>
+    </ol>
+  </nav>
+</aside>
+
+<main id="main" tabindex="-1">
+
+<!-- 1. ENROLLMENT -->
+<section class="sec" id="enrollment" data-title="Enrollment" aria-labelledby="h-enr" tabindex="-1">
+  <p class="eyebrow"><b>1</b> Enrollment</p>
+  <h2 id="h-enr">Enrollment</h2>
+  <p class="lead">Interest in Le Moyne grew through 2025, with first-year applications up 13% from 2021. Turning that interest into enrolled students, and keeping graduate enrollment growing, are the two biggest levers in the budget.</p>
+
+  <h3>Students on campus, fall 2021 to fall 2026</h3>
+  <p class="take">Enrollment moved from 3,301 to 2,911 students over five falls, a pressure that private colleges across the Northeast share.</p>
+  <div class="chart" id="chEnroll" role="img" aria-label="Stacked bars of undergraduate and graduate enrollment, fall 2021 to fall 2026. Totals: 3,301; 3,203; 3,169; 3,091; 3,042; 2,911."></div>
+  <div class="annot" aria-label="Change from fall 2021 to fall 2026 (estimates from published figures)">
+    <div><b>&minus;390</b><span>students in total (&minus;11.8%), fall 2021 to fall 2026 (estimate)</span></div>
+    <div><b>&minus;10.7%</b><span>undergraduate, 2,713 to 2,422 (estimate)</span></div>
+    <div><b>&minus;16.8%</b><span>graduate, 588 to 489 (estimate)</span></div>
+  </div>
+  <p class="src">Source: Le Moyne College Statistics, 2021 to 2026 (Institutional Research)<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup>. Headcounts at the fall census. Changes are estimates calculated from the published figures.</p>
+  <details class="data"><summary>Show the data</summary><div class="tblwrap" id="tblEnroll"></div></details>
+
+  <h3>The admission funnel, year by year</h3>
+  <p class="take">The applicant pool grew through fall 2025 as admission became more selective, and in fall 2026 yield rose to 11.7%, the highest of the six years shown.</p>
+  <div class="mults">
+    <div><h4>Applications and admits<small>First-year applicants</small></h4><div class="chart" id="chApps" role="img" aria-label="Lines of first-year applications and admits, fall 2021 to fall 2026."></div></div>
+    <div><h4>First-year enrollees<small>Dashed line: the strategic plan&rsquo;s goal of up to 700</small></h4><div class="chart" id="chFY" role="img" aria-label="Bars of first-year enrollees, fall 2021 to fall 2026, with a dashed reference line at the goal of 700."></div></div>
+    <div><h4>Admit rate and yield<small>Estimates: admits &divide; applications; enrollees &divide; admits</small></h4><div class="chart" id="chRates" role="img" aria-label="Lines of admit rate and yield, fall 2021 to fall 2026."></div></div>
+  </div>
+  <p class="src">Sources: Le Moyne College Statistics<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup>; goal of an entering class of up to 700 from <i>Tomorrow Together</i><sup class="fn"><a href="#s5" aria-label="Source 5">5</a></sup>. Admit rate and yield are estimates.</p>
+  <details class="data"><summary>Show the data</summary><div class="tblwrap" id="tblFunnel"></div></details>
+
+  <p class="after">Small changes compound here. Each additional 25 first-year students who stay for four years adds roughly 100 students to the campus. The model in Section 3 makes that concrete.</p>
+</section>
+
+<!-- 2. FINANCES -->
+<section class="sec" id="finances" data-title="Finances" aria-labelledby="h-fin" tabindex="-1">
+  <p class="eyebrow"><b>2</b> Finances</p>
+  <h2 id="h-fin">Finances</h2>
+  <p class="lead">Le Moyne has grown its balance sheet, with net assets up to $347.6M and liabilities down since 2022. Like most private colleges, its main task now is keeping expense growth in line with tuition and program revenue.</p>
+
+  <h3>Revenue and expenses, fiscal 2021 to 2025</h3>
+  <p class="take" id="finTake">From fiscal 2021 to 2025, total expenses grew 21.8% and program service revenue grew 9.0% (estimates), the gap most private colleges are working to close.</p>
+  <div class="chart-tools">
+    <div class="toggle" role="group" aria-label="Chart scale">
+      <button type="button" data-mode="usd" aria-pressed="true">$ millions</button>
+      <button type="button" data-mode="idx" aria-pressed="false">Index (2021 = 100)</button>
+    </div>
+  </div>
+  <div class="chart" id="chFin" role="img" aria-label="Lines of total revenue, total expenses and program service revenue, fiscal 2021 to 2025."></div>
+  <p class="src">Source: Form 990 filings, fiscal years ending May 31 (ProPublica Nonprofit Explorer)<sup class="fn"><a href="#s4" aria-label="Source 4">4</a></sup>. Index values and growth rates are estimates.</p>
+
+  <h3>Net assets and liabilities, fiscal 2021 to 2025</h3>
+  <p class="take">Net assets rose to $347.6M in fiscal 2025, and liabilities have come down from $112.6M in fiscal 2022 to $103.1M.</p>
+  <div class="chart" id="chBal" role="img" aria-label="Grouped bars of net assets and total liabilities, fiscal 2021 to 2025."></div>
+  <p class="src">Source: Form 990 filings<sup class="fn"><a href="#s4" aria-label="Source 4">4</a></sup>, end of each fiscal year, $ millions.</p>
+  <details class="data"><summary>Show the data</summary><div class="tblwrap" id="tblFin"></div></details>
+
+  <p class="method"><b>Method note.</b> Form 990 total revenue includes investment returns and gifts, which move with markets. Audited statements, which separate operating from non-operating activity, are the better basis for budget decisions, and Section 8 lists where to find them.</p>
+</section>
+
+<!-- 3. MODEL -->
+<section class="sec" id="model" data-title="A five-year model" aria-labelledby="h-model" tabindex="-1">
+  <p class="eyebrow"><b>3</b> Model</p>
+  <h2 id="h-model">A five-year model</h2>
+  <p class="lead">The best budget conversations start with shared assumptions. This simple model shows how enrollment, pricing and cost choices interact over five years.</p>
+  <p class="illus"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 7v4.5M8 4.3v.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Illustrative. Not Le Moyne&rsquo;s budget.</p>
+
+  <div class="lab">
+    <div class="ctls" role="group" aria-label="Model assumptions">
+      <p class="mini" id="mMini" aria-hidden="true"></p>
+      <div class="ctl"><label for="mFY">Entering first-year class <output id="oFY" for="mFY"></output></label>
+        <input type="range" id="mFY" min="450" max="750" step="10" value="560">
+        <p class="why">Assumption. Fall 2026: 563 students; plan goal: up to 700.</p></div>
+      <div class="ctl"><label for="mRet">First-to-second-year retention <output id="oRet" for="mRet"></output></label>
+        <input type="range" id="mRet" min="78" max="92" step="1" value="87">
+        <p class="why">Assumption. Latest published: <i>87%</i> (fall 2024 cohort); plan goal: 90%.</p></div>
+      <div class="ctl"><label for="mGrad">Graduate enrollment change per year <output id="oGrad" for="mGrad"></output></label>
+        <input type="range" id="mGrad" min="-8" max="10" step="1" value="0">
+        <p class="why">Assumption. Starts from 489 graduate students in fall 2026.</p></div>
+      <div class="ctl"><label for="mPrice">Net price change per year <output id="oPrice" for="mPrice"></output></label>
+        <input type="range" id="mPrice" min="-2" max="5" step="0.5" value="2">
+        <p class="why">Assumption. Tuition after institutional aid, per student.</p></div>
+      <div class="ctl"><label for="mComp">Compensation growth per year <output id="oComp" for="mComp"></output></label>
+        <input type="range" id="mComp" min="0" max="6" step="0.5" value="3">
+        <p class="why">Assumption. Salaries and benefits, 60% of expenses.</p></div>
+      <div class="ctl"><label for="mOther">Other expense growth per year <output id="oOther" for="mOther"></output></label>
+        <input type="range" id="mOther" min="0" max="6" step="0.5" value="3">
+        <p class="why">Assumption. Everything else, 40% of expenses.</p></div>
+      <button class="btn reset" type="button" id="mReset">Reset to the defaults</button>
+    </div>
+    <div class="out-box panel-bg">
+      <p class="callout" id="mCall" aria-live="polite"></p>
+      <p class="callsub">Revenue index (net tuition) and expense index, starting point = 100.</p>
+      <div class="chart" id="chModel" role="img" aria-label="Five-year lines of the revenue index and expense index, with the gap between them shaded."></div>
+      <p class="enr-cap">Total enrollment each year</p>
+      <div class="enr-row" id="mEnr"></div>
+    </div>
+  </div>
+
+  <details class="how">
+    <summary>How this works</summary>
+    <ul>
+      <li><b>Every input is an assumption</b>, and the model is illustrative: not a forecast and not Le Moyne&rsquo;s budget.</li>
+      <li><b>Undergraduates</b> follow a simple four-class cohort model. Each year a new class enters at the slider&rsquo;s size; each class carries forward with the retention rate into year 2 and fixed later-year persistence of 95% and 97% (assumptions). The starting classes are built from the entering classes of fall 2023 to fall 2026. Students outside the four cohorts (transfers, part-time and non-degree students and those finishing beyond four years) are held at their fall 2026 level, so the starting point matches the 2,422 undergraduates reported.</li>
+      <li><b>Graduate enrollment</b> starts at 489 (fall 2026) and changes by the slider rate each year.</li>
+      <li><b>Net tuition revenue</b> = students &times; net price, indexed so fiscal 2025 program service revenue ($125.4M) = 100. The starting point uses fall 2026 enrollment; one blended net price is used for all students (assumption).</li>
+      <li><b>Expenses</b> start at an index of 100 for fiscal 2025, with 60% compensation and 40% other (assumption), each growing at its slider rate.</li>
+      <li><b>The gap</b> is the revenue index minus the expense index in year five. It shows how quickly a small difference in rates compounds, a dynamic nearly every private college manages.</li>
+    </ul>
+  </details>
+
+  <p class="after">In practice I would build this with the Budget Committee, using Le Moyne&rsquo;s real data, so every division sees the same tradeoffs at the same time.</p>
+</section>
+
+<!-- 4. GROWTH -->
+<section class="sec" id="growth" data-title="Where to grow" aria-labelledby="h-growth" tabindex="-1">
+  <p class="eyebrow"><b>4</b> Growth</p>
+  <h2 id="h-growth">Where to grow</h2>
+  <p class="lead">Le Moyne is already investing where demand and mission meet. The finance office&rsquo;s job is to know the economics of each, and fund them with confidence.</p>
+  <div class="cards">
+    <article class="card">
+      <h4>Health professions graduate programs</h4>
+      <dl>
+        <dt>What it is</dt><dd>Graduate programs in nursing, physician assistant studies, clinical mental health counseling and occupational therapy, now supported by a five-year, $5M state grant starting January 2026 that funds Le Moyne&rsquo;s HOPES program.<sup class="fn"><a href="#s7" aria-label="Source 7">7</a></sup></dd>
+        <dt>Why it matters</dt><dd>These programs answer the region&rsquo;s need for clinicians and carry the Jesuit call to serve others into the professions.</dd>
+        <dt>What I would want to know</dt><dd class="q">Contribution margin by program after clinical placement costs; capacity in labs and clinical sites; and how net price and enrollment look when the grant ends.</dd>
+      </dl>
+    </article>
+    <article class="card">
+      <h4>Doctoral programs</h4>
+      <dl>
+        <dt>What it is</dt><dd>The college&rsquo;s first two doctoral programs: an Ed.D. in Executive Leadership and a Doctor of Nursing Practice.<sup class="fn"><a href="#s6" aria-label="Source 6">6</a></sup></dd>
+        <dt>Why it matters</dt><dd>They extend Le Moyne&rsquo;s graduate reach to working professionals and build on strengths the college already has.</dd>
+        <dt>What I would want to know</dt><dd class="q">Break-even cohort size, faculty load and accreditation costs, and how many years each takes to reach a steady state.</dd>
+      </dl>
+    </article>
+    <article class="card">
+      <h4>Applied physics</h4>
+      <dl>
+        <dt>What it is</dt><dd>A new major launching in fall 2026.<sup class="fn"><a href="#s6" aria-label="Source 6">6</a></sup></dd>
+        <dt>Why it matters</dt><dd>It connects the sciences to careers in engineering and technology, and gives science-minded students one more reason to choose Le Moyne.</dd>
+        <dt>What I would want to know</dt><dd class="q">The cost of adding a section and any lab equipment, against demand from admitted students and any lift in yield.</dd>
+      </dl>
+    </article>
+    <article class="card">
+      <h4>ERIE21</h4>
+      <dl>
+        <dt>What it is</dt><dd>Technology and innovation pathways that open opportunities for underserved students, supported by a $7.2M grant in 2022, the largest in the college&rsquo;s history.<sup class="fn"><a href="#s7" aria-label="Source 7">7</a></sup></dd>
+        <dt>Why it matters</dt><dd>It joins access, a core Jesuit commitment, to the skills regional employers need.</dd>
+        <dt>What I would want to know</dt><dd class="q">Which costs the grant covers today, what continues after it ends, and the outcomes that would justify carrying it forward.</dd>
+      </dl>
+    </article>
+    <article class="card">
+      <h4>Madden College of Business and Economics</h4>
+      <dl>
+        <dt>What it is</dt><dd>Le Moyne&rsquo;s business school, renamed the Madden College of Business and Economics in 2023.<sup class="fn"><a href="#s8" aria-label="Source 8">8</a></sup></dd>
+        <dt>Why it matters</dt><dd>Business programs draw both undergraduate and graduate students, and they connect the college to Central New York&rsquo;s employers.</dd>
+        <dt>What I would want to know</dt><dd class="q">Margins by graduate program and delivery mode, and where demand supports another section or a new credential.</dd>
+      </dl>
+    </article>
+    <article class="card">
+      <h4>Continuing and professional education</h4>
+      <dl>
+        <dt>What it is</dt><dd>Continuous learning for adults and working professionals, including an office of continuous learning, a priority in the <i>Tomorrow Together</i> strategic plan.<sup class="fn"><a href="#s5" aria-label="Source 5">5</a></sup></dd>
+        <dt>Why it matters</dt><dd>It serves learners beyond the traditional college years and adds revenue that does not depend on the size of the entering class.</dd>
+        <dt>What I would want to know</dt><dd class="q">Market size and pricing, the cost of delivery, and which offerings can share faculty and space with degree programs.</dd>
+      </dl>
+    </article>
+  </div>
+  <p class="closer">The next strategic plan is due soon. A shared financial model is the best gift the finance office can give it.</p>
+</section>
+
+<!-- 5. CAMPUS -->
+<section class="sec" id="campus" data-title="The campus" aria-labelledby="h-campus" tabindex="-1">
+  <p class="eyebrow"><b>5</b> Campus</p>
+  <h2 id="h-campus">The campus</h2>
+  <p class="lead">A 160-acre campus with 35 buildings<sup class="fn"><a href="#s8" aria-label="Source 8">8</a></sup> is Le Moyne&rsquo;s largest physical asset and one of its largest long-term commitments.</p>
+
+  <h3>The stewardship cycle</h3>
+  <ol class="cycle" aria-label="The stewardship cycle, five steps that repeat">
+    <li>Building condition assessment<small>Every building, every major system, on one scale</small></li>
+    <li>Deferred maintenance plan<small>Ranked by risk to students, programs and cost</small></li>
+    <li>Energy and sustainability savings<small>Savings that help pay for the work</small></li>
+    <li>Capital plan tied to financing capacity<small>What the college can carry, year by year</small></li>
+    <li>Board approval<small>Through the Master Plan and Construction Committee</small></li>
+  </ol>
+  <p class="cycle-back"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M15 9a6 6 0 1 1-2-4.5M13 1.5v3.2h-3.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Then the cycle starts again, with each year&rsquo;s results feeding the next assessment.</p>
+
+  <div class="campus-two">
+    <div>
+      <p><i>Tomorrow Together</i> sets goals for sustainability, including regular ESG reporting and an office of sustainability, and it names the Vice President for Finance and Administration as the champion of that goal.<sup class="fn"><a href="#s5" aria-label="Source 5">5</a></sup> Sustainability and the capital plan are the same conversation: energy savings help pay for the maintenance they come from, and a clear plan makes both easier to finance.</p>
+      <p>The campus also sits inside a larger effort, the LeMoyne Area Neighborhood Development Strategy, with the Town of DeWitt and the City of Syracuse.<sup class="fn"><a href="#s8" aria-label="Source 8">8</a></sup> Capital choices on campus can strengthen the neighborhood around it, and the partnership can open doors to funding a college would not reach alone.</p>
+    </div>
+    <aside class="lesson" aria-labelledby="h-lessons">
+      <p class="k">From Foundation Housing</p>
+      <h4 id="h-lessons">Lessons from 21 renovations</h4>
+      <p>At Foundation Housing, an in-house construction company renovated 21 historic and older buildings.</p>
+      <p class="big">The biggest lesson: most construction risk is eliminated in preconstruction, before the first contract is signed.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- 6. APPROACH -->
+<section class="sec" id="approach" data-title="The portfolio and how I would lead it" aria-labelledby="h-appr" tabindex="-1">
+  <p class="eyebrow"><b>6</b> Approach</p>
+  <h2 id="h-appr">The portfolio and how I would lead it</h2>
+  <p class="lead">Every office in this portfolio exists to serve students and the people who teach and support them. In the spirit of <i>cura personalis</i>, care for the whole person, here is what each office needs from its Vice President, and where I have done that work.</p>
+
+  <h3>The offices in the portfolio</h3>
+  <div class="pmap" id="pmap">
+    <button class="tile" type="button" aria-expanded="false" aria-controls="pd-fin">Finance<small>Controller, Accounting, Accounts Payable, Procurement, Bursar</small><span class="ind" aria-hidden="true">+</span></button>
+    <div class="pd" id="pd-fin" role="region" aria-label="Finance">
+      <div><h5>What this office needs from its VP</h5><p>Trusted numbers, timely closes and clean audits.</p></div>
+      <div><h5>Where I have done this work</h5><p>Built and ran the accounting for ten entities at Foundation Housing; audited financial statements at Ernst &amp; Young; led the effort to re-create NYU&rsquo;s financial statements in Oracle Business Intelligence; led the annual budget process in the NYU Stern budget office.</p></div>
+    </div>
+    <button class="tile" type="button" aria-expanded="false" aria-controls="pd-hr">Human Resources<small>Payroll, Student Employment</small><span class="ind" aria-hidden="true">+</span></button>
+    <div class="pd" id="pd-hr" role="region" aria-label="Human Resources">
+      <div><h5>What this office needs from its VP</h5><p>Fair, competitive compensation and benefits, and good people practices.</p></div>
+      <div><h5>Where I have done this work</h5><p>Handled human resources directly while building Foundation Housing; served on CU Boulder&rsquo;s task force with graduate student leaders on stipends, fees and benefits.</p></div>
+    </div>
+    <button class="tile" type="button" aria-expanded="false" aria-controls="pd-sec">Campus Security<small>Part of Human Resources</small><span class="ind" aria-hidden="true">+</span></button>
+    <div class="pd" id="pd-sec" role="region" aria-label="Campus Security">
+      <div><h5>What this office needs from its VP</h5><p>Safe students and employees, and preparedness.</p></div>
+      <div><h5>Where I have done this work</h5><p>Responsible for resident safety across 47 properties at Foundation Housing, including smart locks and security systems; advised Syracuse University&rsquo;s Chancellor through COVID-19 and led the effort to build a custom testing system.</p></div>
+    </div>
+    <button class="tile" type="button" aria-expanded="false" aria-controls="pd-it">Information Technology<small>Systems, security, data</small><span class="ind" aria-hidden="true">+</span></button>
+    <div class="pd" id="pd-it" role="region" aria-label="Information Technology">
+      <div><h5>What this office needs from its VP</h5><p>Reliable systems, security, and smart use of data and AI.</p></div>
+      <div><h5>Where I have done this work</h5><p>Led the build of a financial and operational data platform on Google Cloud at Foundation Housing; led Syracuse University&rsquo;s university-wide move to Tableau; supported NYU&rsquo;s Workday implementation.</p></div>
+    </div>
+    <button class="tile" type="button" aria-expanded="false" aria-controls="pd-fac">Facilities and Planning<small>Buildings, grounds, capital projects</small><span class="ind" aria-hidden="true">+</span></button>
+    <div class="pd" id="pd-fac" role="region" aria-label="Facilities and Planning">
+      <div><h5>What this office needs from its VP</h5><p>A capital plan the Board trusts, and projects delivered on budget.</p></div>
+      <div><h5>Where I have done this work</h5><p>Oversee Foundation Housing&rsquo;s in-house construction company, which has renovated 21 historic and older buildings; advised on capital planning at NYU Stern.</p></div>
+    </div>
+    <button class="tile" type="button" aria-expanded="false" aria-controls="pd-risk">Risk Management and Insurance<small>Coverage, claims, enterprise risk</small><span class="ind" aria-hidden="true">+</span></button>
+    <div class="pd" id="pd-risk" role="region" aria-label="Risk Management and Insurance">
+      <div><h5>What this office needs from its VP</h5><p>The right coverage at the right price, and enterprise risk awareness.</p></div>
+      <div><h5>Where I have done this work</h5><p>Manage Foundation Housing&rsquo;s property and liability insurance program.</p></div>
+    </div>
+    <button class="tile" type="button" aria-expanded="false" aria-controls="pd-gfc">Government, Foundation and Corporate Relations<small>Grants and partnerships</small><span class="ind" aria-hidden="true">+</span></button>
+    <div class="pd" id="pd-gfc" role="region" aria-label="Government, Foundation and Corporate Relations">
+      <div><h5>What this office needs from its VP</h5><p>Partnerships and grants that fund the mission.</p></div>
+      <div><h5>Where I have done this work</h5><p>Worked with CU Boulder&rsquo;s government relations team on Colorado SB18-206; led the state and National Park Service approvals for historic tax credits; a partnership with an upstate New York university to redevelop eight university-owned properties.</p></div>
+    </div>
+    <button class="tile" type="button" aria-expanded="false" aria-controls="pd-out">Outsourced Services<small>Dining, bookstore</small><span class="ind" aria-hidden="true">+</span></button>
+    <div class="pd" id="pd-out" role="region" aria-label="Outsourced Services">
+      <div><h5>What this office needs from its VP</h5><p>Good contracts, good service and good margins.</p></div>
+      <div><h5>Where I have done this work</h5><p>Manage vendor contracts across 47 residential properties; understand residence hall economics as a student housing operator.</p></div>
+    </div>
+  </div>
+  <p class="pmap-hint">Select an office to see what it needs and where I have done the work.</p>
+  <p class="src">Portfolio as described in the position posting<sup class="fn"><a href="#s1" aria-label="Source 1">1</a></sup>.</p>
+
+  <div class="commit" aria-labelledby="h-commit">
+    <p class="k">In my first year</p>
+    <h3 id="h-commit">Four commitments</h3>
+    <div class="c4">
+      <div><b><i>1</i>A multi-year model the whole campus trusts.</b><p>Enrollment, discount, program and compensation scenarios tied directly to the budget, so the Budget Committee and the Board see tradeoffs early, and Le Moyne goes into its next strategic plan with clear choices.</p></div>
+      <div><b><i>2</i>Fund growth where Le Moyne is distinctive.</b><p>Understand the economics of the health professions graduate programs, the new doctoral programs, applied physics and ERIE21, and invest where demand and mission meet.</p></div>
+      <div><b><i>3</i>Steward the campus and its capital.</b><p>A capital plan tied to financing capacity, deferred maintenance and energy savings, built with the master plan and the neighborhood partnership around campus.</p></div>
+      <div><b><i>4</i>Make operations serve people.</b><p>Strong controls and cybersecurity, modern systems and thoughtful use of AI that gives staff time back, and HR and safety that support every student and employee.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. ABOUT -->
+<section class="sec" id="about" data-title="About Steve" aria-labelledby="h-about" tabindex="-1">
+  <p class="eyebrow"><b>7</b> About</p>
+  <h2 id="h-about">About Steve</h2>
+  <p class="lead">I grew up in Syracuse, built my career at four universities, and came home to invest in Central New York. I believe administration exists to make a college&rsquo;s mission possible, and to keep it possible through hard years.</p>
+  <div class="about">
+    <ol class="career" aria-label="Career, newest first">
+      <li><div class="org">Foundation Housing<small>2018 to present</small></div><div class="what"><em>Chief Financial Officer and Controller</em>Accounting and controls for ten entities; budgets, cash and financing from $500K to $50M in assets at market value; historic tax credits with Sherwin-Williams; in-house construction; insurance, HR, technology and resident safety.</div></li>
+      <li><div class="org">Syracuse University<small>2019 to 2023</small></div><div class="what"><em>Assistant Vice President, Institutional Research</em>Oversaw the enrollment projections behind tuition revenue presented to the Board of Trustees; long-range housing plan projections; COVID-19 response.</div></li>
+      <li><div class="org">University of Colorado Boulder<small>2015 to 2019</small></div><div class="what"><em>Assistant Vice Chancellor, Office of Data Analytics</em>In the division of the Vice Chancellor for Business, Finance and Infrastructure: led the design of an enrollment-based funding model; SB18-206 forecasts with government relations.</div></li>
+      <li><div class="org">New York University<small>2012 to 2015</small></div><div class="what"><em>Founding Director, Decision Support Group</em>Reporting to the Vice President for Budget and Financial Planning.</div></li>
+      <li><div class="org">Columbia University Medical Center and NYU Stern<small>2007 to 2012</small></div><div class="what"><em>Budget and financial analysis</em>Columbia University Medical Center, Dean&rsquo;s Office of the College of Physicians &amp; Surgeons (2011 to 2012); NYU Stern budget office (2007 to 2011).</div></li>
+      <li><div class="org">Earlier<small>2005 to 2007</small></div><div class="what">Ernst &amp; Young and MHR Fund Management.</div></li>
+    </ol>
+    <div class="aboutcard">
+      <p class="ac-name">Steve Vassallo</p>
+      <h5>Education</h5>
+      <ul>
+        <li>M.P.A., Nonprofit Financial Management, NYU Wagner</li>
+        <li>Doctoral study in higher education, NYU Steinhardt (advanced to candidacy; published in <i>The Journal of Higher Education</i>)</li>
+        <li>B.S., Finance and Accounting, Syracuse University</li>
+      </ul>
+      <h5>Contact</h5>
+      <p class="ac-contact"><a href="mailto:steve.vassallo@foundationhousing.co">steve.vassallo@foundationhousing.co</a><br><a href="https://www.linkedin.com/in/steve-vassallo-1895247/">LinkedIn</a><br><a href="Steve-Vassallo-Cover-Letter.pdf">Cover letter (PDF)</a><br><a href="Steve-Vassallo-Resume.pdf">Resume (PDF)</a></p>
+      <p class="ac-home">Based in Manlius, minutes from campus.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. SOURCES -->
+<section class="sec" id="sources" data-title="Sources" aria-labelledby="h-src" tabindex="-1">
+  <p class="eyebrow"><b>8</b> Sources</p>
+  <h2 id="h-src">Sources</h2>
+  <p class="note">Data as of December 2026. Every figure on this page comes from the public sources below; derived figures are labelled estimates and model inputs are labelled assumptions.</p>
+  <ol class="sources">
+    <li id="s1"><a href="https://agilitas.wd503.myworkdayjobs.com/LMC/job/Syracuse-NY/Vice-President--Finance-and-Administration_JR100385">Le Moyne College position posting: Vice President, Finance and Administration</a>. <span>Role scope, the offices in the portfolio and the Board committees (paraphrased).</span></li>
+    <li id="s2"><a href="https://www.lemoyne.edu/institutional-research/le-moyne-college-statistics/">Le Moyne College Statistics, 2021 to 2026 (Institutional Research)</a>. <span>Applications, admits, first-year enrollees and fall enrollment.</span></li>
+    <li id="s3"><a href="https://www.lemoyne.edu/institutional-research/">Le Moyne Institutional Research and Common Data Set</a>. <span>Fall 2026 enrollment; the 2025-2026 Common Data Set, including the 87% first-to-second-year retention rate for the fall 2024 cohort.</span></li>
+    <li id="s4"><a href="https://projects.propublica.org/nonprofits/organizations/150545841">Form 990 filings, Le Moyne College (ProPublica Nonprofit Explorer)</a>. <span>Fiscal 2021 to 2025 revenue, expenses, program service revenue, liabilities and net assets. Financial figures only.</span></li>
+    <li id="s5"><a href="https://web.archive.org/web/20260408194853/https://www.lemoyne.edu/wp-content/uploads/2024/05/Tomorrow-Together.pdf"><i>Tomorrow Together</i>: Le Moyne College Strategic Plan, 2023 to 2028</a> (archived copy). <span>Goals including an entering class of up to 700, 90% retention, continuous learning and sustainability.</span></li>
+    <li id="s6"><a href="https://www.lemoyne.edu/meet-le-moyne/our-president/">Our President, Le Moyne College</a>. <span>Endowment over $300M, ERIE21, the applied physics major and the first two doctoral programs.</span></li>
+    <li id="s7"><a href="https://www.cnybj.com/state-awards-le-moyne-college-5-million-for-graduate-students-pursuing-health-care-degrees/">State awards Le Moyne $5 million for graduate health-care students (CNY Business Journal)</a>. <span>The five-year state grant behind HOPES; ERIE21&rsquo;s $7.2M grant in 2022.</span></li>
+    <li id="s8"><a href="https://cnysignal.com/le-moyne-at-80-the-jesuit-college-syracuse-built-in-a-hurry-after-wwii/">Le Moyne at 80 (CNY Signal, April 2026)</a>. <span>Campus size and buildings, the Madden College, the LeMoyne Area Neighborhood Development Strategy.</span></li>
+    <li id="s9"><a href="https://emma.msrb.org/">EMMA, Municipal Securities Rulemaking Board</a>. <span>Search &ldquo;Le Moyne College&rdquo; for audited financial statements and continuing disclosures on the college&rsquo;s bonds.</span></li>
+  </ol>
+  <details class="mnote">
+    <summary>Method notes</summary>
+    <ul>
+      <li><b>Fiscal year:</b> Le Moyne&rsquo;s fiscal year ends May 31. Form 990 figures are for fiscal years 2021 to 2025.</li>
+      <li><b>Form 990 revenue</b> includes investment returns and contributions, so it moves with markets. Program service revenue is closer to tuition and fees, but audited statements are the right basis for operating analysis.</li>
+      <li><b>Enrollment</b> figures are fall census headcounts as published, including non-degree students.</li>
+      <li><b>Admit rate and yield (estimates):</b> admits &divide; applications, and first-year enrollees &divide; admits.</li>
+      <li><b>Growth rates and index values (estimates)</b> are calculated from the published figures.</li>
+      <li><b>Model:</b> every input is an assumption. Revenue and expenses are indexed to fiscal 2025 = 100. The model is illustrative, not a forecast and not Le Moyne&rsquo;s budget. Its mechanics are under &ldquo;How this works&rdquo; in Section 3.</li>
+    </ul>
+  </details>
+  <p class="indep-b">Independent analysis from public sources by Steve Vassallo. Not affiliated with or endorsed by Le Moyne College.</p>
+</section>
+
+</main>
+</div>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div><p><b>Independent analysis from public sources by Steve Vassallo.</b> Not affiliated with or endorsed by Le Moyne College. Prepared in December 2026. All figures should be confirmed with the college&rsquo;s own data.</p></div>
+    <div><p>Steve Vassallo, Manlius, New York<br><a href="mailto:steve.vassallo@foundationhousing.co">steve.vassallo@foundationhousing.co</a><br><a href="https://www.linkedin.com/in/steve-vassallo-1895247/">LinkedIn</a><br><a href="Steve-Vassallo-Cover-Letter.pdf">Cover letter (PDF)</a> &nbsp; <a href="Steve-Vassallo-Resume.pdf">Resume (PDF)</a></p></div>
+  </div>
+</footer>
+
+<dialog class="toc" id="toc" aria-label="Contents">
+  <div class="toc-top"><span class="brand">Contents</span><button class="btn" type="button" id="tocClose">Close <span aria-hidden="true">&times;</span></button></div>
+  <div class="toc-in">
+    <ol>
+      <li><a href="#overview"><b><i>0</i>Overview</b><span>Le Moyne at a glance</span></a></li>
+      <li><a href="#enrollment"><b><i>1</i>Enrollment</b><span>Students and the admission funnel</span></a></li>
+      <li><a href="#finances"><b><i>2</i>Finances</b><span>Revenue, expenses and the balance sheet</span></a></li>
+      <li><a href="#model"><b><i>3</i>Model</b><span>A five-year model to adjust</span></a></li>
+      <li><a href="#growth"><b><i>4</i>Growth</b><span>Where demand and mission meet</span></a></li>
+      <li><a href="#campus"><b><i>5</i>Campus</b><span>Stewarding 160 acres</span></a></li>
+      <li><a href="#approach"><b><i>6</i>Approach</b><span>The portfolio and four commitments</span></a></li>
+      <li><a href="#about"><b><i>7</i>About</b><span>Career, education, contact</span></a></li>
+      <li><a href="#sources"><b><i>8</i>Sources</b><span>Sources and method notes</span></a></li>
+      <li><a href="Steve-Vassallo-Cover-Letter.pdf"><b>Cover letter</b><span>PDF</span></a></li>
+      <li><a href="Steve-Vassallo-Resume.pdf"><b>Resume</b><span>PDF</span></a></li>
+    </ol>
+  </div>
+</dialog>
+
+<script>
+(function(){
+"use strict";
+
+/* ======================= DATA: every figure on the page ======================= */
+const DATA = {
+  asOf: "December 2026",
+  headline: { studentsFall2026: 2911, revenueFY2025: 160.4, netAssetsFY2025: 347.6, endowment: "300M+" },
+
+  // Le Moyne College Statistics 2021-2026 (Institutional Research), fall census headcounts
+  enrollment: [
+    { fall: 2021, apps: 7462, admits: 5477, firstYear: 613, total: 3301, ug: 2713, grad: 588 },
+    { fall: 2022, apps: 7066, admits: 5531, firstYear: 604, total: 3203, ug: 2600, grad: 603 },
+    { fall: 2023, apps: 7543, admits: 5671, firstYear: 607, total: 3169, ug: 2566, grad: 603 },
+    { fall: 2024, apps: 7930, admits: 5850, firstYear: 619, total: 3091, ug: 2529, grad: 562 },
+    { fall: 2025, apps: 8412, admits: 5705, firstYear: 568, total: 3042, ug: 2494, grad: 548 },
+    { fall: 2026, apps: 7354, admits: 4818, firstYear: 563, total: 2911, ug: 2422, grad: 489 }
+  ],
+  // derived (estimates): admit rate 73.4, 78.3, 75.2, 73.8, 67.8, 65.5 (%); yield 11.2, 10.9, 10.7, 10.6, 10.0, 11.7 (%)
+  firstYearGoal: 700, retentionGoal: 0.90,   // Tomorrow Together (2023-2028)
+  retentionLatest: { rate: 0.87, cohort: "fall 2024" }, // Common Data Set 2025-2026, B22
+
+  // Form 990, fiscal years ending May 31, $ millions
+  finances: [
+    { fy: 2021, revenue: 154.68, expenses: 131.90, programRevenue: 115.07, netAssets: 304.45, liabilities: 98.64 },
+    { fy: 2022, revenue: 160.37, expenses: 145.98, programRevenue: 118.24, netAssets: 295.09, liabilities: 112.61 },
+    { fy: 2023, revenue: 148.60, expenses: 143.65, programRevenue: 115.89, netAssets: 292.53, liabilities: 110.75 },
+    { fy: 2024, revenue: 166.47, expenses: 157.10, programRevenue: 121.50, netAssets: 328.73, liabilities: 106.17 },
+    { fy: 2025, revenue: 160.35, expenses: 160.63, programRevenue: 125.38, netAssets: 347.60, liabilities: 103.11 }
+  ],
+  // derived (estimates): expenses +21.8% and program service revenue +9.0%, FY2021 to FY2025
+
+  campus: { acres: 160, buildings: 35, aidPerYear: "about $50M", avgNetPrice: 30693 },
+  growth: {
+    healthGrant: { amount: "5M", years: 5, starts: "2026-01-01", program: "HOPES", programs: ["Nursing", "Physician Assistant Studies", "Clinical Mental Health Counseling", "Occupational Therapy"] },
+    erie21Grant: { amount: "7.2M", year: 2022 },
+    appliedPhysics: "fall 2026",
+    doctoralPrograms: ["Ed.D. in Executive Leadership", "Doctor of Nursing Practice"],
+    madden: "renamed October 2023"
+  },
+  strategicPlan: { name: "Tomorrow Together", years: "2023-2028", approved: "2023-02-10" },
+
+  model: {
+    defaults: { firstYear: 560, retention: 0.87, gradChange: 0.0, netPriceChange: 0.02, compGrowth: 0.03, otherGrowth: 0.03 },
+    laterPersistence: [0.95, 0.97], compShare: 0.60, gradStart: 489, ugStart: 2422, baseIndex: 100,
+    programRevenueFY2025: 125.38
+  }
+};
+
+const Q=new URLSearchParams(location.search);
+const reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const $=id=>document.getElementById(id);
+const nf=new Intl.NumberFormat("en-US");
+const f0=n=>nf.format(Math.round(n));
+const f1=n=>(Math.round(n*10)/10).toFixed(1);
+const MINUS="−";
+const sgn=(n,d)=>(n<0?MINUS:n>0?"+":"")+Math.abs(n).toFixed(d);
+const C={accent:"#006838",gold:"#B09247",goldInk:"#7A6327",slate:"#3E5A4C",ink:"#14201A",muted:"#56635B",rule:"#D9DDD6"};
+
+/* ---------- count-up: the one orchestrated moment ---------- */
+(function(){
+  const els=[...document.querySelectorAll(".figs b[data-count]")];
+  const fmt=(el,v)=>{const t=el.dataset.fmt;
+    if(t==="int") return f0(v);
+    if(t==="m1") return "$"+f1(v)+"M";
+    return "$"+Math.round(v)+"M+";};
+  if(reduce) return;
+  const t0=performance.now(), dur=1400;
+  els.forEach(el=>{el.style.minWidth=el.getBoundingClientRect().width+"px";el.textContent=fmt(el,0);});
+  function step(t){const k=Math.min(1,(t-t0)/dur), e=1-Math.pow(1-k,3);
+    els.forEach(el=>{el.textContent=fmt(el,Number(el.dataset.count)*e);});
+    if(k<1) requestAnimationFrame(step); else els.forEach(el=>{el.textContent=fmt(el,Number(el.dataset.count));el.style.minWidth="";});}
+  requestAnimationFrame(step);
+})();
+
+/* ---------- chart helpers (hand-written SVG) ---------- */
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
+function svgOpen(W,H){return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" aria-hidden="true" focusable="false">`;}
+function txt(x,y,s,cls,anchor,extra){return `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}"${cls?` class="${cls}"`:""}${anchor?` text-anchor="${anchor}"`:""}${extra||""}>${esc(s)}</text>`;}
+function nice(lo,hi,n){const span=hi-lo, raw=span/n, mag=Math.pow(10,Math.floor(Math.log10(raw))), r=raw/mag;
+  const step=(r<=1?1:r<=2?2:r<=2.5?2.5:r<=5?5:10)*mag; const a=Math.floor(lo/step)*step, b=Math.ceil(hi/step)*step; const t=[];
+  for(let v=a;v<=b+step*1e-6;v+=step) t.push(+v.toFixed(6)); return t;}
+// keep end labels apart
+function spread(items,gap,lo,hi){items.sort((a,b)=>a.y-b.y);
+  for(let i=1;i<items.length;i++) if(items[i].y-items[i-1].y<gap) items[i].y=items[i-1].y+gap;
+  if(items.length&&items[items.length-1].y>hi){items[items.length-1].y=hi;for(let i=items.length-2;i>=0;i--) if(items[i+1].y-items[i].y<gap) items[i].y=items[i+1].y-gap;}
+  if(items.length&&items[0].y<lo){items[0].y=lo;for(let i=1;i<items.length;i++) if(items[i].y-items[i-1].y<gap) items[i].y=items[i-1].y+gap;}
+  return items;}
+const charW=12.5*0.56; // approximate width of a 13px Plex character
+
+/* generic line chart: series [{name, vals, color, dash, width, fmt}] */
+function lineChart(el,o){
+  const W=Math.max(260,Math.round(el.clientWidth)); const narrow=W<520;
+  const H=o.H||(narrow?240:300);
+  const labels=o.series.map(s=>`${narrow&&s.short?s.short:s.name} ${s.fmt(s.vals[s.vals.length-1])}`);
+  const lw=Math.max(...labels.map(l=>l.length))*charW+14;
+  const m={t:18,r:Math.min(lw,W*0.46),b:30,l:o.yw||40};
+  const pw=W-m.l-m.r, ph=H-m.t-m.b, n=o.xs.length;
+  const all=o.series.flatMap(s=>s.vals).concat(o.ref?[o.ref.v]:[]);
+  const ticks=o.ticks||nice(o.ymin!=null?o.ymin:Math.min(...all),o.ymax!=null?o.ymax:Math.max(...all),4);
+  const y0=ticks[0], y1=ticks[ticks.length-1];
+  const X=i=>m.l+(n===1?pw/2:i*pw/(n-1)), Y=v=>m.t+ph-(v-y0)/(y1-y0)*ph;
+  let s=svgOpen(W,H);
+  ticks.forEach(t=>{s+=`<line class="grid" x1="${m.l}" x2="${m.l+pw}" y1="${Y(t)}" y2="${Y(t)}"/>`;s+=txt(m.l-8,Y(t)+4,o.yfmt(t),"","end");});
+  s+=`<line class="base" x1="${m.l}" x2="${m.l+pw}" y1="${Y(y0)}" y2="${Y(y0)}"/>`;
+  o.xs.forEach((x,i)=>{ if(!narrow||i%(o.xskip||1)===0||i===n-1) s+=txt(X(i),H-8,narrow&&o.xshort?o.xshort(x):x,"","middle");});
+  if(o.shade){const a=o.series[o.shade[0]].vals,b=o.series[o.shade[1]].vals;
+    const pts=a.map((v,i)=>`${X(i)},${Y(v)}`).concat(b.map((v,i)=>`${X(i)},${Y(v)}`).reverse()).join(" ");
+    s+=`<polygon points="${pts}" fill="${C.gold}" fill-opacity=".16"/>`;}
+  if(o.ref){s+=`<line x1="${m.l}" x2="${m.l+pw}" y1="${Y(o.ref.v)}" y2="${Y(o.ref.v)}" stroke="${C.goldInk}" stroke-width="1.5" stroke-dasharray="6 5"/>`;
+    s+=txt(m.l+4,Y(o.ref.v)-7,o.ref.label,"ann","start");}
+  const ends=[];
+  o.series.forEach((sr,k)=>{
+    const d=sr.vals.map((v,i)=>`${i?"L":"M"}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join("");
+    s+=`<path d="${d}" fill="none" stroke="${sr.color}" stroke-width="${sr.width||2.75}" stroke-linejoin="round" stroke-linecap="round"${sr.dash?` stroke-dasharray="${sr.dash}"`:""}/>`;
+    sr.vals.forEach((v,i)=>{s+=`<circle cx="${X(i)}" cy="${Y(v)}" r="${i===sr.vals.length-1?4.5:3.2}" fill="${sr.dash?"#fff":sr.color}" stroke="${sr.color}" stroke-width="${sr.dash?2:0}"/>`;});
+    ends.push({y:Y(sr.vals[sr.vals.length-1]),t:labels[k],c:sr.labelColor||sr.color});
+  });
+  spread(ends,17,m.t+4,m.t+ph);
+  ends.forEach(e=>{s+=txt(m.l+pw+10,e.y+4.5,e.t,"lab","start",` style="fill:${e.c}"`);});
+  el.innerHTML=s+"</svg>";
+}
+
+/* ---------- 1A: enrollment stacked bars ---------- */
+function drawEnroll(){
+  const el=$("chEnroll"), W=Math.max(280,Math.round(el.clientWidth)), narrow=W<560;
+  const H=narrow?300:360, m={t:52,r:narrow?86:122,b:30,l:4};
+  const E=DATA.enrollment, n=E.length, pw=W-m.l-m.r, ph=H-m.t-m.b, max=3600;
+  const step=pw/n, bw=Math.min(78,step*0.66);
+  const Y=v=>m.t+ph-(v/max)*ph, cx=i=>m.l+step*i+step/2;
+  let s=svgOpen(W,H);
+  E.forEach((d,i)=>{const x=cx(i)-bw/2, yU=Y(d.ug), yT=Y(d.total);
+    s+=`<rect x="${x}" y="${yU}" width="${bw}" height="${Y(0)-yU}" fill="${C.accent}"/>`;
+    s+=`<rect x="${x}" y="${yT}" width="${bw}" height="${yU-yT-1.5}" fill="${C.gold}"/>`;
+    s+=txt(cx(i),yT-8,f0(d.total),"v","middle");
+    if(bw>=40){s+=txt(cx(i),(yU+Y(0))/2+4,f0(d.ug),"vw","middle");s+=txt(cx(i),(yT+yU)/2+4,f0(d.grad),"v vin","middle");}
+    s+=txt(cx(i),H-8,narrow?"’"+String(d.fall).slice(2):"Fall "+d.fall,"","middle");
+  });
+  s+=`<line class="base" x1="${m.l}" x2="${m.l+pw}" y1="${Y(0)}" y2="${Y(0)}"/>`;
+  // annotation: change from first to last total
+  const a=E[0], b=E[n-1], ya=Y(a.total)-30, yb=Y(b.total)-30;
+  s+=`<path d="M${cx(0)},${ya}L${cx(n-1)},${yb}" stroke="${C.goldInk}" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>`;
+  s+=`<circle cx="${cx(0)}" cy="${ya}" r="3" fill="${C.goldInk}"/><circle cx="${cx(n-1)}" cy="${yb}" r="3" fill="${C.goldInk}"/>`;
+  const diff=b.total-a.total, pct=diff/a.total*100;
+  s+=txt((cx(0)+cx(n-1))/2,(ya+yb)/2-10,narrow?`${sgn(diff,0)} (${sgn(pct,1)}%), estimate`:`${sgn(diff,0)} students (${sgn(pct,1)}%), estimate`,"ann","middle");
+  // direct series labels beside the last bar
+  const lx=cx(n-1)+bw/2+10;
+  s+=txt(lx,(Y(b.ug)+Y(0))/2+4,narrow?"Undergrad":"Undergraduate","lab","start",` style="fill:${C.accent}"`);
+  s+=txt(lx,(Y(b.total)+Y(b.ug))/2+4,"Graduate","lab","start",` style="fill:${C.goldInk}"`);
+  el.innerHTML=s+"</svg>";
+}
+
+/* ---------- 1B: funnel small multiples ---------- */
+function drawFunnel(){
+  const E=DATA.enrollment, xs=E.map(d=>"’"+String(d.fall).slice(2));
+  lineChart($("chApps"),{xs,H:230,yw:44,ymin:0,ymax:9000,ticks:[0,3000,6000,9000],yfmt:v=>v?f0(v/1000)+"k":"0",
+    series:[{name:"Applications",short:"Apps",vals:E.map(d=>d.apps),color:C.accent,fmt:v=>f0(v)},
+            {name:"Admits",vals:E.map(d=>d.admits),color:C.gold,labelColor:C.goldInk,width:3.25,fmt:v=>f0(v)}]});
+  // first-year bars with the goal line
+  const el=$("chFY"), W=Math.max(240,Math.round(el.clientWidth)), H=230, m={t:30,r:8,b:30,l:8};
+  const pw=W-m.l-m.r, ph=H-m.t-m.b, n=E.length, max=800, step=pw/n, bw=Math.min(46,step*.62);
+  const Y=v=>m.t+ph-(v/max)*ph, cx=i=>m.l+step*i+step/2;
+  let s=svgOpen(W,H);
+  E.forEach((d,i)=>{s+=`<rect x="${cx(i)-bw/2}" y="${Y(d.firstYear)}" width="${bw}" height="${Y(0)-Y(d.firstYear)}" fill="${C.accent}"/>`;
+    s+=txt(cx(i),Y(d.firstYear)-7,f0(d.firstYear),"v","middle"); s+=txt(cx(i),H-8,xs[i],"","middle");});
+  s+=`<line class="base" x1="${m.l}" x2="${m.l+pw}" y1="${Y(0)}" y2="${Y(0)}"/>`;
+  s+=`<line x1="${m.l}" x2="${m.l+pw}" y1="${Y(DATA.firstYearGoal)}" y2="${Y(DATA.firstYearGoal)}" stroke="${C.goldInk}" stroke-width="1.5" stroke-dasharray="6 5"/>`;
+  s+=txt(m.l+pw,Y(DATA.firstYearGoal)-7,"Goal: up to 700","ann","end");
+  el.innerHTML=s+"</svg>";
+  lineChart($("chRates"),{xs,H:230,yw:40,ymin:0,ymax:90,ticks:[0,30,60,90],yfmt:v=>v+"%",
+    series:[{name:"Admit rate",vals:E.map(d=>d.admits/d.apps*100),color:C.accent,fmt:v=>f1(v)+"%"},
+            {name:"Yield",vals:E.map(d=>d.firstYear/d.admits*100),color:C.gold,labelColor:C.goldInk,width:3.25,fmt:v=>f1(v)+"%"}]});
+}
+
+/* ---------- 2A: revenue and expenses, with index toggle ---------- */
+let finMode="usd";
+function drawFin(){
+  const F=DATA.finances, xs=F.map(d=>"FY"+d.fy), idx=finMode==="idx";
+  const conv=(k)=>F.map(d=>idx?d[k]/F[0][k]*100:d[k]);
+  const fmt=idx?(v=>f1(v)):(v=>"$"+f1(v)+"M");
+  lineChart($("chFin"),{xs,xshort:x=>"’"+x.slice(4),yw:idx?40:54,
+    ticks:idx?[90,100,110,120,130]:[100,120,140,160,180],yfmt:v=>idx?String(v):"$"+v+"M",
+    series:[{name:"Total revenue",short:"Revenue",vals:conv("revenue"),color:C.accent,fmt},
+            {name:"Total expenses",short:"Expenses",vals:conv("expenses"),color:C.gold,labelColor:C.goldInk,width:3.25,fmt},
+            {name:"Program service revenue",short:"Program rev.",vals:conv("programRevenue"),color:C.slate,dash:"7 5",fmt}],
+    ref:idx?{v:100,label:"2021 = 100"}:null});
+}
+document.querySelectorAll(".toggle button[data-mode]").forEach(b=>b.addEventListener("click",()=>{
+  finMode=b.dataset.mode; document.querySelectorAll(".toggle button[data-mode]").forEach(x=>x.setAttribute("aria-pressed",String(x===b))); drawFin();}));
+
+/* ---------- 2B: net assets and liabilities ---------- */
+function drawBal(){
+  const el=$("chBal"), W=Math.max(280,Math.round(el.clientWidth)), narrow=W<560;
+  const F=DATA.finances, H=narrow?260:300, m={t:24,r:narrow?74:96,b:30,l:4}, n=F.length;
+  const pw=W-m.l-m.r, ph=H-m.t-m.b, max=380, step=pw/n, bw=Math.min(54,step*.34), gap=4;
+  const Y=v=>m.t+ph-(v/max)*ph, cx=i=>m.l+step*i+step/2;
+  let s=svgOpen(W,H);
+  F.forEach((d,i)=>{
+    const xa=cx(i)-bw-gap/2, xb=cx(i)+gap/2;
+    s+=`<rect x="${xa}" y="${Y(d.netAssets)}" width="${bw}" height="${Y(0)-Y(d.netAssets)}" fill="${C.accent}"/>`;
+    s+=`<rect x="${xb}" y="${Y(d.liabilities)}" width="${bw}" height="${Y(0)-Y(d.liabilities)}" fill="${C.gold}"/>`;
+    s+=txt(xa+bw/2,Y(d.netAssets)-7,(narrow?"":"$")+f1(d.netAssets),"v","middle",narrow?` style="font-size:11.5px"`:"");
+    s+=txt(xb+bw/2,Y(d.liabilities)-7,(narrow?"":"$")+f1(d.liabilities),"v","middle",narrow?` style="font-size:11.5px"`:"");
+    s+=txt(cx(i),H-8,narrow?"’"+String(d.fy).slice(2):"FY"+d.fy,"","middle");
+    if(i===n-1){ // direct series labels beside the last pair of bars
+      const lx=xb+bw+8;
+      s+=txt(lx,(Y(d.netAssets)+Y(d.liabilities))/2+4,"Net assets","lab","start",` style="fill:${C.accent}"`);
+      s+=txt(lx,(Y(d.liabilities)+Y(0))/2+4,"Liabilities","lab","start",` style="fill:${C.goldInk}"`);}
+  });
+  s+=`<line class="base" x1="${m.l}" x2="${m.l+pw}" y1="${Y(0)}" y2="${Y(0)}"/>`;
+  el.innerHTML=s+"</svg>";
+}
+
+/* ---------- data tables ---------- */
+function table(head,rows){return `<table class="dt"><thead><tr>${head.map(h=>`<th scope="col">${h}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>i?`<td>${c}</td>`:`<th scope="row" style="font-weight:500;color:var(--ink);text-align:left;border-bottom:1px solid var(--faint)">${c}</th>`).join("")}</tr>`).join("")}</tbody></table>`;}
+$("tblEnroll").innerHTML=table(["Fall","Undergraduate","Graduate","Total"],DATA.enrollment.map(d=>[d.fall,f0(d.ug),f0(d.grad),f0(d.total)]));
+$("tblFunnel").innerHTML=table(["Fall","Applications","Admits","First-year enrollees","Admit rate (estimate)","Yield (estimate)"],
+  DATA.enrollment.map(d=>[d.fall,f0(d.apps),f0(d.admits),f0(d.firstYear),f1(d.admits/d.apps*100)+"%",f1(d.firstYear/d.admits*100)+"%"]));
+$("tblFin").innerHTML=table(["Fiscal year","Total revenue","Total expenses","Program service revenue","Net assets","Liabilities"],
+  DATA.finances.map(d=>["FY"+d.fy,"$"+d.revenue.toFixed(2)+"M","$"+d.expenses.toFixed(2)+"M","$"+d.programRevenue.toFixed(2)+"M","$"+d.netAssets.toFixed(2)+"M","$"+d.liabilities.toFixed(2)+"M"]));
+
+/* ---------- 3: the five-year model ---------- */
+const M=DATA.model, D=M.defaults;
+const inputs={fy:$("mFY"),ret:$("mRet"),grad:$("mGrad"),price:$("mPrice"),comp:$("mComp"),other:$("mOther")};
+const pct=(v,plus)=>(v<0?MINUS:plus&&v>0?"+":"")+Math.abs(v).toFixed(Number.isInteger(v)?0:1)+"%";
+const say=v=>(v<0?"minus ":v>0?"plus ":"")+Math.abs(v)+" percent";
+const show={
+  fy:v=>[f0(v)+" students",f0(v)+" students"],
+  ret:v=>[v+"%",v+" percent"],
+  grad:v=>[pct(v,true)+" a year",say(v)+" a year"],
+  price:v=>[pct(v,true)+" a year",say(v)+" a year"],
+  comp:v=>[pct(v,true)+" a year",say(v)+" a year"],
+  other:v=>[pct(v,true)+" a year",say(v)+" a year"]
+};
+const outs={fy:$("oFY"),ret:$("oRet"),grad:$("oGrad"),price:$("oPrice"),comp:$("oComp"),other:$("oOther")};
+function runModel(a){
+  const E=DATA.enrollment, last=E.length-1, p=M.laterPersistence, r0=D.retention;
+  // starting classes from the entering classes of fall 2023 to fall 2026 (default retention for the history)
+  let c=[E[last].firstYear, E[last-1].firstYear*r0, E[last-2].firstYear*r0*p[0], E[last-3].firstYear*r0*p[0]*p[1]];
+  const other=M.ugStart-c.reduce((x,y)=>x+y,0);
+  let grad=M.gradStart; const rows=[]; const S0=M.ugStart+M.gradStart;
+  for(let t=0;t<=5;t++){
+    if(t>0){c=[a.fy,c[0]*a.ret,c[1]*p[0],c[2]*p[1]]; grad=grad*(1+a.grad);}
+    const ug=c.reduce((x,y)=>x+y,0)+other, S=ug+grad;
+    const rev=M.baseIndex*(S/S0)*Math.pow(1+a.price,t);
+    const exp=M.baseIndex*(M.compShare*Math.pow(1+a.comp,t)+(1-M.compShare)*Math.pow(1+a.other,t));
+    rows.push({t,ug,grad,S,rev,exp});
+  }
+  return rows;
+}
+let callT=null, lastCall="";
+function updateModel(){
+  const v={fy:+inputs.fy.value,ret:+inputs.ret.value,grad:+inputs.grad.value,price:+inputs.price.value,comp:+inputs.comp.value,other:+inputs.other.value};
+  Object.keys(v).forEach(k=>{const [shown,spoken]=show[k](v[k]); outs[k].textContent=shown; inputs[k].setAttribute("aria-valuetext",spoken);});
+  const rows=runModel({fy:v.fy,ret:v.ret/100,grad:v.grad/100,price:v.price/100,comp:v.comp/100,other:v.other/100});
+  const xs=rows.map(r=>r.t?"Yr "+r.t:"Start");
+  const lo=Math.min(...rows.flatMap(r=>[r.rev,r.exp])), hi=Math.max(...rows.flatMap(r=>[r.rev,r.exp]));
+  lineChart($("chModel"),{xs,H:260,yw:36,ymin:Math.min(90,Math.floor(lo/5)*5),ymax:Math.max(120,Math.ceil(hi/5)*5),yfmt:v=>String(Math.round(v)),
+    series:[{name:"Revenue index",short:"Revenue",vals:rows.map(r=>r.rev),color:C.accent,fmt:x=>f1(x)},
+            {name:"Expense index",short:"Expenses",vals:rows.map(r=>r.exp),color:C.goldInk,width:3,fmt:x=>f1(x)}],
+    shade:[0,1]});
+  const g=rows[5].rev-rows[5].exp, ga=Math.abs(g);
+  const call=$("mCall");
+  const where=ga<0.05?"":g<0?", with expenses above revenue":", with revenue above expenses";
+  call.innerHTML=`At these assumptions, the gap in year five is <b>${f1(ga)}</b> index points${where}.`;
+  call.classList.toggle("neg",g<0);
+  $("mMini").innerHTML=`Year-five gap: <b>${f1(ga)} index points</b>${where.replace(", with "," (")}${where?")":""} &middot; Year-five enrollment: <b>${f0(rows[5].S)}</b>`;
+  $("mEnr").innerHTML=rows.map(r=>`<div>${r.t?"Yr "+r.t:"Start"}<b>${f0(r.S)}</b></div>`).join("");
+  // announce only once the value settles, so screen readers are not flooded
+  call.removeAttribute("aria-live");
+  clearTimeout(callT); callT=setTimeout(()=>{const t=call.textContent; if(t!==lastCall){lastCall=t; $("live").textContent=t;}},500);
+}
+Object.values(inputs).forEach(i=>i.addEventListener("input",updateModel));
+$("mReset").addEventListener("click",()=>{inputs.fy.value=D.firstYear;inputs.ret.value=Math.round(D.retention*100);inputs.grad.value=D.gradChange*100;inputs.price.value=D.netPriceChange*100;inputs.comp.value=D.compGrowth*100;inputs.other.value=D.otherGrowth*100;updateModel();});
+
+/* ---------- 6: portfolio map (one office open at a time) ---------- */
+const tiles=[...document.querySelectorAll("#pmap .tile")];
+function openTile(t,on){t.setAttribute("aria-expanded",String(on)); $(t.getAttribute("aria-controls")).hidden=!on;}
+tiles.forEach(t=>{openTile(t,false); t.addEventListener("click",()=>{const on=t.getAttribute("aria-expanded")!=="true"; tiles.forEach(x=>openTile(x,false)); if(on) openTile(t,true);});});
+if(window.matchMedia("(min-width:640px)").matches) openTile(tiles[0],true);
+
+/* ---------- draw, and redraw on resize ---------- */
+function drawAll(){drawEnroll();drawFunnel();drawFin();drawBal();updateModel();}
+drawAll();
+let rz, lastW=innerWidth; addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{if(innerWidth!==lastW){lastW=innerWidth;drawAll();}},150);});
+if(document.fonts&&document.fonts.ready) document.fonts.ready.then(()=>drawAll());
+
+/* ---------- header, rail, progress, contents ---------- */
+const topBar=$("top"), here=$("here"), ringFg=$("ringFg"), prog=$("prog"), opening=$("overview");
+const marks=[...document.querySelectorAll("main section.sec[data-title]")];
+const railLinks=[...document.querySelectorAll(".rail a")];
+const tocLinks=[...document.querySelectorAll(".toc-in a")];
+let last="", ticking=false;
+function setHere(text){
+  here.querySelectorAll("span:not(.out)").forEach(old=>{old.classList.add("out");setTimeout(()=>old.remove(),600);});
+  if(!text) return;
+  const s=document.createElement("span"); s.className="pre"; s.textContent=text; here.appendChild(s);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>s.classList.remove("pre")));
+}
+function spy(){
+  ticking=false;
+  const d=document.documentElement, k=Math.min(1,Math.max(0,d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight)));
+  ringFg.setAttribute("stroke-dashoffset",(50.27*(1-k)).toFixed(2));
+  prog.style.transform=`scaleX(${k.toFixed(4)})`;
+  topBar.classList.toggle("dark",opening.getBoundingClientRect().bottom>64); topBar.classList.toggle("lift",scrollY>4);
+  let cur=null; for(const m of marks){ if(m.getBoundingClientRect().top<=innerHeight*.35) cur=m; }
+  const id=cur?cur.id:"overview";
+  if(id!==last){
+    last=id;
+    railLinks.forEach(a=>a.classList.toggle("on",a.dataset.for===id));
+    setHere(cur?cur.dataset.title:"");
+    tocLinks.forEach(a=>a.classList.toggle("now",a.getAttribute("href")==="#"+id));
+  }
+}
+addEventListener("scroll",()=>{if(!ticking){ticking=true;requestAnimationFrame(spy);}},{passive:true});
+const toc=$("toc"), tocBtn=$("tocBtn");
+tocBtn.addEventListener("click",()=>{toc.classList.remove("closing");toc.showModal();});
+function closeToc(restore){
+  return new Promise(res=>{ if(reduce){toc.close();if(restore)tocBtn.focus();res();return;}
+    toc.classList.add("closing"); setTimeout(()=>{toc.close();toc.classList.remove("closing");if(restore)tocBtn.focus();res();},240);});
+}
+$("tocClose").addEventListener("click",()=>closeToc(true));
+toc.addEventListener("cancel",ev=>{ev.preventDefault();closeToc(true);});
+toc.addEventListener("click",ev=>{const a=ev.target.closest("a[href^='#']"); if(!a) return; ev.preventDefault();
+  const el=document.getElementById(a.getAttribute("href").slice(1));
+  closeToc(false).then(()=>{ if(el){ el.scrollIntoView({behavior:reduce?"auto":"smooth"}); el.focus({preventScroll:true}); }});});
+
+/* printing: show every office's details */
+addEventListener("beforeprint",()=>{document.querySelectorAll("details").forEach(d=>{d.dataset.wasOpen=d.open;d.open=true;});});
+addEventListener("afterprint",()=>{document.querySelectorAll("details").forEach(d=>{d.open=d.dataset.wasOpen==="true";});});
+
+spy();
+})();
+</script>
+<div id="live" class="sr" aria-live="polite"></div>
+<!-- Cloudflare Web Analytics --><script>if(!(function(){try{var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0],q=location.search+"&"+((n&&n.name)||"").split("#")[0].replace(/^[^?]*\??/,""),k="umami.disabled";if(/[?&]notrack(&|=|$)/.test(q))localStorage.setItem(k,"1");if(/[?&]track(&|=|$)/.test(q))localStorage.removeItem(k);return !!localStorage.getItem(k);}catch(e){return false;}})()){(function(){var s=document.createElement("script");s.defer=true;s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon",'{"token": "303a0c7b43f749b695584abc5d080c18"}');document.head.appendChild(s);})();}</script><!-- End Cloudflare Web Analytics -->
+<!-- Microsoft Clarity --><script>if(location.hostname==="sjvassallo.com"&&!(function(){try{var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0],q=location.search+"&"+((n&&n.name)||"").split("#")[0].replace(/^[^?]*\??/,""),k="umami.disabled";if(/[?&]notrack(&|=|$)/.test(q))localStorage.setItem(k,"1");if(/[?&]track(&|=|$)/.test(q))localStorage.removeItem(k);return !!localStorage.getItem(k);}catch(e){return false;}})()){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","ztkoq0f26i");}</script><!-- End Microsoft Clarity -->
+<!-- Umami --><script>(function(){try{var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0],q=location.search+"&"+((n&&n.name)||"").split("#")[0].replace(/^[^?]*\??/,""),k="umami.disabled";if(/[?&]notrack(&|=|$)/.test(q))localStorage.setItem(k,"1");if(/[?&]track(&|=|$)/.test(q))localStorage.removeItem(k);return !!localStorage.getItem(k);}catch(e){return false;}})();</script><script defer src="https://cloud.umami.is/script.js" data-website-id="abb9fc33-2d0d-4e67-9dfa-d57c6bc0f0c1" data-domains="sjvassallo.com"></script><script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href$=".pdf"]');if(a&&window.umami)umami.track("PDF",{file:a.getAttribute("href"),page:location.pathname});});</script><!-- End Umami -->
+<!-- Opt-out notice --><script data-notice="on">(function(){try{var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0],q=location.search+"&"+((n&&n.name)||"").split("#")[0].replace(/^[^?]*\??/,""),off=/[?&]notrack(&|=|$)/.test(q),on=/[?&]track(&|=|$)/.test(q);if(!off&&!on)return;var d=document.createElement("div");d.id="sjv-optout-note";d.setAttribute("role","status");d.textContent=off?"Tracking is off in this browser. Your visits will not be counted.":"Tracking is back on in this browser.";d.style.cssText="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:2147483647;background:#fff;color:#0F1D28;border:1px solid #C8D0D6;font:500 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:12px 18px;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.25);max-width:90vw;text-align:center;transition:opacity .6s";document.body.appendChild(d);setTimeout(function(){d.style.opacity="0";setTimeout(function(){d.remove()},700)},5000);}catch(e){}})();</script><!-- End Opt-out notice -->
+</body>
+</html>
