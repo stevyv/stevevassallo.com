@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Steward. Invest. Serve.: Finance and Administration at Le Moyne | Steve Vassallo</title>
+<title>Steward. Invest. Serve. Finance and Administration at Le Moyne | Steve Vassallo</title>
 <meta name="description" content="An independent look at Le Moyne College's enrollment, finances, programs and campus, and how Steve Vassallo would lead finance and administration.">
 <meta name="theme-color" content="#0F3B2A">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Steward. Invest. Serve.: Finance and Administration at Le Moyne">
+<meta property="og:title" content="Steward. Invest. Serve. Finance and Administration at Le Moyne">
 <meta property="og:description" content="An independent look at Le Moyne College's enrollment, finances, programs and campus, and how Steve Vassallo would lead finance and administration.">
 <meta property="og:url" content="https://sjvassallo.com/lemoyne/">
 <meta property="og:image" content="https://sjvassallo.com/lemoyne/og-image.png">
@@ -179,7 +179,8 @@ input[type=range]::-moz-range-track{height:4px;background:var(--rule);border-rad
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--accent);border:3px solid var(--paper);box-shadow:0 0 0 1px var(--accent);margin-top:-11px}
 input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--accent);border:3px solid var(--paper);box-shadow:0 0 0 1px var(--accent)}
 input[type=range]:focus-visible{outline-offset:2px}
-.reset{margin-top:16px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pnote{font:400 14.5px/1.45 var(--sans);color:var(--muted);margin:10px 0 0}
 .mini{display:none}
 @media (max-width:860px){.mini{display:block;position:sticky;top:58px;z-index:5;margin:0 calc(-1 * var(--gut));padding:10px var(--gut);background:rgba(255,255,255,.96);border-bottom:1px solid var(--rule);font:500 15px/1.4 var(--sans);color:var(--muted)}.mini b{color:var(--ink);font-weight:600}}
 .out-box{position:sticky;top:92px;background:var(--wash);border-radius:20px;padding:22px 24px 20px}
@@ -370,7 +371,7 @@ dialog.toc::backdrop{background:rgba(15,59,42,.6)}
 
 /* ---------- printing ---------- */
 @media print{
-  .top,.rail,.toc,.skip,.ctas,.toggle,.reset,input[type=range],.pmap-hint{display:none!important}
+  .top,.rail,.toc,.skip,.ctas,.toggle,.presets,.pnote,input[type=range],.pmap-hint{display:none!important}
   .shell{display:block}
   .open{min-height:0;padding-top:24px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .commit,.foot,.cycle li,.tile[aria-expanded="true"],.toggle button{-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -444,7 +445,7 @@ dialog.toc::backdrop{background:rgba(15,59,42,.6)}
 <section class="sec" id="enrollment" data-title="Enrollment" aria-labelledby="h-enr" tabindex="-1">
   <p class="eyebrow"><b>1</b> Enrollment</p>
   <h2 id="h-enr">Enrollment</h2>
-  <p class="lead">Interest in Le Moyne grew through 2025, with first-year applications up 13% from 2021. Turning that interest into enrolled students, and keeping graduate enrollment growing, are the two biggest levers in the budget.</p>
+  <p class="lead">In fall 2026, Le Moyne enrolled nearly as many first-year students as in 2025, 563 against 568, on 13% fewer applications. Yield reached 11.7%, the highest of the six years shown. Why did a larger share of admitted students choose Le Moyne, and how can the college sustain that gain?</p>
 
   <h3>Students on campus, fall 2021 to fall 2026</h3>
   <p class="take">Enrollment moved from 3,301 to 2,911 students over five falls, a pressure that private colleges across the Northeast share.</p>
@@ -458,7 +459,7 @@ dialog.toc::backdrop{background:rgba(15,59,42,.6)}
   <details class="data"><summary>Show the data</summary><div class="tblwrap" id="tblEnroll"></div></details>
 
   <h3>The admission funnel, year by year</h3>
-  <p class="take">The applicant pool grew through fall 2025 as admission became more selective, and in fall 2026 yield rose to 11.7%, the highest of the six years shown.</p>
+  <p class="take">The applicant pool grew through fall 2025 as admission became more selective. In fall 2026 applications fell 13% (estimate) while the first-year class held nearly steady.</p>
   <div class="mults">
     <div><h4>Applications and admits<small>First-year applicants</small></h4><div class="chart" id="chApps" role="img" aria-label="Lines of first-year applications and admits, fall 2021 to fall 2026."></div></div>
     <div><h4>First-year enrollees<small>Dashed line: the strategic plan&rsquo;s goal of up to 700</small></h4><div class="chart" id="chFY" role="img" aria-label="Bars of first-year enrollees, fall 2021 to fall 2026, with a dashed reference line at the goal of 700."></div></div>
@@ -467,7 +468,8 @@ dialog.toc::backdrop{background:rgba(15,59,42,.6)}
   <p class="src">Sources: Le Moyne College Statistics<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup>; goal of an entering class of up to 700 from <i>Tomorrow Together</i><sup class="fn"><a href="#s5" aria-label="Source 5">5</a></sup>. Admit rate and yield are estimates.</p>
   <details class="data"><summary>Show the data</summary><div class="tblwrap" id="tblFunnel"></div></details>
 
-  <p class="after">Small changes compound here. Each additional 25 first-year students who stay for four years adds roughly 100 students to the campus. The model in Section 3 makes that concrete.</p>
+  <p class="after">Graduate enrollment fell from 548 to 489 in fall 2026, and part-time students, down from 217 to 164, accounted for nearly 90% of that decline (estimate).<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup> I would start by asking which programs saw the largest changes, how many credit hours were lost and whether scheduling or employer partnerships could help recover demand.</p>
+  <p class="after">Small changes compound here. Enrolling 25 more first-year students every year adds about 87 students by year four at the model&rsquo;s default retention assumptions (estimate). The model in Section 3 makes that concrete.</p>
 </section>
 
 <!-- 2. FINANCES -->
@@ -492,6 +494,8 @@ dialog.toc::backdrop{background:rgba(15,59,42,.6)}
   <div class="chart" id="chBal" role="img" aria-label="Grouped bars of net assets and total liabilities, fiscal 2021 to 2025."></div>
   <p class="src">Source: Form 990 filings<sup class="fn"><a href="#s4" aria-label="Source 4">4</a></sup>, end of each fiscal year, $ millions.</p>
   <details class="data"><summary>Show the data</summary><div class="tblwrap" id="tblFin"></div></details>
+
+  <p class="after">I would first separate recurring operating pressure from planned investments and temporary costs. Then I would look at unrestricted operating results, available cash, endowment spending restrictions, debt service coverage and deferred maintenance before recommending a course of action.</p>
 
   <p class="method"><b>Method note.</b> Form 990 total revenue includes investment returns and gifts, which move with markets. Audited statements, which separate operating from non-operating activity, are the better basis for budget decisions, and Section 8 lists where to find them.</p>
 </section>
@@ -524,16 +528,23 @@ dialog.toc::backdrop{background:rgba(15,59,42,.6)}
       <div class="ctl"><label for="mOther">Other expense growth per year <output id="oOther" for="mOther"></output></label>
         <input type="range" id="mOther" min="0" max="6" step="0.5" value="3">
         <p class="why">Assumption. Everything else, 40% of expenses.</p></div>
-      <button class="btn reset" type="button" id="mReset">Reset to the defaults</button>
+      <div class="presets" role="group" aria-label="Scenarios">
+        <button class="btn" type="button" data-preset="defaults">Defaults</button>
+        <button class="btn" type="button" data-preset="plan">Plan goals</button>
+        <button class="btn" type="button" data-preset="downside">Downside</button>
+      </div>
+      <p class="pnote">Plan goals: an entering class of 700 and 90% retention, from <i>Tomorrow Together</i>.<sup class="fn"><a href="#s5" aria-label="Source 5">5</a></sup> Downside: 520 entering students, 84% retention and graduate enrollment down 2% a year (assumptions). Each sets the other inputs to their defaults.</p>
     </div>
     <div class="out-box panel-bg">
       <p class="callout" id="mCall" aria-live="polite"></p>
-      <p class="callsub">Revenue index (net tuition) and expense index, starting point = 100.</p>
-      <div class="chart" id="chModel" role="img" aria-label="Five-year lines of the revenue index and expense index, with the gap between them shaded."></div>
+      <p class="callsub">Modeled net tuition revenue and expenses, each set to 100 at the starting point.</p>
+      <div class="chart" id="chModel" role="img" aria-label="Five-year lines of the net tuition index and the expense index, each starting at 100, with the difference between them shaded."></div>
       <p class="enr-cap">Total enrollment each year</p>
       <div class="enr-row" id="mEnr"></div>
     </div>
   </div>
+
+  <p class="after try">Try an entering class of 630. With the other assumptions unchanged, modeled net tuition and expenses grow at nearly the same rate over five years. What would it take to enroll and support that many students each year?</p>
 
   <details class="how">
     <summary>How this works</summary>
@@ -541,9 +552,9 @@ dialog.toc::backdrop{background:rgba(15,59,42,.6)}
       <li><b>Every input is an assumption</b>, and the model is illustrative: not a forecast and not Le Moyne&rsquo;s budget.</li>
       <li><b>Undergraduates</b> follow a simple four-class cohort model. Each year a new class enters at the slider&rsquo;s size; each class carries forward with the retention rate into year 2 and fixed later-year persistence of 95% and 97% (assumptions). The starting classes are built from the entering classes of fall 2023 to fall 2026. Students outside the four cohorts (transfers, part-time and non-degree students and those finishing beyond four years) are held at their fall 2026 level, so the starting point matches the 2,422 undergraduates reported.</li>
       <li><b>Graduate enrollment</b> starts at 489 (fall 2026) and changes by the slider rate each year.</li>
-      <li><b>Net tuition revenue</b> = students &times; net price, indexed so fiscal 2025 program service revenue ($125.4M) = 100. The starting point uses fall 2026 enrollment; one blended net price is used for all students (assumption).</li>
-      <li><b>Expenses</b> start at an index of 100 for fiscal 2025, with 60% compensation and 40% other (assumption), each growing at its slider rate.</li>
-      <li><b>The gap</b> is the revenue index minus the expense index in year five. It shows how quickly a small difference in rates compounds, a dynamic nearly every private college manages.</li>
+      <li><b>Net tuition revenue</b> = students &times; net price, set to 100 at an illustrative starting point that uses fall 2026 enrollment. One blended net price applies to every student, so full-time and part-time students count equally (assumption). A later version could use credit hours or full-time equivalents.</li>
+      <li><b>Expenses</b> are also set to 100 at the starting point, with 60% compensation and 40% other (assumption), each growing at its slider rate.</li>
+      <li><b>The growth difference</b> is the net tuition index minus the expense index in year five. Because both start at 100, it measures how much faster one grew than the other, in percentage points. It is not a dollar surplus or deficit; it shows how quickly a small difference in rates compounds, a dynamic nearly every private college manages.</li>
     </ul>
   </details>
 
@@ -575,9 +586,9 @@ dialog.toc::backdrop{background:rgba(15,59,42,.6)}
     <article class="card">
       <h4>Applied physics</h4>
       <dl>
-        <dt>What it is</dt><dd>A new major launching in fall 2026.<sup class="fn"><a href="#s6" aria-label="Source 6">6</a></sup></dd>
-        <dt>Why it matters</dt><dd>It connects the sciences to careers in engineering and technology, and gives science-minded students one more reason to choose Le Moyne.</dd>
-        <dt>What I would want to know</dt><dd class="q">The cost of adding a section and any lab equipment, against demand from admitted students and any lift in yield.</dd>
+        <dt>What it is</dt><dd>A new major, available to new and current students beginning in fall 2026.<sup class="fn"><a href="#s10" aria-label="Source 10">10</a></sup></dd>
+        <dt>Why it matters</dt><dd>It connects the sciences to careers in engineering and technology, including jobs tied to Micron&rsquo;s planned investment in Central New York,<sup class="fn"><a href="#s10" aria-label="Source 10">10</a></sup> and gives science-minded students one more reason to choose Le Moyne.</dd>
+        <dt>What I would want to know</dt><dd class="q">Which laboratory investments would serve the most students, where employers might share the cost of equipment or offer internships, and how demand from admitted students compares with the cost of each new section.</dd>
       </dl>
     </article>
     <article class="card">
@@ -605,7 +616,7 @@ dialog.toc::backdrop{background:rgba(15,59,42,.6)}
       </dl>
     </article>
   </div>
-  <p class="closer">The next strategic plan is due soon. A shared financial model is the best gift the finance office can give it.</p>
+  <p class="closer">As Le Moyne prepares its next strategic plan, a shared financial model can help the campus see what each priority will cost, what it can generate and what it will take to sustain it.</p>
 </section>
 
 <!-- 5. CAMPUS -->
@@ -627,13 +638,13 @@ dialog.toc::backdrop{background:rgba(15,59,42,.6)}
   <div class="campus-two">
     <div>
       <p><i>Tomorrow Together</i> sets goals for sustainability, including regular ESG reporting and an office of sustainability, and it names the Vice President for Finance and Administration as the champion of that goal.<sup class="fn"><a href="#s5" aria-label="Source 5">5</a></sup> Sustainability and the capital plan are the same conversation: energy savings help pay for the maintenance they come from, and a clear plan makes both easier to finance.</p>
-      <p>The campus also sits inside a larger effort, the LeMoyne Area Neighborhood Development Strategy, with the Town of DeWitt and the City of Syracuse.<sup class="fn"><a href="#s8" aria-label="Source 8">8</a></sup> Capital choices on campus can strengthen the neighborhood around it, and the partnership can open doors to funding a college would not reach alone.</p>
+      <p>The campus also sits inside a larger effort, the Le Moyne Area Neighborhood Development Strategy (LANDS), a partnership begun in 2021 with the City of Syracuse and the Town of DeWitt.<sup class="fn"><a href="#s11" aria-label="Source 11">11</a></sup> Capital choices on campus can strengthen the neighborhood around it, and the partnership can open doors to funding a college would not reach alone.</p>
     </div>
     <aside class="lesson" aria-labelledby="h-lessons">
       <p class="k">From Foundation Housing</p>
       <h4 id="h-lessons">Lessons from 21 renovations</h4>
       <p>At Foundation Housing, an in-house construction company renovated 21 historic and older buildings.</p>
-      <p class="big">The biggest lesson: most construction risk is eliminated in preconstruction, before the first contract is signed.</p>
+      <p class="big">Across 21 renovations, I learned how much risk we could reduce before signing a contract, by inspecting existing conditions, agreeing on scope and setting realistic contingencies.</p>
     </aside>
   </div>
 </section>
@@ -643,6 +654,7 @@ dialog.toc::backdrop{background:rgba(15,59,42,.6)}
   <p class="eyebrow"><b>6</b> Approach</p>
   <h2 id="h-appr">The portfolio and how I would lead it</h2>
   <p class="lead">Every office in this portfolio exists to serve students and the people who teach and support them. In the spirit of <i>cura personalis</i>, care for the whole person, here is what each office needs from its Vice President, and where I have done that work.</p>
+  <p class="after">I want the people closest to the work to have a voice in decisions and to understand how we reached them. My job is to set clear expectations, share the information behind difficult choices and give talented people room to lead.</p>
 
   <h3>The offices in the portfolio</h3>
   <div class="pmap" id="pmap">
@@ -658,7 +670,7 @@ dialog.toc::backdrop{background:rgba(15,59,42,.6)}
     </div>
     <button class="tile" type="button" aria-expanded="false" aria-controls="pd-sec">Campus Security<small>Part of Human Resources</small><span class="ind" aria-hidden="true">+</span></button>
     <div class="pd" id="pd-sec" role="region" aria-label="Campus Security">
-      <div><h5>What this office needs from its VP</h5><p>Safe students and employees, and preparedness.</p></div>
+      <div><h5>What this office needs from its VP</h5><p>A safe campus, clear emergency response procedures and a culture of preparedness.</p></div>
       <div><h5>Where I have done this work</h5><p>Responsible for resident safety across 47 properties at Foundation Housing, including smart locks and security systems; advised Syracuse University&rsquo;s Chancellor through COVID-19 and led the effort to build a custom testing system.</p></div>
     </div>
     <button class="tile" type="button" aria-expanded="false" aria-controls="pd-it">Information Technology<small>Systems, security, data</small><span class="ind" aria-hidden="true">+</span></button>
@@ -674,12 +686,12 @@ dialog.toc::backdrop{background:rgba(15,59,42,.6)}
     <button class="tile" type="button" aria-expanded="false" aria-controls="pd-risk">Risk Management and Insurance<small>Coverage, claims, enterprise risk</small><span class="ind" aria-hidden="true">+</span></button>
     <div class="pd" id="pd-risk" role="region" aria-label="Risk Management and Insurance">
       <div><h5>What this office needs from its VP</h5><p>The right coverage at the right price, and enterprise risk awareness.</p></div>
-      <div><h5>Where I have done this work</h5><p>Manage Foundation Housing&rsquo;s property and liability insurance program.</p></div>
+      <div><h5>Where I have done this work</h5><p>Manage Foundation Housing&rsquo;s property and liability insurance program, and worked with our broker to design general contractor coverage when we launched our construction company. When historic tax credit conditions would have cut one building from 32 beds to 24 and broken its financial model, I wrote and submitted a compromise to the National Park Service and won approval of the amendment.</p></div>
     </div>
     <button class="tile" type="button" aria-expanded="false" aria-controls="pd-gfc">Government, Foundation and Corporate Relations<small>Grants and partnerships</small><span class="ind" aria-hidden="true">+</span></button>
     <div class="pd" id="pd-gfc" role="region" aria-label="Government, Foundation and Corporate Relations">
       <div><h5>What this office needs from its VP</h5><p>Partnerships and grants that fund the mission.</p></div>
-      <div><h5>Where I have done this work</h5><p>Worked with CU Boulder&rsquo;s government relations team on Colorado SB18-206; led the state and National Park Service approvals for historic tax credits; a partnership with an upstate New York university to redevelop eight university-owned properties.</p></div>
+      <div><h5>Where I have done this work</h5><p>Worked with CU Boulder&rsquo;s government relations team on Colorado SB18-206; led the state and National Park Service approvals for historic tax credits; led the development of a partnership with an upstate New York university to redevelop eight university-owned properties.</p></div>
     </div>
     <button class="tile" type="button" aria-expanded="false" aria-controls="pd-out">Outsourced Services<small>Dining, bookstore</small><span class="ind" aria-hidden="true">+</span></button>
     <div class="pd" id="pd-out" role="region" aria-label="Outsourced Services">
@@ -694,7 +706,7 @@ dialog.toc::backdrop{background:rgba(15,59,42,.6)}
     <p class="k">In my first year</p>
     <h3 id="h-commit">Four commitments</h3>
     <div class="c4">
-      <div><b><i>1</i>A multi-year model the whole campus trusts.</b><p>Enrollment, discount, program and compensation scenarios tied directly to the budget, so the Budget Committee and the Board see tradeoffs early, and Le Moyne goes into its next strategic plan with clear choices.</p></div>
+      <div><b><i>1</i>Build a multi-year model the whole campus trusts.</b><p>Tie scenarios for enrollment, tuition discounting, academic programs and compensation directly to the budget, so the Budget Committee and the Board see tradeoffs early, and Le Moyne goes into its next strategic plan with clear choices.</p></div>
       <div><b><i>2</i>Fund growth where Le Moyne is distinctive.</b><p>Understand the economics of the health professions graduate programs, the new doctoral programs, applied physics and ERIE21, and invest where demand and mission meet.</p></div>
       <div><b><i>3</i>Steward the campus and its capital.</b><p>A capital plan tied to financing capacity, deferred maintenance and energy savings, built with the master plan and the neighborhood partnership around campus.</p></div>
       <div><b><i>4</i>Make operations serve people.</b><p>Strong controls and cybersecurity, modern systems and thoughtful use of AI that gives staff time back, and HR and safety that support every student and employee.</p></div>
@@ -706,10 +718,10 @@ dialog.toc::backdrop{background:rgba(15,59,42,.6)}
 <section class="sec" id="about" data-title="About Steve" aria-labelledby="h-about" tabindex="-1">
   <p class="eyebrow"><b>7</b> About</p>
   <h2 id="h-about">About Steve</h2>
-  <p class="lead">I grew up in Syracuse, built my career at four universities, and came home to invest in Central New York. I believe administration exists to make a college&rsquo;s mission possible, and to keep it possible through hard years.</p>
+  <p class="lead">I grew up in Syracuse, built a career in finance and administration that took me to four universities, and came home to invest in Central New York. I believe administration exists to make a college&rsquo;s mission possible, and to keep it possible through hard years.</p>
   <div class="about">
     <ol class="career" aria-label="Career, newest first">
-      <li><div class="org">Foundation Housing<small>2018 to present</small></div><div class="what"><em>Chief Financial Officer and Controller</em>Accounting and controls for ten entities; budgets, cash and financing from $500K to $50M in assets at market value; historic tax credits with Sherwin-Williams; in-house construction; insurance, HR, technology and resident safety.</div></li>
+      <li><div class="org">Foundation Housing<small>2018 to present; full time since 2023</small></div><div class="what"><em>Chief Financial Officer and Controller</em>Accounting and controls for ten entities; budgets, cash and financing as the portfolio grew from $500K to an estimated $50M in market value (April 2026); historic tax credits with Sherwin-Williams; in-house construction; insurance, HR, technology and resident safety.</div></li>
       <li><div class="org">Syracuse University<small>2019 to 2023</small></div><div class="what"><em>Assistant Vice President, Institutional Research</em>Oversaw the enrollment projections behind tuition revenue presented to the Board of Trustees; long-range housing plan projections; COVID-19 response.</div></li>
       <li><div class="org">University of Colorado Boulder<small>2015 to 2019</small></div><div class="what"><em>Assistant Vice Chancellor, Office of Data Analytics</em>In the division of the Vice Chancellor for Business, Finance and Infrastructure: led the design of an enrollment-based funding model; SB18-206 forecasts with government relations.</div></li>
       <li><div class="org">New York University<small>2012 to 2015</small></div><div class="what"><em>Founding Director, Decision Support Group</em>Reporting to the Vice President for Budget and Financial Planning.</div></li>
@@ -735,17 +747,19 @@ dialog.toc::backdrop{background:rgba(15,59,42,.6)}
 <section class="sec" id="sources" data-title="Sources" aria-labelledby="h-src" tabindex="-1">
   <p class="eyebrow"><b>8</b> Sources</p>
   <h2 id="h-src">Sources</h2>
-  <p class="note">Data as of December 2026. Every figure on this page comes from the public sources below; derived figures are labelled estimates and model inputs are labelled assumptions.</p>
+  <p class="note">Data as of December 2026. Institutional figures come from the public sources below; derived figures are labeled estimates and model inputs are labeled assumptions.</p>
   <ol class="sources">
     <li id="s1"><a href="https://agilitas.wd503.myworkdayjobs.com/LMC/job/Syracuse-NY/Vice-President--Finance-and-Administration_JR100385">Le Moyne College position posting: Vice President, Finance and Administration</a>. <span>Role scope, the offices in the portfolio and the Board committees (paraphrased).</span></li>
     <li id="s2"><a href="https://www.lemoyne.edu/institutional-research/le-moyne-college-statistics/">Le Moyne College Statistics, 2021 to 2026 (Institutional Research)</a>. <span>Applications, admits, first-year enrollees and fall enrollment.</span></li>
     <li id="s3"><a href="https://www.lemoyne.edu/institutional-research/">Le Moyne Institutional Research and Common Data Set</a>. <span>Fall 2026 enrollment; the 2025-2026 Common Data Set, including the 87% first-to-second-year retention rate for the fall 2024 cohort.</span></li>
     <li id="s4"><a href="https://projects.propublica.org/nonprofits/organizations/150545841">Form 990 filings, Le Moyne College (ProPublica Nonprofit Explorer)</a>. <span>Fiscal 2021 to 2025 revenue, expenses, program service revenue, liabilities and net assets. Financial figures only.</span></li>
-    <li id="s5"><a href="https://web.archive.org/web/20260408194853/https://www.lemoyne.edu/wp-content/uploads/2024/05/Tomorrow-Together.pdf"><i>Tomorrow Together</i>: Le Moyne College Strategic Plan, 2023 to 2028</a> (archived copy). <span>Goals including an entering class of up to 700, 90% retention, continuous learning and sustainability.</span></li>
-    <li id="s6"><a href="https://www.lemoyne.edu/meet-le-moyne/our-president/">Our President, Le Moyne College</a>. <span>Endowment over $300M, ERIE21, the applied physics major and the first two doctoral programs.</span></li>
-    <li id="s7"><a href="https://www.cnybj.com/state-awards-le-moyne-college-5-million-for-graduate-students-pursuing-health-care-degrees/">State awards Le Moyne $5 million for graduate health-care students (CNY Business Journal)</a>. <span>The five-year state grant behind HOPES; ERIE21&rsquo;s $7.2M grant in 2022.</span></li>
-    <li id="s8"><a href="https://cnysignal.com/le-moyne-at-80-the-jesuit-college-syracuse-built-in-a-hurry-after-wwii/">Le Moyne at 80 (CNY Signal, April 2026)</a>. <span>Campus size and buildings, the Madden College, the LeMoyne Area Neighborhood Development Strategy.</span></li>
+    <li id="s5"><a href="https://assets.lemoyne.edu/wp-content/uploads/2024/05/17113111/Tomorrow-Together.pdf"><i>Tomorrow Together</i>: Le Moyne College Strategic Plan, 2023 to 2028</a>. <span>Goals including an entering class of up to 700, 90% retention, continuous learning and sustainability.</span></li>
+    <li id="s6"><a href="https://www.lemoyne.edu/meet-le-moyne/our-president/">Our President, Le Moyne College</a>. <span>Endowment of more than $300M, ERIE21 and the first two doctoral programs.</span></li>
+    <li id="s7"><a href="https://www.lemoyne.edu/news/le-moyne-awarded-5-million-grant-from-new-york-to-support-students-in-purcell-school-health-care-programs/">Le Moyne awarded $5 million grant from New York to support students in Purcell School health care programs (Le Moyne College, September 2025)</a>. <span>The five-year state grant behind HOPES, starting January 2026. The release calls it the second-largest grant in the college&rsquo;s history, behind the $7.2M ERIE21 grant of 2022.</span></li>
+    <li id="s8"><a href="https://cnysignal.com/le-moyne-at-80-the-jesuit-college-syracuse-built-in-a-hurry-after-wwii/">Le Moyne at 80 (CNY Signal, April 2026)</a>. <span>Campus size and buildings, and the Madden College.</span></li>
     <li id="s9"><a href="https://emma.msrb.org/">EMMA, Municipal Securities Rulemaking Board</a>. <span>Search &ldquo;Le Moyne College&rdquo; for audited financial statements and continuing disclosures on the college&rsquo;s bonds.</span></li>
+    <li id="s10"><a href="https://www.lemoyne.edu/news/new-applied-physics-major-at-le-moyne-will-prepare-students-for-careers-in-emerging-technologies/">New applied physics major at Le Moyne will prepare students for careers in emerging technologies (Le Moyne College, November 2025)</a>. <span>Availability from fall 2026 and the link to Micron&rsquo;s arrival in the region.</span></li>
+    <li id="s11"><a href="https://www.lemoyne.edu/?p=5885">City of Syracuse plans to invest millions in Salt Springs neighborhood (Le Moyne College, April 2024)</a>. <span>The Le Moyne Area Neighborhood Development Strategy (LANDS) and its partners.</span></li>
   </ol>
   <details class="mnote">
     <summary>Method notes</summary>
@@ -755,7 +769,7 @@ dialog.toc::backdrop{background:rgba(15,59,42,.6)}
       <li><b>Enrollment</b> figures are fall census headcounts as published, including non-degree students.</li>
       <li><b>Admit rate and yield (estimates):</b> admits &divide; applications, and first-year enrollees &divide; admits.</li>
       <li><b>Growth rates and index values (estimates)</b> are calculated from the published figures.</li>
-      <li><b>Model:</b> every input is an assumption. Revenue and expenses are indexed to fiscal 2025 = 100. The model is illustrative, not a forecast and not Le Moyne&rsquo;s budget. Its mechanics are under &ldquo;How this works&rdquo; in Section 3.</li>
+      <li><b>Model:</b> every input is an assumption. Net tuition revenue and expenses are each set to 100 at an illustrative starting point, so the result is a difference in growth rates, not a dollar figure. The model is illustrative, not a forecast and not Le Moyne&rsquo;s budget. Its mechanics are under &ldquo;How this works&rdquo; in Section 3.</li>
     </ul>
   </details>
   <p class="indep-b">Independent analysis from public sources by Steve Vassallo. Not affiliated with or endorsed by Le Moyne College.</p>
@@ -809,6 +823,9 @@ const DATA = {
     { fall: 2026, apps: 7354, admits: 4818, firstYear: 563, total: 2911, ug: 2422, grad: 489 }
   ],
   // derived (estimates): admit rate 73.4, 78.3, 75.2, 73.8, 67.8, 65.5 (%); yield 11.2, 10.9, 10.7, 10.6, 10.0, 11.7 (%)
+  // graduate students by status, fall 2025 and fall 2026 (same source)
+  gradByStatus: { 2025: { fullTime: 331, partTime: 217 }, 2026: { fullTime: 325, partTime: 164 } },
+  // derived (estimates): applications -12.6% in fall 2026; part-time 53 of the 59-student graduate decline (90%)
   firstYearGoal: 700, retentionGoal: 0.90,   // Tomorrow Together (2023-2028)
   retentionLatest: { rate: 0.87, cohort: "fall 2024" }, // Common Data Set 2025-2026, B22
 
@@ -826,7 +843,7 @@ const DATA = {
   growth: {
     healthGrant: { amount: "5M", years: 5, starts: "2026-01-01", program: "HOPES", programs: ["Nursing", "Physician Assistant Studies", "Clinical Mental Health Counseling", "Occupational Therapy"] },
     erie21Grant: { amount: "7.2M", year: 2022 },
-    appliedPhysics: "fall 2026",
+    appliedPhysics: { available: "fall 2026", employers: "Micron" },
     doctoralPrograms: ["Ed.D. in Executive Leadership", "Doctor of Nursing Practice"],
     madden: "renamed October 2023"
   },
@@ -835,7 +852,10 @@ const DATA = {
   model: {
     defaults: { firstYear: 560, retention: 0.87, gradChange: 0.0, netPriceChange: 0.02, compGrowth: 0.03, otherGrowth: 0.03 },
     laterPersistence: [0.95, 0.97], compShare: 0.60, gradStart: 489, ugStart: 2422, baseIndex: 100,
-    programRevenueFY2025: 125.38
+    presets: {
+      plan: { firstYear: 700, retention: 0.90 },                       // Tomorrow Together goals
+      downside: { firstYear: 520, retention: 0.84, gradChange: -0.02 } // assumption
+    }
   }
 };
 
@@ -1048,22 +1068,27 @@ function updateModel(){
   const xs=rows.map(r=>r.t?"Yr "+r.t:"Start");
   const lo=Math.min(...rows.flatMap(r=>[r.rev,r.exp])), hi=Math.max(...rows.flatMap(r=>[r.rev,r.exp]));
   lineChart($("chModel"),{xs,H:260,yw:36,ymin:Math.min(90,Math.floor(lo/5)*5),ymax:Math.max(120,Math.ceil(hi/5)*5),yfmt:v=>String(Math.round(v)),
-    series:[{name:"Revenue index",short:"Revenue",vals:rows.map(r=>r.rev),color:C.accent,fmt:x=>f1(x)},
+    series:[{name:"Net tuition index",short:"Net tuition",vals:rows.map(r=>r.rev),color:C.accent,fmt:x=>f1(x)},
             {name:"Expense index",short:"Expenses",vals:rows.map(r=>r.exp),color:C.goldInk,width:3,fmt:x=>f1(x)}],
     shade:[0,1]});
   const g=rows[5].rev-rows[5].exp, ga=Math.abs(g);
   const call=$("mCall");
-  const where=ga<0.05?"":g<0?", with expenses above revenue":", with revenue above expenses";
-  call.innerHTML=`At these assumptions, the gap in year five is <b>${f1(ga)}</b> index points${where}.`;
-  call.classList.toggle("neg",g<0);
-  $("mMini").innerHTML=`Year-five gap: <b>${f1(ga)} index points</b>${where.replace(", with "," (")}${where?")":""} &middot; Year-five enrollment: <b>${f0(rows[5].S)}</b>`;
+  const pts=`<b>${f1(ga)} percentage points</b>`;
+  call.innerHTML= ga<0.5 ? `Under these assumptions, modeled net tuition revenue and expenses grow at nearly the same rate over five years (a difference of ${pts}).`
+    : g<0 ? `Under these assumptions, expenses grow ${pts} faster than modeled net tuition revenue over five years.`
+    : `Under these assumptions, modeled net tuition revenue grows ${pts} faster than expenses over five years.`;
+  call.classList.toggle("neg",g<0&&ga>=0.5);
+  const faster= ga<0.5 ? " (nearly even)" : g<0 ? " (expenses faster)" : " (net tuition faster)";
+  $("mMini").innerHTML=`Five-year growth difference: <b>${f1(ga)} pts</b>${faster} &middot; Year-five enrollment: <b>${f0(rows[5].S)}</b>`;
   $("mEnr").innerHTML=rows.map(r=>`<div>${r.t?"Yr "+r.t:"Start"}<b>${f0(r.S)}</b></div>`).join("");
   // announce only once the value settles, so screen readers are not flooded
   call.removeAttribute("aria-live");
   clearTimeout(callT); callT=setTimeout(()=>{const t=call.textContent; if(t!==lastCall){lastCall=t; $("live").textContent=t;}},500);
 }
 Object.values(inputs).forEach(i=>i.addEventListener("input",updateModel));
-$("mReset").addEventListener("click",()=>{inputs.fy.value=D.firstYear;inputs.ret.value=Math.round(D.retention*100);inputs.grad.value=D.gradChange*100;inputs.price.value=D.netPriceChange*100;inputs.comp.value=D.compGrowth*100;inputs.other.value=D.otherGrowth*100;updateModel();});
+function setPreset(name){const v=Object.assign({},D,(M.presets||{})[name]||{});
+  inputs.fy.value=v.firstYear;inputs.ret.value=Math.round(v.retention*100);inputs.grad.value=Math.round(v.gradChange*100);inputs.price.value=v.netPriceChange*100;inputs.comp.value=v.compGrowth*100;inputs.other.value=v.otherGrowth*100;updateModel();}
+document.querySelectorAll("[data-preset]").forEach(b=>b.addEventListener("click",()=>setPreset(b.dataset.preset)));
 
 /* ---------- 6: portfolio map (one office open at a time) ---------- */
 const tiles=[...document.querySelectorAll("#pmap .tile")];
