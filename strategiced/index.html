@@ -152,7 +152,7 @@ table.dt th{color:var(--muted);font-weight:600;border-bottom:1px solid var(--ink
 .method b{color:var(--ink)}
 
 /* program-area panels (chart B) */
-.mults{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;margin-top:22px}
+.mults{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:22px}
 .mults>div{border-top:2px solid var(--ink);padding-top:12px}
 .mults h4{font:600 1.08rem/1.3 var(--display);letter-spacing:-.01em;margin:0}
 .mults h4 small{display:block;font:400 14.5px/1.4 var(--sans);color:var(--muted);letter-spacing:0;margin-top:2px}
@@ -183,6 +183,15 @@ table.fields td{color:var(--body)}
 .toggle{display:inline-flex;flex-wrap:wrap;border:1px solid var(--rule);border-radius:999px;padding:3px;background:var(--paper)}
 .toggle button{font:500 15px/1 var(--sans);padding:10px 14px;border-radius:999px;border:0;background:transparent;color:var(--muted);cursor:pointer;transition:background .3s,color .3s;min-height:40px}
 .toggle button[aria-pressed="true"]{background:var(--base);color:#fff}
+.reset{font:500 15px/1 var(--sans);padding:10px 16px;border-radius:999px;border:1px solid var(--rule);background:var(--paper);color:var(--accent);cursor:pointer;min-height:40px}
+.reset:hover{border-color:var(--accent)}
+.ask .reset{margin-top:6px}
+.flagbox{margin-top:22px;max-width:var(--col);border-left:3px solid var(--warm);padding:4px 0 4px 20px}
+.flagbox h4{margin:0 0 6px;font-size:1.12rem}
+.flagbox p{font:400 17px/1.55 var(--serif);color:var(--body);margin:0 0 8px}
+.flagbox ul{margin:0;padding-left:1.1em;font:400 17px/1.55 var(--serif);color:var(--body)}
+.flagbox li{margin:4px 0}
+.flagbox b{color:var(--ink);font-weight:600}
 .mapwrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;margin-top:18px;align-items:start}
 .mapchart{position:relative}
 .mapchart svg{display:block;width:100%;height:auto;overflow:visible}
@@ -256,7 +265,7 @@ input[type=range]:focus-visible{outline-offset:2px}
 .stats.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .stats.two div:first-child{grid-column:1/-1;border-top-color:var(--accent)}
 .stats.two div:first-child b{color:var(--accent);font-size:clamp(1.6rem,2.4vw,2rem)}
-.qrow{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:2px;margin-top:14px;border-top:1px solid var(--rule);padding-top:10px}
+.qrow{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:2px;margin-top:14px;border-top:1px solid var(--rule);padding-top:10px}
 .qrow div{font:400 12px/1.3 var(--sans);color:var(--muted);text-align:center}
 .qrow b{display:block;font:600 14px/1.3 var(--sans);color:var(--ink);font-variant-numeric:tabular-nums}
 .qcap{font:600 14.5px/1.3 var(--sans);color:var(--ink);margin:16px 0 0}
@@ -299,6 +308,11 @@ details.how li+li,details.mnote li+li{margin-top:8px}
 .card .k{font:600 14px/1.2 var(--sans);color:var(--warm-ink);margin:0 0 8px;letter-spacing:.01em}
 .card h4{margin:0 0 10px;font-size:1.18rem}
 .card p{font:400 17px/1.5 var(--serif);color:var(--body);margin:0}
+.hardcall{margin:36px 0 8px;max-width:var(--col);background:var(--wash);border-radius:18px;padding:24px 28px}
+.hardcall .k{font:600 14px/1.2 var(--sans);color:var(--warm-ink);margin:0 0 8px}
+.hardcall h3{margin:0 0 10px}
+.hardcall p{font:400 18px/1.6 var(--serif);color:var(--ink);margin:0 0 10px}
+.hardcall p:last-child{margin-bottom:0}
 .closer{margin-top:28px;font:500 clamp(1.2rem,1.7vw,1.4rem)/1.45 var(--serif);color:var(--ink);padding:4px 0 4px 22px;border-left:3px solid var(--accent);max-width:var(--col)}
 .voice{margin-top:24px;max-width:var(--col);background:var(--wash);border-radius:18px;padding:22px 26px}
 .voice .k{font:600 14px/1.2 var(--sans);color:var(--warm-ink);margin:0 0 8px}
@@ -402,7 +416,7 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
   .foot-in{grid-template-columns:minmax(0,1fr)}
   .about{gap:28px}
   .facts,.cards{grid-template-columns:minmax(0,1fr)}
-  .qrow{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:8px}
+  .qrow{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:8px}
   table.match,table.match tbody,table.match tr,table.match th,table.match td{display:block;width:auto}
   table.match thead{display:none}
   table.match th[scope=row]{border-bottom:0;padding:16px 0 4px;width:auto}
@@ -488,7 +502,7 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
       <li><b data-count="84725" data-fmt="int">84,725</b><span>U.S. Higher Education students, Q3 2026<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup></span></li>
       <li><b data-count="39000" data-fmt="int">39,000</b><span>about this many in business, technology, education and other non-healthcare programs (estimate)<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup></span></li>
       <li><b data-count="35" data-fmt="pct0">35%</b><span>of USHE students affiliated with an employer partner, Q3 2026<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup></span></li>
-      <li><b data-count="89.2" data-fmt="pct1">89.2%</b><span>USHE retention, an all-time high, Q3 2026<sup class="fn"><a href="#s4" aria-label="Source 4">4</a></sup></span></li>
+      <li><b data-count="89.2" data-fmt="pct1">89.2%</b><span>USHE student persistence, a record, trailing four quarters through Q2 2026<sup class="fn"><a href="#s3" aria-label="Source 3">3</a>,<a href="#s4" aria-label="Source 4">4</a></sup></span></li>
     </ul>
     <p class="indep">Independent analysis from public sources by Steve Vassallo. Not affiliated with or endorsed by Strategic Education, Inc., Capella University, Strayer University or the Jack Welch Management Institute.</p>
     <div class="ctas">
@@ -522,18 +536,18 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
 <section class="sec" id="portfolio" data-title="The portfolio" aria-labelledby="h-port" tabindex="-1">
   <p class="eyebrow"><b>1</b> Portfolio</p>
   <h2 id="h-port">The portfolio</h2>
-  <p class="lead">Healthcare has become the growth engine. Business, technology and professional studies remain nearly half of the students SEI serves, and the base that funds what comes next.</p>
+  <p class="lead">Healthcare has become the growth engine. Business, technology and professional studies account for an estimated 46% of U.S. Higher Education enrollment in Q3 2026, about 39,000 students. That is an estimated 11% fewer than a year earlier, while total USHE enrollment fell 1.1%.</p>
 
   <h3>U.S. Higher Education enrollment by area</h3>
   <p class="take">Healthcare grew from 46% to 54% of USHE enrollment between Q4 2024 and Q3 2026, while about 39,000 students remain in business, technology and other programs (estimate).</p>
   <div class="chart" id="chMix" role="img" aria-label="Stacked bars of estimated USHE enrollment in healthcare and non-healthcare programs at Q4 2024, Q3 2025, Q4 2025 and Q3 2026. Non-healthcare: about 48,000, 43,700, 43,500 and 39,000. Healthcare: about 40,900, 42,000, 41,800 and 45,800."></div>
-  <p class="src">Estimates: total USHE enrollment times the reported healthcare share. SEI reports shares as rounded percentages. Sources: SEI quarterly results<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup><sup class="fn"><a href="#s5" aria-label="Source 5">5</a></sup>.</p>
+  <p class="src">Estimates: total USHE enrollment times the reported healthcare share. SEI reports shares as rounded percentages. Sources: SEI quarterly results<sup class="fn"><a href="#s2" aria-label="Source 2">2</a>,<a href="#s5" aria-label="Source 5">5</a></sup>.</p>
   <details class="data"><summary>Show the data</summary><div class="tblwrap" id="tblMix"></div></details>
 
   <h3>What each university teaches</h3>
-  <p class="take">Strayer is, at its core, a business and technology university, so this portfolio is most of Strayer and a large part of Capella.</p>
+  <p class="take">Strayer is, at its core, a business and technology university and holds about three quarters of USHE&rsquo;s non-healthcare students (estimate). Capella is mostly healthcare, so its business and technology programs are a smaller share of a larger university.</p>
   <div class="mults" id="areas"></div>
-  <p class="src">Enrollment by program area at December 31, 2025, from the 2026 SEI Company Profile<sup class="fn"><a href="#s6" aria-label="Source 6">6</a></sup>. Capella enrolled 51,753 students at the same date, 37% of them in FlexPath.<sup class="fn"><a href="#s6" aria-label="Source 6">6</a></sup></p>
+  <p class="src">Enrollment by program area at December 31, 2025, from the 2026 SEI Company Profile<sup class="fn"><a href="#s6" aria-label="Source 6">6</a></sup>. Capella enrolled 51,753 students at the same date, 37% of them in FlexPath.<sup class="fn"><a href="#s6" aria-label="Source 6">6</a></sup> Non-healthcare students by university are estimates: enrollment times the rounded non-healthcare share.</p>
 
   <div class="facts">
     <div class="fact"><b>26%</b><p>of USHE enrollment is in FlexPath, the self-paced, competency-based format (Q3 2026).<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup></p></div>
@@ -553,20 +567,20 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
     <thead><tr><th scope="col">Field</th><th scope="col">What it includes</th></tr></thead>
     <tbody>
       <tr><th scope="row">Demand</th><td>Search, employer and labor-market signals, read together so one noisy signal does not drive a decision.</td></tr>
-      <tr><th scope="row">Starts</th><td>New students by term, by institution and format, against plan.</td></tr>
+      <tr><th scope="row">Starts</th><td>New students by term, by university and format, against plan.</td></tr>
       <tr><th scope="row">Persistence and completion</th><td>Term-to-term persistence and the share of each cohort that finishes.</td></tr>
       <tr><th scope="row">Price and discounting</th><td>List price and what students actually pay, including employer and Sophia pathways.</td></tr>
       <tr><th scope="row">Contribution margin</th><td>Revenue after delivery cost and the acquisition cost of each new student.</td></tr>
       <tr><th scope="row">Outcomes</th><td>Completion, career results and employer feedback.</td></tr>
-      <tr><th scope="row">Strategic fit</th><td>Mission, the institution&rsquo;s brand, and overlap with programs at the other institutions.</td></tr>
+      <tr><th scope="row">Strategic fit</th><td>Mission, the university&rsquo;s brand, and overlap with programs at the other universities.</td></tr>
     </tbody>
   </table>
 
   <h3>An illustrative portfolio map</h3>
-  <p class="take">Plotting every program on demand and margin sorts the portfolio into four plain choices. Select a program to see what I would ask about it.</p>
+  <p class="take">Plotting every program on demand and margin sorts the portfolio into four plain questions. Select a program to see what I would ask about it. A position on the map flags a program for review; it does not decide anything on its own.</p>
   <p class="illus"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 7v4.5M8 4.3v.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Illustrative programs and values. SEI does not publish program-level data.</p>
   <div class="filters">
-    <span class="fl" id="flInst">Institution</span>
+    <span class="fl" id="flInst">University or brand</span>
     <div class="toggle" role="group" aria-labelledby="flInst" id="fInst">
       <button type="button" data-v="all" aria-pressed="true">All</button>
       <button type="button" data-v="Capella" aria-pressed="false">Capella</button>
@@ -578,7 +592,9 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
       <button type="button" data-v="all" aria-pressed="true">All</button>
       <button type="button" data-v="GuidedPath" aria-pressed="false">GuidedPath</button>
       <button type="button" data-v="FlexPath" aria-pressed="false">FlexPath</button>
+      <button type="button" data-v="Course-based" aria-pressed="false">Course-based</button>
     </div>
+    <button type="button" class="reset" id="fReset">Reset filters</button>
   </div>
   <div class="sorter">
     <span class="fl" id="flSort">Sort by</span>
@@ -593,7 +609,16 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
     <ul class="pmlist" id="pmList" aria-label="Illustrative programs"></ul>
     <aside class="ask" id="ask" aria-live="polite"></aside>
   </div>
-  <p class="src">Demand trend, contribution margin and enrollment are all assumptions, made up to show how the map works. Programs A to L are not real programs.</p>
+  <p class="src">Demand trend, contribution margin and enrollment are all assumptions, made up to show how the map works. Programs A to L are not real programs. GuidedPath and FlexPath are Capella&rsquo;s two delivery models; Strayer and JWMI programs are shown as course-based. JWMI is part of Strayer University.<sup class="fn"><a href="#s7" aria-label="Source 7">7</a></sup></p>
+  <div class="flagbox">
+    <h4>A flag starts a review, not a closure</h4>
+    <p>Low margin and falling starts are reasons to look closely. Three things can change the recommendation:</p>
+    <ul>
+      <li><b>A required course.</b> Other programs depend on it, so closing it moves cost rather than removing it.</li>
+      <li><b>A distinctive academic offering.</b> It carries the university&rsquo;s brand or serves students no other program serves.</li>
+      <li><b>Strong student outcomes.</b> Completion and career results that justify fixing the economics before anything else.</li>
+    </ul>
+  </div>
 </section>
 
 <!-- 3. MODEL -->
@@ -616,7 +641,10 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
           <p class="why">Assumption.</p></div>
         <div class="ctl"><label for="lP">Quarter-to-quarter persistence <output id="oP" for="lP"></output></label>
           <input type="range" id="lP" min="80" max="95" step="0.5">
-          <p class="why">Assumption. Students who continue from one quarter to the next. For reference, USHE reported retention of <i>89.2%</i> in Q3 2026.</p></div>
+          <p class="why">Assumption. The share of students who continue to the next quarter, not counting graduates. For reference, SEI reported trailing four-quarter USHE persistence, adjusted for graduates, of <i>89.2%</i> through Q2 2026.</p></div>
+        <div class="ctl"><label for="lG">Quarters to complete <output id="oG" for="lG"></output></label>
+          <input type="range" id="lG" min="4" max="16" step="1">
+          <p class="why">Assumption. Students who persist graduate after this many quarters and stop paying tuition.</p></div>
         <div class="ctl"><label for="lR">Revenue per student per year <output id="oR" for="lR"></output></label>
           <input type="range" id="lR" min="6000" max="16000" step="250">
           <p class="why">Assumption, set near an estimate of about <i>$10,000</i> from SEI&rsquo;s reported USHE revenue and enrollment.</p></div>
@@ -634,9 +662,9 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
       <div class="out-box panel-bg">
         <p class="callout" id="lCall"></p>
         <p class="callsub">Cumulative contribution after the build cost, by quarter.</p>
-        <div class="chart" id="chLaunch" role="img" aria-label="Line chart of cumulative contribution by quarter for 12 quarters, starting below zero at the build cost and crossing zero at the payback quarter."></div>
+        <div class="chart" id="chLaunch" role="img" aria-label="Line chart of cumulative contribution by quarter for 20 quarters, starting below zero at the build cost and crossing zero at the payback quarter."></div>
         <div class="stats" id="lStats"></div>
-        <p class="qcap">Active students each quarter</p>
+        <p class="qcap">Active students, every other quarter</p>
         <div class="qrow" id="lQ"></div>
       </div>
     </div>
@@ -645,6 +673,9 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
   <div role="tabpanel" id="panS" aria-labelledby="tabS" hidden>
     <div class="lab">
       <div class="ctls" role="group" aria-label="Sunset assumptions">
+        <div class="ctl"><label for="sR">Revenue per student per year <output id="oSR" for="sR"></output></label>
+          <input type="range" id="sR" min="6000" max="16000" step="250">
+          <p class="why">Assumption, shared with the Launch tab.</p></div>
         <div class="ctl"><label for="sE">Students enrolled at decision <output id="oE" for="sE"></output></label>
           <input type="range" id="sE" min="50" max="1500" step="10">
           <p class="why">Assumption.</p></div>
@@ -659,9 +690,10 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
           <p class="why">Assumption, as a share of revenue. It tends to rise as sections get smaller.</p></div>
       </div>
       <div class="out-box panel-bg">
-        <p class="first">The first output is the one that matters most: every enrolled student gets a clear path to finish.</p>
+        <p class="first">The first output is the one that matters most: every enrolled student has an identified path to completion.</p>
         <div class="stats two" id="sStats"></div>
-        <p class="callsub" style="margin-top:14px">Revenue uses the launch tab&rsquo;s revenue per student, and each student is assumed to remain for half the teach-out on average.</p>
+        <p class="callsub" style="margin-top:14px">Each student is assumed to remain for half the teach-out on average. Before a recommendation advances, academic leaders confirm credit transfer, remaining cost and time to degree for each group of students.</p>
+        <p class="callsub" style="margin-top:8px">This tab shows the cost of a teach-out. A full decision compares continuing, consolidating and closing over the same period: forgone future contribution, avoidable fixed costs, the receiving program&rsquo;s costs, transition costs and when the savings begin.</p>
       </div>
     </div>
   </div>
@@ -670,8 +702,8 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
     <summary>How this works</summary>
     <ul>
       <li><b>Every input is an assumption</b>, and revenue per student is set near an estimate from SEI&rsquo;s reported USHE revenue and enrollment. This is not SEI&rsquo;s model or data.</li>
-      <li><b>Launch:</b> each quarter, active students = last quarter&rsquo;s active students &times; persistence + new starts. Revenue = active students &times; revenue per student &divide; 4. Contribution = revenue &minus; delivery cost &minus; acquisition cost for that quarter&rsquo;s starts. The build cost is spent before the first start.</li>
-      <li><b>Payback</b> is the first quarter in which cumulative contribution reaches zero. The five-year figure is cumulative contribution after 20 quarters, net of the build cost.</li>
+      <li><b>Launch:</b> each quarter brings a new cohort of starts. A cohort&rsquo;s active students fall by the persistence rate each quarter, and students who persist graduate and stop paying after the number of quarters to complete. Revenue = active students &times; revenue per student &divide; 4. Contribution = revenue &minus; delivery cost &minus; acquisition cost for that quarter&rsquo;s starts. The build cost is spent before the first start.</li>
+      <li><b>Payback</b> is the first quarter in which cumulative contribution reaches zero, shown as none if that does not happen within 20 quarters. The five-year figure is cumulative contribution after 20 quarters, net of the build cost.</li>
       <li><b>Stress test:</b> starts 20% lower and persistence 3 points lower, at the same time.</li>
       <li><b>Sunset:</b> students who move continue in a related program; the rest finish in the program. Both groups are assumed to remain, on average, for half of the teach-out. Fixed costs come off when the last student finishes.</li>
     </ul>
@@ -695,7 +727,7 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
       </div></li>
     <li><button class="gate" type="button" aria-expanded="false" aria-controls="g2">Concept<small>Does it fit?</small><span class="ind" aria-hidden="true">+</span></button>
       <div class="gp" id="g2" role="region" aria-label="Concept">
-        <div><h5>The question</h5><p>Does it fit the mission, the institution and the portfolio?</p></div>
+        <div><h5>The question</h5><p>Does it fit the mission, the university and the portfolio?</p></div>
         <div><h5>Evidence required</h5><p>Target students, a program outline and overlap with programs across Capella, Strayer and JWMI.</p></div>
         <div><h5>Who decides</h5><p>Academic leadership, with commercialization.</p></div>
         <div><h5>What stops it here</h5><p>An existing program already serves these students well.</p></div>
@@ -750,7 +782,7 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
   <h3>Employer-affiliated share of USHE enrollment</h3>
   <p class="take">The share of USHE students affiliated with an employer partner rose from 30.2% to 34.7% in under two years.</p>
   <div class="chart" id="chEmp" role="img" aria-label="Line chart of the employer-affiliated share of USHE enrollment: 30.2% at Q4 2024, 32.7% at Q3 2025, 33.5% at Q4 2025 and 34.7% at Q3 2026, with a dashed reference line at about 38%, the share of healthcare enrollment from employer partners in Q3 2026."></div>
-  <p class="src">Sources: SEI quarterly results<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup><sup class="fn"><a href="#s5" aria-label="Source 5">5</a></sup>; healthcare share from the Q3 2026 earnings call<sup class="fn"><a href="#s4" aria-label="Source 4">4</a></sup>.</p>
+  <p class="src">Sources: SEI quarterly results<sup class="fn"><a href="#s2" aria-label="Source 2">2</a>,<a href="#s5" aria-label="Source 5">5</a></sup>; healthcare share from the Q3 2026 earnings call<sup class="fn"><a href="#s4" aria-label="Source 4">4</a></sup>.</p>
 
   <div class="facts">
     <div class="fact"><b>83</b><p>Workforce Edge corporate agreements, covering about 4 million employees (Q3 2026).<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup></p></div>
@@ -761,7 +793,7 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
   <h3>Three ideas to test</h3>
   <div class="cards">
     <article class="card"><p class="k">Question to test</p><h4>Co-designed with employers</h4><p>Could programs and certificates built with employer partners, around the skills AI is reshaping in business and technology work, grow affiliated starts the way they have in healthcare?</p></article>
-    <article class="card"><p class="k">Question to test</p><h4>Sophia as the on-ramp</h4><p>Could Sophia courses become a low-cost on-ramp into business and technology degrees, with the pathway priced and tracked in the scorecard?</p></article>
+    <article class="card"><p class="k">Question to test</p><h4>Sophia as the on-ramp</h4><p>Strayer already offers no-cost general education courses through Sophia to eligible bachelor&rsquo;s students. Would mapping those credits into specific business degrees improve starts, time to completion and net contribution per student?</p></article>
     <article class="card"><p class="k">Question to test</p><h4>JWMI as the capstone</h4><p>Could the Jack Welch Management Institute become the leadership capstone for employer partners&rsquo; managers?</p></article>
   </div>
 </section>
@@ -777,7 +809,7 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
     <article class="card"><h4>Price changes protect current students.</h4><p>Grandfathering and clear notice by default, and the effect on persistence modeled before approval.</p></article>
     <article class="card"><h4>Measure it.</h4><p>Persistence and satisfaction tracked for every cohort affected by a change, reported at the 12-month review gate.</p></article>
   </div>
-  <p class="closer">USHE retention is at an all-time high of 89.2%.<sup class="fn"><a href="#s4" aria-label="Source 4">4</a></sup> Every portfolio change should protect it.</p>
+  <p class="closer">USHE student persistence reached a record 89.2% for the four quarters through Q2 2026.<sup class="fn"><a href="#s3" aria-label="Source 3">3</a>,<a href="#s4" aria-label="Source 4">4</a></sup> Every portfolio change should protect it.</p>
   <div class="voice">
     <p class="k">From my own work</p>
     <p>At CU Boulder and Syracuse, I managed the work of predicting which students were at risk of leaving and designing interventions to keep them on track. Before any pricing change, consolidation or teach-out is approved, I would want the same question answered: what does this do to persistence, and for whom?</p>
@@ -795,10 +827,17 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
     <h3 id="h-commit">Four commitments</h3>
     <ol class="c4">
       <li><b><em>Decide</em><i>1</i>One view of every program.</b><p>A single scorecard for each program across Capella, Strayer and JWMI (demand, starts, persistence, price, margin and outcomes), so decisions to invest, differentiate, consolidate or sunset rest on the same facts for everyone at the table.</p></li>
-      <li><b><em>Launch</em><i>2</i>A Concept to Launch line that stops early and ships fast.</b><p>Clear evidence at each gate, with the same discipline that took the risk out of 21 renovations: most risk is removed before the build begins.</p></li>
+      <li><b><em>Launch</em><i>2</i>Decide early which proposals to advance.</b><p>Clear evidence at each gate of Concept to Launch, with the same discipline that helped us identify cost and schedule risks before construction across 21 renovations.</p></li>
       <li><b><em>Grow</em><i>3</i>Bring the employer playbook to business and technology.</b><p>Programs built with employer partners around the skills AI is reshaping, with Sophia as an on-ramp and Workforce Edge as the channel.</p></li>
-      <li><b><em>Protect</em><i>4</i>Protect every student through every change.</b><p>Pricing changes, consolidations and teach-outs designed from the student&rsquo;s side first, with early, clear communication that protects SEI&rsquo;s record retention, drawing on my work predicting retention and designing interventions at CU Boulder and Syracuse.</p></li>
+      <li><b><em>Protect</em><i>4</i>Protect every student through every change.</b><p>Pricing changes, consolidations and teach-outs designed from the student&rsquo;s side first, with early, clear communication that protects SEI&rsquo;s record persistence, drawing on my work predicting retention and designing interventions at CU Boulder and Syracuse.</p></li>
     </ol>
+  </div>
+
+  <div class="hardcall">
+    <p class="k">A hard call</p>
+    <h3>When a launch and a struggling program need the same people</h3>
+    <p>Suppose an attractive new program and an existing program that students are struggling to finish need the same faculty, advisers and technology staff. I would start with the students already enrolled: what would it take to get them to completion, and what would it cost?</p>
+    <p>Then both choices go on the same scorecard, with the presidents, the academic teams and the healthcare portfolio&rsquo;s leadership at the table: the launch&rsquo;s payback under the stress test, against the persistence, completion and contribution the existing program could recover. If the launch can wait a term without losing its window, it waits. If it cannot, it goes ahead only with a staffing plan that protects the students already enrolled.</p>
   </div>
 
   <h3>The role, matched to my experience</h3>
@@ -807,9 +846,9 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
     <tbody>
       <tr><th scope="row">Portfolio strategy and P&amp;L</th><td>Run the P&amp;L for 47 Foundation Housing properties in four university markets, and set where to acquire, renovate, reposition and invest by market demand, pricing and unit economics.</td></tr>
       <tr><th scope="row">Launch and Concept to Launch operations</th><td>A stage-by-stage process from underwriting through preconstruction, construction and lease-up across 21 renovations, delivered by an in-house construction company.</td></tr>
-      <tr><th scope="row">Pricing and program economics</th><td>Rents, lease terms and utility policy set by property and market each leasing cycle; advised NYU Stern leadership on tuition and financial aid; modeled the financial effects of Colorado SB18-206, which reset the in-state and out-of-state enrollment mix.</td></tr>
+      <tr><th scope="row">Pricing and program economics</th><td>Rents, lease terms and utility policy set by property and market each leasing cycle; advised NYU Stern leadership on tuition and financial aid; modeled how changes to Colorado&rsquo;s resident enrollment requirements (SB18-206) would affect enrollment mix and tuition revenue.</td></tr>
       <tr><th scope="row">Business cases for executives and presidents</th><td>The investment cases behind growth from $500K to $50M in assets; a term sheet with an institutional investor for a $100M joint venture; tuition revenue projections the Syracuse University Chancellor presented to the Board of Trustees.</td></tr>
-      <tr><th scope="row">Influencing academic leaders without authority</th><td>Led the design of CU Boulder&rsquo;s enrollment-based funding model and built consensus with the Deans&rsquo; Council and faculty committees; won over every office in Syracuse&rsquo;s move to Tableau.</td></tr>
+      <tr><th scope="row">Influencing academic leaders without authority</th><td>Led the design of CU Boulder&rsquo;s enrollment-based funding model and built consensus with the Deans&rsquo; Council and faculty committees; made the case for funding Syracuse&rsquo;s move to Tableau and worked office by office to build support for adoption.</td></tr>
       <tr><th scope="row">Partnerships</th><td>A historic tax credit syndication with The Sherwin-Williams Company across three properties in three municipalities; a partnership with an upstate New York university to redevelop eight university-owned properties.</td></tr>
       <tr><th scope="row">Persistence and student success</th><td>Managed the process for predicting student retention and designing interventions at both CU Boulder and Syracuse University; supported admissions modeling.</td></tr>
       <tr><th scope="row">Data and analytics</th><td>Led the build of Foundation Housing&rsquo;s data platform on Google Cloud; led CU Boulder&rsquo;s data engineering team behind the campus data lake; doctoral training in econometrics and structural equation modeling.</td></tr>
@@ -823,10 +862,10 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
   <p class="eyebrow"><b>8</b> About</p>
   <h2 id="h-about">About Steve</h2>
   <p class="lead">I&rsquo;ve spent my career where programs, prices and people meet: more than fifteen years at four universities building the models leaders used to decide what to grow and fund, and eight years running a portfolio business of my own.</p>
-  <p class="after" style="margin:0 0 32px">My doctoral research at Steinhardt asked how digital learning environments shape the way students learn to weigh evidence and make judgments. In the AI era, that is a program design question, and design decides.</p>
+  <p class="after" style="margin:0 0 32px">My doctoral research at Steinhardt asked how digital learning environments shape the way students learn to weigh evidence and make judgments. In the AI era, it raises a practical question for every program: if students use AI to prepare a recommendation, how do we assess whether they can spot weak evidence and defend their own judgment?</p>
   <div class="about">
     <ol class="career" aria-label="Career, newest first">
-      <li><div class="org">Foundation Housing<small>2018 to present</small></div><div class="what"><em>Chief Executive Officer</em>P&amp;L for 47 properties in four university markets; 21 renovations from concept to lease-up with an in-house construction company; growth from $500K to $50M in assets; partnerships with Sherwin-Williams and a university.</div></li>
+      <li><div class="org">Foundation Housing<small>2018 to present; full time since 2023</small></div><div class="what"><em>Chief Executive Officer</em>P&amp;L for 47 properties in four university markets; 21 renovations from concept to lease-up with an in-house construction company; growth from $500K to $50M in assets; partnerships with Sherwin-Williams and a university.</div></li>
       <li><div class="org">Syracuse University<small>2019 to 2023</small></div><div class="what"><em>Assistant Vice President, Institutional Research</em>Enrollment projections behind tuition revenue presented to the Board of Trustees; retention prediction and interventions; national rankings strategy; COVID-19 response.</div></li>
       <li><div class="org">University of Colorado Boulder<small>2015 to 2019</small></div><div class="what"><em>Assistant Vice Chancellor, Office of Data Analytics</em>In the division of the Vice Chancellor for Business, Finance and Infrastructure: led the design of an enrollment-based funding model; retention prediction and interventions; SB18-206 modeling with government relations.</div></li>
       <li><div class="org">New York University<small>2012 to 2015</small></div><div class="what"><em>Founding Director, Decision Support Group</em>Reporting to the Vice President for Budget and Financial Planning.</div></li>
@@ -837,7 +876,8 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
       <p class="ac-name">Steve Vassallo</p>
       <h5>Education</h5>
       <ul>
-        <li>Doctoral study in higher education, NYU Steinhardt (advanced to candidacy; candidacy paper on how digital learning environments shape students&rsquo; critical thinking; published in <i>The Journal of Higher Education</i>)</li>
+        <li>Doctoral study in higher education, NYU Steinhardt (advanced to candidacy; candidacy paper on how digital learning environments shape students&rsquo; critical thinking)</li>
+        <li>Coauthored a study of entrepreneurship among U.S. and German students in <i>The Journal of Higher Education</i> (2016)</li>
         <li>M.P.A., Nonprofit Financial Management, NYU Wagner</li>
         <li>B.S., Finance and Accounting, Syracuse University</li>
       </ul>
@@ -856,23 +896,24 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
   <ol class="sources">
     <li id="s1"><a href="https://strayer.wd1.myworkdayjobs.com/SEI/job/Minneapolis-MN/Vice-President--Business--Technology-and-Professional-Studies_R31638">SEI position posting: Vice President, Business, Technology and Professional Studies</a>. <span>Role scope, reporting line and responsibilities (paraphrased).</span></li>
     <li id="s2"><a href="https://www.sec.gov/Archives/edgar/data/0001013934/000101393426000022/stra-20261105xexhibit991.htm">Strategic Education, Inc. Reports Third Quarter 2026 Results (Form 8-K, Exhibit 99.1)</a>. <span>USHE enrollment; healthcare, employer and FlexPath shares; segment revenue and operating income; Workforce Edge and Sophia.</span></li>
-    <li id="s3"><a href="https://www.sec.gov/Archives/edgar/data/0001013934/000101393426000025/stra-20260930.htm">Strategic Education, Inc. Form 10-Q, quarter ended September 30, 2026</a>. <span>Segment description and nine-month figures.</span></li>
-    <li id="s4"><a href="https://www.earningswhispers.com/transcript/STRA/Q32026">Q3 2026 earnings call transcript (Earnings Whispers)</a>. <span>Retention of 89.2%, the unaffiliated enrollment trend, healthcare enrollment from employer partners and Workforce Edge enrollments.</span></li>
-    <li id="s5"><a href="https://seekingalpha.com/pr/20416560">Strategic Education, Inc. Reports Fourth Quarter 2025 Results</a>. <span>Q4 2025 and Q4 2024 enrollment and shares; fiscal 2024 and 2025 USHE revenue and operating income.</span></li>
+    <li id="s3"><a href="https://www.sec.gov/Archives/edgar/data/0001013934/000101393426000025/stra-20260930.htm">Strategic Education, Inc. Form 10-Q, quarter ended September 30, 2026</a>. <span>Segment description, nine-month figures and trailing four-quarter USHE persistence (adjusted for graduates, reported one quarter in arrears).</span></li>
+    <li id="s4"><a href="https://www.earningswhispers.com/transcript/STRA/Q32026">Q3 2026 earnings call transcript (Earnings Whispers)</a>. <span>Management describing 89.2% as a record, the unaffiliated enrollment trend, healthcare enrollment from employer partners and Workforce Edge enrollments.</span></li>
+    <li id="s5"><a href="https://www.sec.gov/Archives/edgar/data/1013934/000101393426000002/stra-20260226xexhibit991.htm">Strategic Education, Inc. Reports Fourth Quarter 2025 Results (Form 8-K, Exhibit 99.1)</a>. <span>Q4 2025 and Q4 2024 enrollment and shares; fiscal 2024 and 2025 USHE revenue and operating income.</span></li>
     <li id="s6"><a href="https://s203.q4cdn.com/245423802/files/doc_downloads/2026/08/2026-SEI-Company-Profile.pdf">2026 SEI Company Profile</a>. <span>Enrollment by institution, program-area mix and mission.</span></li>
-    <li id="s7"><a href="https://www.sec.gov/Archives/edgar/data/1013934/000101393426000006/stra-20251231.htm">Strategic Education, Inc. Form 10-K, fiscal 2025</a>. <span>Business description of Capella, Strayer and JWMI (context).</span></li>
+    <li id="s7"><a href="https://www.sec.gov/Archives/edgar/data/1013934/000101393426000006/stra-20251231.htm">Strategic Education, Inc. Form 10-K, fiscal 2025</a>. <span>Capella&rsquo;s GuidedPath and FlexPath delivery models; JWMI as part of Strayer University.</span></li>
   </ol>
   <details class="mnote">
     <summary>Method notes</summary>
     <ul>
       <li><b>Enrollment mix (estimates):</b> SEI reports total USHE enrollment and the healthcare share as a rounded percentage. Healthcare and non-healthcare counts are total &times; share, so they carry rounding error of several hundred students.</li>
       <li><b>Revenue per student (estimate):</b> fiscal 2025 USHE revenue ($868.2M) divided by average enrollment of roughly 86,000 gives about $10,000 per student per year. Used only to set the model&rsquo;s default.</li>
+      <li><b>Non-healthcare change (estimate):</b> about 43,700 non-healthcare students in Q3 2025 (85,640 &times; 51%) and 39,000 in Q3 2026 (84,725 &times; 46%), a decline of roughly 11%. Directional only: SEI does not report this figure.</li>
+      <li><b>Persistence:</b> SEI reports trailing four-quarter USHE persistence, adjusted for graduates, one quarter in arrears. The 89.2% in the Q3 2026 Form 10-Q covers the four quarters through Q2 2026.</li>
       <li><b>Unaffiliated enrollment:</b> the decline of about 4% in Q3 2026 was put to management by an analyst on the earnings call; management said the rate of decline moderated and expects it to keep moderating.</li>
       <li><b>Model:</b> every input is an assumption. The model is illustrative; it is not SEI&rsquo;s model, data or plan.</li>
       <li><b>Portfolio map:</b> programs and values are illustrative. SEI does not publish program-level enrollment or margin.</li>
     </ul>
   </details>
-  <p class="indep-b">Independent analysis from public sources by Steve Vassallo. Not affiliated with or endorsed by Strategic Education, Inc., Capella University, Strayer University or the Jack Welch Management Institute.</p>
 </section>
 
 </main>
@@ -912,7 +953,7 @@ dialog.toc::backdrop{background:rgba(14,42,71,.6)}
 /* ======================= DATA: every figure on the page ======================= */
 const DATA = {
   asOf: "December 2026 (SEI results through Q3 2026)",
-  headline: { usheStudentsQ3_2026: 84725, nonHealthcareEstQ3_2026: 39000, employerAffiliatedShare: 0.347, retention: 0.892 },
+  headline: { usheStudentsQ3_2026: 84725, nonHealthcareEstQ3_2026: 39000, employerAffiliatedShare: 0.347, persistenceTrailing4Q_Q2_2026: 0.892 },
 
   // USHE enrollment and mix (SEI quarterly results)
   enrollment: [
@@ -926,7 +967,7 @@ const DATA = {
 
   // Dec 31, 2025 (2026 SEI Company Profile)
   institutions: {
-    capella: { students: 51753, flexPathShare: 0.37, guidedPathShare: 0.63, avgAge: 37 },
+    capella: { students: 51753, healthcare: 0.79, businessTech: 0.16, publicServiceEducation: 0.05, flexPathShare: 0.37, guidedPathShare: 0.63, avgAge: 37 },
     strayer: { students: 33553, businessTech: 0.82, publicServiceEducation: 0.14, healthcare: 0.04, campuses: 32, avgAge: 37 },
     ushe: { students: 85306 },
     usheMix: { healthcare: 0.49, businessTech: 0.43, publicServiceEducation: 0.08 },
@@ -950,23 +991,23 @@ const DATA = {
   // Illustrative portfolio map (all assumptions; not real programs)
   programs: [
     { id: "A", inst: "Capella", fmt: "GuidedPath", demand: 9,  margin: 38, students: 3200 },
-    { id: "B", inst: "Strayer", fmt: "GuidedPath", demand: 6,  margin: 31, students: 4100 },
+    { id: "B", inst: "Strayer", fmt: "Course-based", demand: 6,  margin: 31, students: 4100 },
     { id: "C", inst: "Capella", fmt: "FlexPath",   demand: 12, margin: 34, students: 2100 },
-    { id: "D", inst: "Strayer", fmt: "GuidedPath", demand: 7,  margin: 16, students: 1800 },
+    { id: "D", inst: "Strayer", fmt: "Course-based", demand: 7,  margin: 16, students: 1800 },
     { id: "E", inst: "Capella", fmt: "FlexPath",   demand: 4,  margin: 19, students: 900 },
-    { id: "F", inst: "JWMI",    fmt: "GuidedPath", demand: 3,  margin: 21, students: 1100 },
+    { id: "F", inst: "JWMI",    fmt: "Course-based", demand: 3,  margin: 21, students: 1100 },
     { id: "G", inst: "Capella", fmt: "GuidedPath", demand: -4, margin: 36, students: 2600 },
-    { id: "H", inst: "Strayer", fmt: "GuidedPath", demand: -6, margin: 29, students: 2900 },
-    { id: "I", inst: "JWMI",    fmt: "GuidedPath", demand: -2, margin: 33, students: 700 },
+    { id: "H", inst: "Strayer", fmt: "Course-based", demand: -6, margin: 29, students: 2900 },
+    { id: "I", inst: "JWMI",    fmt: "Course-based", demand: -2, margin: 33, students: 700 },
     { id: "J", inst: "Capella", fmt: "GuidedPath", demand: -9, margin: 12, students: 450 },
-    { id: "K", inst: "Strayer", fmt: "GuidedPath", demand: -7, margin: 9,  students: 600 },
+    { id: "K", inst: "Strayer", fmt: "Course-based", demand: -7, margin: 9,  students: 600 },
     { id: "L", inst: "Capella", fmt: "FlexPath",   demand: -5, margin: 17, students: 800 }
   ],
   mapSplit: { demand: 0, margin: 25 },
 
   // Illustrative model defaults (all assumptions)
   model: {
-    launch: { startsPerQuarter: 60, persistence: 0.89, revenuePerStudentYear: 10000, deliveryCostShare: 0.45, acquisitionCostPerStart: 2500, buildCost: 400000, quarters: 12 },
+    launch: { startsPerQuarter: 60, persistence: 0.89, quartersToComplete: 8, revenuePerStudentYear: 10000, deliveryCostShare: 0.45, acquisitionCostPerStart: 2500, buildCost: 400000, quarters: 20 },
     stress: { startsChange: -0.20, persistenceChange: -0.03 },
     sunset: { enrolled: 300, teachOutMonths: 18, shareMoving: 0.40, deliveryCostShare: 0.55 }
   }
@@ -1047,6 +1088,7 @@ $("tblMix").innerHTML=table(["Period","USHE total","Healthcare share","Healthcar
   const I=DATA.institutions;
   const panels=[
     {h:"Strayer University",sub:f0(I.strayer.students)+" students, December 2025",parts:[[I.strayer.businessTech,"Business and technology",C.accent],[I.strayer.publicServiceEducation,"Public service and education",C.slate],[I.strayer.healthcare,"Healthcare",C.warm]]},
+    {h:"Capella University",sub:f0(I.capella.students)+" students, December 2025",parts:[[I.capella.businessTech,"Business and technology",C.accent],[I.capella.publicServiceEducation,"Public service and education",C.slate],[I.capella.healthcare,"Healthcare",C.warm]]},
     {h:"U.S. Higher Education overall",sub:f0(I.ushe.students)+" students, December 2025",parts:[[I.usheMix.businessTech,"Business and technology",C.accent],[I.usheMix.publicServiceEducation,"Public service and education",C.slate],[I.usheMix.healthcare,"Healthcare",C.warm]]}
   ];
   $("areas").innerHTML=panels.map(p=>{
@@ -1059,16 +1101,19 @@ $("tblMix").innerHTML=table(["Period","USHE total","Healthcare share","Healthcar
 
 /* ---------- 2: illustrative portfolio map ---------- */
 const QUAD={
-  invest:{name:"Invest",desc:"High demand, high margin",ask:"What limits growth here: faculty, sections, enrollment capacity or the market itself? What would one more start per section be worth, and could a FlexPath version or an employer pathway reach students we are missing?"},
-  diff:{name:"Differentiate",desc:"High demand, low margin",ask:"Students want this program, so why is the margin thin: price, discounting, delivery cost or acquisition cost? What would make ours the clear choice, and could a shared core across institutions lower the cost to deliver it?"},
+  invest:{name:"Invest",desc:"High demand, high margin",ask:"What limits growth here: faculty, sections, enrollment capacity or the market itself? What would one more start per section be worth, and could a self-paced version or an employer pathway reach students we are missing?"},
+  diff:{name:"Differentiate",desc:"High demand, low margin",ask:"Students want this program, so why is the margin thin: price, discounting, delivery cost or acquisition cost? What would make ours the clear choice, and could a shared core across universities lower the cost to deliver it?"},
   fix:{name:"Fix or reprice",desc:"Low demand, high margin",ask:"Is demand falling for the field, or for our version of it? Would a new name, format or price bring starts back, and what does the scorecard say about outcomes before we invest in a refresh?"},
-  sun:{name:"Consolidate or sunset",desc:"Low demand, low margin",ask:"Who are the students in it now, which program could serve them better, and what does a teach-out cost them and us?"}
+  sun:{name:"Review for consolidation",desc:"Low demand, low margin",ask:"Is it a required course for other programs, a distinctive academic offering, or are student outcomes strong? Any of those can change the answer. If not: who are the students in it now, which program could serve them better, and what would a teach-out cost them and us?"}
 };
 const quadOf=p=>p.demand>=DATA.mapSplit.demand?(p.margin>=DATA.mapSplit.margin?"invest":"diff"):(p.margin>=DATA.mapSplit.margin?"fix":"sun");
 let fInst="all", fFmt="all", sortBy="demand", selId="A";
 const visible=p=>(fInst==="all"||p.inst===fInst)&&(fFmt==="all"||p.fmt===fFmt);
 const sgnPct=v=>(v<0?MINUS:v>0?"+":"")+Math.abs(v)+"%";
 function showAsk(){
+  if(!DATA.programs.some(visible)){
+    $("ask").innerHTML=`<p class="k">No match</p><h4>No programs match these filters.</h4><p class="meta">In this illustration, GuidedPath and FlexPath are Capella formats, and Strayer and JWMI programs are course-based.</p><button type="button" class="reset" id="askReset">Reset filters</button>`;
+    $("askReset").addEventListener("click",resetFilters); return;}
   const p=DATA.programs.find(x=>x.id===selId), q=QUAD[quadOf(p)];
   $("ask").innerHTML=`<p class="k">Illustrative program</p><h4>Program ${p.id}</h4>
     <p class="meta">${p.inst} &middot; ${p.fmt} &middot; <b style="color:var(--accent)">${q.name}</b> (${q.desc.toLowerCase()})</p>
@@ -1117,7 +1162,9 @@ function drawList(){
   const ask=$("ask"), wrap=$("chMap").parentNode; wrap.appendChild(ask);
   $("pmList").innerHTML=ps.map(p=>`<li class="${visible(p)?"":"dim"}"><button type="button" data-id="${p.id}" aria-pressed="${p.id===selId}">Program ${p.id}<small>${p.inst} &middot; ${p.fmt} &middot; ${sgnPct(p.demand)} demand, ${p.margin}% margin, ${f0(p.students)} students</small><span class="qd">${QUAD[quadOf(p)].name}</span></button></li>`).join("");
   const selLi=$("pmList").querySelector(`button[data-id="${selId}"]`);
-  if(window.matchMedia("(max-width:639px)").matches&&selLi) selLi.parentNode.appendChild(ask);
+  if(window.matchMedia("(max-width:639px)").matches){
+    if(selLi&&visible(DATA.programs.find(p=>p.id===selId))) selLi.parentNode.appendChild(ask);
+    else { const li=document.createElement("li"); li.className="empty"; $("pmList").appendChild(li); li.appendChild(ask); } }
   $("pmList").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.id; select(id); const n=$("pmList").querySelector(`button[data-id="${id}"]`); if(n) n.focus();}));
 }
 function bindToggle(id,set){const bs=[...$(id).querySelectorAll("button")];
@@ -1125,21 +1172,27 @@ function bindToggle(id,set){const bs=[...$(id).querySelectorAll("button")];
     const cur=DATA.programs.find(p=>p.id===selId); if(!visible(cur)){const first=DATA.programs.find(visible); if(first) selId=first.id;}
     drawMap(); drawList(); showAsk();}));}
 bindToggle("fInst",v=>fInst=v); bindToggle("fFmt",v=>fFmt=v); bindToggle("fSort",v=>sortBy=v);
+function resetFilters(){fInst="all"; fFmt="all";
+  ["fInst","fFmt"].forEach(id=>$(id).querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.v==="all"))));
+  if(!visible(DATA.programs.find(p=>p.id===selId))) selId="A";
+  drawMap(); drawList(); showAsk(); $("fReset").focus();}
+$("fReset").addEventListener("click",resetFilters);
 
 /* ---------- 3: launch and sunset model ---------- */
 const L=DATA.model.launch, ST=DATA.model.stress, SU=DATA.model.sunset;
-const li={s:$("lS"),p:$("lP"),r:$("lR"),d:$("lD"),a:$("lA"),b:$("lB")};
-li.s.value=L.startsPerQuarter; li.p.value=L.persistence*100; li.r.value=L.revenuePerStudentYear; li.d.value=L.deliveryCostShare*100; li.a.value=L.acquisitionCostPerStart; li.b.value=L.buildCost;
-const si={e:$("sE"),t:$("sT"),m:$("sM"),c:$("sC")};
+const li={s:$("lS"),p:$("lP"),g:$("lG"),r:$("lR"),d:$("lD"),a:$("lA"),b:$("lB")};
+li.s.value=L.startsPerQuarter; li.p.value=L.persistence*100; li.g.value=L.quartersToComplete; li.r.value=L.revenuePerStudentYear; li.d.value=L.deliveryCostShare*100; li.a.value=L.acquisitionCostPerStart; li.b.value=L.buildCost;
+const si={e:$("sE"),t:$("sT"),m:$("sM"),c:$("sC")}, sR=$("sR"); sR.value=L.revenuePerStudentYear;
 si.e.value=SU.enrolled; si.t.value=SU.teachOutMonths; si.m.value=SU.shareMoving*100; si.c.value=SU.deliveryCostShare*100;
 let stressOn=false;
-function runLaunch(a){let act=0,cum=-a.b; const rows=[];
-  for(let q=1;q<=20;q++){act=act*a.p+a.s; const rev=act*a.r/4, con=rev*(1-a.d)-a.s*a.a; cum+=con; rows.push({q,act,rev,con,cum});}
+function runLaunch(a){let cum=-a.b; const rows=[];
+  for(let q=1;q<=20;q++){let act=0; for(let age=1;age<=Math.min(q,a.g);age++) act+=a.s*Math.pow(a.p,age-1);
+    const rev=act*a.r/4, con=rev*(1-a.d)-a.s*a.a; cum+=con; rows.push({q,act,rev,con,cum});}
   const pb=rows.find(r=>r.cum>=0); return {rows,payback:pb?pb.q:null};}
-const qName=q=>q?"quarter "+q:"more than five years";
+const qName=q=>q?"quarter "+q:"no payback within 20 quarters";
 function chartLaunch(base,stress){
   const el=$("chLaunch"), W=Math.max(260,Math.round(el.clientWidth)), narrow=W<480, H=narrow?230:260;
-  const m={t:20,r:stress?(narrow?96:110):(narrow?62:72),b:30,l:narrow?50:58}, pw=W-m.l-m.r, ph=H-m.t-m.b, N=12;
+  const m={t:20,r:stress?(narrow?96:110):(narrow?62:72),b:30,l:narrow?50:58}, pw=W-m.l-m.r, ph=H-m.t-m.b, N=20;
   const series=[{rows:base.rows.slice(0,N),c:C.accent,name:"Base",pb:base.payback}];
   if(stress) series.push({rows:stress.rows.slice(0,N),c:C.warm,ink:C.warmInk,name:"Stress",pb:stress.payback,dash:"7 5"});
   const all=series.flatMap(s=>s.rows.map(r=>r.cum)).concat([0]);
@@ -1150,7 +1203,7 @@ function chartLaunch(base,stress){
   let s=svgOpen(W,H);
   for(let v=lo;v<=hi+st/2;v+=st){s+=`<line class="grid" x1="${m.l}" x2="${m.l+pw}" y1="${Y(v)}" y2="${Y(v)}"/>`;s+=txt(m.l-8,Y(v)+4,Math.abs(v)<1?"$0":money(v),"","end");}
   s+=`<line x1="${m.l}" x2="${m.l+pw}" y1="${Y(0)}" y2="${Y(0)}" stroke="${C.ink}" stroke-width="1.25"/>`;
-  for(let i=0;i<N;i++) if(!narrow||i%2===1) s+=txt(X(i),H-9,"Q"+(i+1),"","middle");
+  for(let i=0;i<N;i++) if(narrow?(i%4===3):(i%2===1)) s+=txt(X(i),H-9,"Q"+(i+1),"","middle");
   const ends=[];
   series.forEach(sr=>{
     const d=sr.rows.map((r,i)=>`${i?"L":"M"}${X(i).toFixed(1)},${Y(r.cum).toFixed(1)}`).join("");
@@ -1167,9 +1220,10 @@ let liveT=null,lastLive="";
 function announce(t){clearTimeout(liveT); liveT=setTimeout(()=>{if(t!==lastLive){lastLive=t;$("live").textContent=t;}},600);}
 function setOut(inp,out,shown,spoken){$(out).textContent=shown; inp.setAttribute("aria-valuetext",spoken);}
 function updateLaunch(){
-  const a={s:+li.s.value,p:+li.p.value/100,r:+li.r.value,d:+li.d.value/100,a:+li.a.value,b:+li.b.value};
+  const a={s:+li.s.value,p:+li.p.value/100,g:+li.g.value,r:+li.r.value,d:+li.d.value/100,a:+li.a.value,b:+li.b.value};
   setOut(li.s,"oS",f0(a.s),f0(a.s)+" new starts per quarter");
   setOut(li.p,"oP",(+li.p.value).toFixed(1)+"%",(+li.p.value).toFixed(1)+" percent");
+  setOut(li.g,"oG",li.g.value+" quarters",li.g.value+" quarters to complete");
   setOut(li.r,"oR","$"+f0(a.r),f0(a.r)+" dollars a year");
   setOut(li.d,"oD",li.d.value+"%",li.d.value+" percent of revenue");
   setOut(li.a,"oA","$"+f0(a.a),f0(a.a)+" dollars per start");
@@ -1178,37 +1232,46 @@ function updateLaunch(){
   const stress=stressOn?runLaunch(Object.assign({},a,{s:a.s*(1+ST.startsChange),p:Math.max(0,a.p+ST.persistenceChange)})):null;
   chartLaunch(base,stress);
   const five=base.rows[19].cum;
-  let call=`Under these assumptions, the program pays back in <b>${qName(base.payback)}</b> and contributes <b>${money(five)}</b> over five years, after the build cost.`;
+  let call=base.payback?`Under these assumptions, the program pays back in <b>${qName(base.payback)}</b> and contributes <b>${money(five)}</b> over five years, after the build cost.`
+    :`Under these assumptions, the program does not pay back within 20 quarters. Five-year contribution after the build cost is <b>${money(five)}</b>.`;
   if(stress){
-    const moved=stress.payback===base.payback?"stays at":"moves to";
-    call=`Under the stress test, payback ${moved} <b class="w">${qName(stress.payback)}</b> (from ${qName(base.payback)}), and five-year contribution falls to <b class="w">${money(stress.rows[19].cum)}</b>.`;}
+    const sf=stress.rows[19].cum, dlt=sf-five;
+    let pb;
+    if(!base.payback&&!stress.payback) pb=`neither case pays back within 20 quarters`;
+    else if(stress.payback===base.payback) pb=`payback stays at <b class="w">${qName(stress.payback)}</b>`;
+    else if(!stress.payback) pb=`the program <b class="w">no longer pays back within 20 quarters</b> (base case: ${qName(base.payback)})`;
+    else pb=`payback moves to <b class="w">${qName(stress.payback)}</b> (base case: ${qName(base.payback)})`;
+    const dir=Math.abs(dlt)<500?"is about unchanged at":(dlt<0?`falls by ${money(-dlt)} to`:`rises by ${money(dlt)} to`);
+    call=`Under the stress test, ${pb}, and five-year contribution ${dir} <b class="w">${money(sf)}</b>.`;}
   $("lCall").innerHTML=call;
   const pick=stress||base, w=stress?' class="w"':"";
-  $("lStats").innerHTML=`<div><b${w}>${pick.payback?"Q"+pick.payback:"After Q20"}</b>Payback quarter${stress?" (stress)":""}</div>`+
-    `<div><b${w}>${money(pick.rows[11].cum)}</b>Cumulative contribution, Q12</div>`+
-    `<div><b${w}>${money(pick.rows[19].cum)}</b>Five-year contribution</div>`;
-  $("lQ").innerHTML=pick.rows.slice(0,12).map(r=>`<div>Q${r.q}<b>${f0(r.act)}</b></div>`).join("");
+  $("lStats").innerHTML=`<div><b${w}>${pick.payback?"Q"+pick.payback:"None"}</b>Payback within 20 quarters${stress?" (stress)":""}</div>`+
+    `<div><b${w}>${money(pick.rows[19].cum)}</b>Five-year contribution</div>`+
+    `<div><b${w}>${f0(pick.rows[19].act)}</b>Active students, Q20</div>`;
+  $("lQ").innerHTML=pick.rows.filter(r=>r.q%2===0).map(r=>`<div>Q${r.q}<b>${f0(r.act)}</b></div>`).join("");
   announce($("lCall").textContent);
 }
 Object.values(li).forEach(i=>i.addEventListener("input",updateLaunch));
 $("stress").addEventListener("click",()=>{stressOn=!stressOn; $("stress").setAttribute("aria-pressed",String(stressOn)); updateLaunch();});
 
 function updateSunset(){
-  const E=+si.e.value, T=+si.t.value, mv=+si.m.value/100, d=+si.c.value/100, R=+li.r.value;
+  const E=+si.e.value, T=+si.t.value, mv=+si.m.value/100, d=+si.c.value/100, R=+sR.value;
+  setOut(sR,"oSR","$"+f0(R),f0(R)+" dollars a year");
   setOut(si.e,"oE",f0(E),f0(E)+" students");
   setOut(si.t,"oT",T+" months",T+" months");
   setOut(si.m,"oM",si.m.value+"%",si.m.value+" percent");
   setOut(si.c,"oC",si.c.value+"%",si.c.value+" percent of revenue");
   const movers=Math.round(E*mv), stay=E-movers, yrs=(T/2)/12;
   const retained=movers*R*yrs, stayRev=stay*R*yrs, cost=stayRev*d;
-  $("sStats").innerHTML=`<div><b>${f0(E)} of ${f0(E)}</b>students served through completion: ${f0(stay)} finish in the program, ${f0(movers)} move to a related program</div>`+
+  $("sStats").innerHTML=`<div><b>${f0(E)} of ${f0(E)}</b>students have an identified path to completion: ${f0(stay)} finish in the program during the teach-out, ${f0(movers)} move to a related program</div>`+
     `<div><b>${money(retained)}</b>revenue retained through the related program</div>`+
     `<div><b class="w">${money(cost)}</b>teach-out delivery cost, against ${money(stayRev)} in revenue from students finishing in the program</div>`+
     `<div><b>${T} months</b>until the program&rsquo;s fixed costs come off</div>`;
-  if(!$("panS").hidden) announce(`All ${f0(E)} students have a path to finish. Revenue retained through the related program: ${money(retained,true)}. Teach-out delivery cost: ${money(cost,true)}. Fixed costs come off after ${T} months.`);
+  if(!$("panS").hidden) announce(`${f0(E)} of ${f0(E)} students have an identified path to completion. Revenue retained through the related program: ${money(retained,true)}. Teach-out delivery cost: ${money(cost,true)}. Fixed costs come off after ${T} months.`);
 }
 Object.values(si).forEach(i=>i.addEventListener("input",updateSunset));
-li.r.addEventListener("input",updateSunset);
+li.r.addEventListener("input",()=>{sR.value=li.r.value; updateSunset();});
+sR.addEventListener("input",()=>{li.r.value=sR.value; updateSunset(); updateLaunch();});
 
 /* tabs */
 const tabs=[$("tabL"),$("tabS")];
