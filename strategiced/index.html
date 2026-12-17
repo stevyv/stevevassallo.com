@@ -1,0 +1,1305 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Every program, a clear decision: Business, Technology and Professional Studies | Steve Vassallo</title>
+<meta name="description" content="An independent look at the business, technology and professional studies portfolio across Capella, Strayer and JWMI, and how Steve Vassallo would lead it.">
+<meta name="theme-color" content="#0E2A47">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Every program, a clear decision: Business, Technology and Professional Studies">
+<meta property="og:description" content="An independent look at the business, technology and professional studies portfolio across Capella, Strayer and JWMI, and how Steve Vassallo would lead it.">
+<meta property="og:url" content="https://sjvassallo.com/strategiced/">
+<meta property="og:image" content="https://sjvassallo.com/strategiced/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E2A47'/%3E%3Cpath d='M14 46h36' stroke='%232BB3B1' stroke-width='4'/%3E%3Ccircle cx='22' cy='30' r='6' fill='%23fff'/%3E%3Ccircle cx='38' cy='22' r='8' fill='%232BB3B1'/%3E%3Ccircle cx='44' cy='36' r='4' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=Inter+Tight:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  confident, practical, generous; quantitative but plain; a candidate reasoning in the open with SEI's own public numbers
+   IDEA   Every program, a clear decision: the portfolio, one scorecard, the economics, the gates, employers, students, then the person
+   COLOUR white ground, deep navy #0E2A47 bands, teal #0F7C80 for marks and links, warm #C47F2C for the second series
+   TYPE   Inter Tight (display) + Newsreader (reading) + IBM Plex Sans (interface, figures)
+   LAYOUT one reading column for the argument; full width for charts; rail on laptops, contents panel on phones */
+:root{
+  color-scheme:light;
+  --paper:#FFFFFF; --wash:#EEF5F6; --ink:#0F1D2B; --body:#24323F; --muted:#51606C; --rule:#D3DCE1; --faint:#E6EDF0;
+  --base:#0E2A47; --base-2:#0A2139; --accent:#0F7C80; --accent-light:#2BB3B1; --warm:#C47F2C; --warm-ink:#8A5612;
+  --mint:#D6E6EC; --mintmuted:#A3BCCB; --slate:#5E8794;
+  --serif:'Newsreader',Georgia,serif; --display:'Inter Tight','Helvetica Neue',Arial,sans-serif; --sans:'IBM Plex Sans',system-ui,sans-serif;
+  --gut:clamp(18px,4vw,56px); --ease:cubic-bezier(.22,.8,.24,1); --col:44rem;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 20px/1.62 var(--serif);font-optical-sizing:auto;text-rendering:optimizeLegibility}
+::selection{background:#BFE6E4;color:var(--ink)}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:3px}
+[tabindex="-1"]:focus{outline:none}
+.open :focus-visible,.commit :focus-visible,.toc :focus-visible,.foot :focus-visible,.top.dark :focus-visible{outline-color:var(--accent-light)}
+h1,h2,h3,h4,h5{margin:0;font-weight:600}
+p{margin:0 0 16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:16px;top:-80px;z-index:100;background:var(--paper);color:var(--ink);font:600 16px/1 var(--sans);padding:14px 18px;border-radius:10px;box-shadow:0 8px 24px rgba(14,42,71,.3);transition:top .2s}
+.skip:focus{top:12px}
+sup.fn{font:600 .62em/1 var(--sans);vertical-align:super;margin-left:2px}
+sup.fn a{text-decoration:none;color:inherit;padding:0 1px}
+sup.fn a:hover{text-decoration:underline}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* ---------- header and progress ---------- */
+.top{position:fixed;inset:0 0 auto 0;z-index:40;height:64px;display:flex;align-items:center;gap:20px;padding:0 var(--gut);background:rgba(255,255,255,.93);backdrop-filter:saturate(1.5) blur(14px);-webkit-backdrop-filter:saturate(1.5) blur(14px);border-bottom:1px solid var(--rule);transition:background .5s ease,border-color .5s ease}
+.top.dark{background:rgba(14,42,71,0);border-bottom-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+.top.dark.lift{background:rgba(14,42,71,.92);border-bottom-color:rgba(255,255,255,.12);backdrop-filter:saturate(1.2) blur(14px);-webkit-backdrop-filter:saturate(1.2) blur(14px)}
+.brand{font:600 18px/1 var(--display);letter-spacing:-.02em;color:var(--ink);text-decoration:none;white-space:nowrap;transition:color .5s}
+.top.dark .brand{color:#fff}
+.here{flex:1;overflow:hidden;height:24px;font:500 16px/24px var(--sans);color:var(--ink);text-align:center;position:relative}
+.here span{position:absolute;inset:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:opacity .45s ease,transform .55s var(--ease)}
+.here span.out{opacity:0;transform:translateY(-60%)}
+.here span.pre{opacity:0;transform:translateY(60%)}
+.top.dark .here{visibility:hidden}
+.acts{display:flex;align-items:center;gap:8px;margin-left:auto}
+.btn{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:500 16px/1 var(--sans);text-decoration:none;cursor:pointer;transition:border-color .25s,background .25s,color .25s}
+.btn:hover{border-color:var(--ink)}
+.lnk{display:inline-flex;align-items:center;height:44px;padding:0 12px;font:500 16px/1 var(--sans);color:var(--ink);text-decoration:none;border-radius:999px}
+.lnk:hover{text-decoration:underline;text-underline-offset:4px}
+.top.dark .lnk{color:rgba(255,255,255,.9)}
+.top.dark .lnk:hover{color:#fff}
+@media (max-width:1000px){.lnk{display:none}}
+.top.dark .btn{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.3);color:#fff}
+.top.dark .btn:hover{border-color:#fff}
+.ring{width:18px;height:18px;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:2.5}
+.ring .bg{stroke:currentColor;opacity:.25}
+.ring .fg{stroke:var(--accent);stroke-linecap:round}
+.top.dark .ring .fg{stroke:var(--accent-light)}
+.prog{position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--accent-light);transform-origin:left;transform:scaleX(0)}
+
+/* ---------- opening ---------- */
+.open{position:relative;background:radial-gradient(90% 80% at 88% 0%,#174A72 0%,rgba(23,74,114,0) 62%),var(--base);color:#fff;padding:120px var(--gut) 56px;min-height:min(100svh,980px);display:flex;flex-direction:column;border-bottom:4px solid var(--accent-light)}
+.open-in{max-width:1320px;width:100%;margin:0 auto;flex:1;display:flex;flex-direction:column;justify-content:center}
+.kick{font:500 18px/1.45 var(--sans);color:var(--accent-light);margin:0 0 clamp(18px,3vh,30px);letter-spacing:.01em}
+.open h1{font:600 clamp(3.2rem,8.4vw,8rem)/.95 var(--display);letter-spacing:-.045em;margin:0;max-width:12ch}
+.stand{font:400 clamp(21px,1.9vw,26px)/1.5 var(--serif);color:var(--mint);max-width:50ch;margin:clamp(22px,3.4vh,36px) 0 0}
+.figs{list-style:none;margin:clamp(36px,6vh,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid rgba(43,179,177,.45)}
+.figs li{padding:20px 24px 4px 0}
+.figs li+li{padding-left:24px;border-left:1px solid rgba(43,179,177,.25)}
+.figs b{display:block;font:500 clamp(2.3rem,4vw,3.6rem)/1 var(--display);letter-spacing:-.04em;font-variant-numeric:tabular-nums;color:#fff;white-space:nowrap}
+.figs span{display:block;font:400 16px/1.4 var(--sans);color:var(--mintmuted);margin-top:10px}
+.figs sup.fn{color:var(--accent-light);font-size:12px;vertical-align:super;margin-left:3px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:clamp(30px,5vh,48px) 0 0}
+.cta{display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 24px;border-radius:999px;border:1px solid rgba(43,179,177,.6);color:#fff;text-decoration:none;font:500 17px/1 var(--sans);transition:background .25s,border-color .25s,color .25s}
+.cta:hover{border-color:#fff}
+.cta.primary{background:var(--accent-light);border-color:var(--accent-light);color:var(--base)}
+.cta.primary:hover{background:#fff;border-color:#fff}
+.indep{font:400 15.5px/1.55 var(--sans);color:var(--mintmuted);margin:26px 0 0;max-width:74ch}
+
+/* ---------- shell and rail ---------- */
+.shell{max-width:1360px;margin:0 auto;padding:0 var(--gut)}
+.rail{display:none}
+@media (min-width:1180px){
+  .shell{display:grid;grid-template-columns:200px minmax(0,1fr);gap:72px}
+  .rail{display:block}
+  .here{visibility:hidden}
+}
+.rail nav{position:sticky;top:100px;padding:8px 0 40px;font:400 15.5px/1.35 var(--sans);max-height:calc(100vh - 110px);overflow:auto;scrollbar-width:none}
+.rail ol{list-style:none;margin:0;padding:0}
+.rail a{display:flex;align-items:baseline;padding:8px 0 8px 14px;border-left:2px solid var(--faint);color:var(--muted);text-decoration:none;transition:color .35s,border-color .35s}
+.rail a b{flex:none;width:22px;font-weight:600;color:var(--warm-ink)}
+.rail a:hover{color:var(--ink)}
+.rail a.on{color:var(--ink);border-left-color:var(--accent);font-weight:500}
+
+/* ---------- sections ---------- */
+main{padding-bottom:40px}
+.sec{padding:clamp(72px,8vw,112px) 0 0}
+.col{max-width:var(--col)}
+.eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 18px;font:600 16px/1 var(--sans);color:var(--accent)}
+.eyebrow b{display:inline-grid;place-items:center;min-width:32px;height:32px;padding:0 11px;border-radius:999px;background:var(--base);color:#fff;font-weight:600}
+.eyebrow::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--accent-light),rgba(43,179,177,0))}
+h2{font:600 clamp(2.3rem,4.2vw,3.5rem)/1.05 var(--display);letter-spacing:-.035em;max-width:22ch;margin:0 0 24px}
+h3{font:600 clamp(1.45rem,2.1vw,1.85rem)/1.18 var(--display);letter-spacing:-.025em;margin:clamp(48px,6vw,72px) 0 12px;max-width:34ch}
+h4{font:600 1.25rem/1.25 var(--display);letter-spacing:-.018em}
+.lead{font:400 clamp(1.35rem,1.95vw,1.65rem)/1.45 var(--serif);color:var(--ink);margin:0 0 22px;max-width:var(--col)}
+.col p{color:var(--body)}
+.take{font:500 clamp(1.1rem,1.5vw,1.25rem)/1.45 var(--serif);color:var(--ink);margin:0 0 6px;max-width:var(--col);padding-left:16px;border-left:3px solid var(--warm)}
+.note{font:400 16px/1.55 var(--sans);color:var(--muted)}
+.src{font:400 15px/1.5 var(--sans);color:var(--muted);margin:12px 0 0;max-width:56rem}
+.after{font:400 19px/1.6 var(--serif);color:var(--body);max-width:var(--col);margin:28px 0 0}
+
+/* ---------- charts ---------- */
+.chart{margin-top:18px;position:relative}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart text{font-family:var(--sans);font-size:13px;fill:var(--muted)}
+.chart text.v{font-weight:600;fill:var(--ink);font-variant-numeric:tabular-nums}
+.chart text.vw{font-weight:600;fill:#fff;font-variant-numeric:tabular-nums}
+.chart text.lab{font-weight:600;font-size:13.5px}
+.chart text.ann{font-weight:600;fill:var(--warm-ink);font-size:13.5px}
+.chart .grid{stroke:var(--faint);stroke-width:1}
+.chart .base{stroke:var(--ink);stroke-width:1}
+.chart text{paint-order:stroke;stroke:var(--paper);stroke-width:3px;stroke-linejoin:round}
+.chart text.vw,.chart text.vin{stroke:none}
+.panel-bg .chart text{stroke:var(--wash)}
+details.data{margin-top:14px;font:400 15.5px/1.5 var(--sans)}
+details.data summary{cursor:pointer;color:var(--accent);font-weight:500;display:inline-flex;align-items:center;gap:8px;min-height:40px}
+.tblwrap{overflow-x:auto}
+table.dt{width:100%;border-collapse:collapse;font:400 15px/1.4 var(--sans);margin-top:8px}
+table.dt th,table.dt td{padding:9px 14px 9px 0;border-bottom:1px solid var(--faint);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+table.dt th:first-child,table.dt td:first-child{text-align:left}
+table.dt th{color:var(--muted);font-weight:600;border-bottom:1px solid var(--ink)}
+.method{margin-top:24px;padding:18px 22px;background:var(--wash);border-radius:16px;font:400 16px/1.55 var(--sans);color:var(--body);max-width:var(--col)}
+.method b{color:var(--ink)}
+
+/* program-area panels (chart B) */
+.mults{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;margin-top:22px}
+.mults>div{border-top:2px solid var(--ink);padding-top:12px}
+.mults h4{font:600 1.08rem/1.3 var(--display);letter-spacing:-.01em;margin:0}
+.mults h4 small{display:block;font:400 14.5px/1.4 var(--sans);color:var(--muted);letter-spacing:0;margin-top:2px}
+.hbar{display:flex;height:44px;margin-top:16px;border-radius:4px;overflow:hidden;gap:2px}
+.hbar span{display:flex;align-items:center;justify-content:flex-start;padding-left:10px;font:600 15px/1 var(--sans);color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden}
+.hkey{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 20px;font:400 15px/1.4 var(--sans);color:var(--body)}
+.hkey li{display:flex;align-items:center;gap:8px}
+.hkey i{flex:none;width:12px;height:12px;border-radius:3px}
+.hkey b{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+
+/* fact cards */
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.fact{border-top:3px solid var(--accent);padding:14px 4px 0}
+.fact:nth-child(2){border-top-color:var(--warm)}
+.fact:nth-child(3){border-top-color:var(--slate)}
+.fact b{display:block;font:500 clamp(1.8rem,2.6vw,2.3rem)/1 var(--display);letter-spacing:-.035em;font-variant-numeric:tabular-nums;color:var(--ink)}
+.fact p{font:400 16px/1.5 var(--sans);color:var(--body);margin:10px 0 0}
+
+/* ---------- scorecard ---------- */
+.illus{display:inline-flex;align-items:center;gap:10px;margin:6px 0 0;padding:9px 14px;border-radius:999px;background:#FBF3E6;border:1px solid #E8CFA6;font:600 15px/1.2 var(--sans);color:var(--warm-ink)}
+table.fields{width:100%;max-width:56rem;border-collapse:collapse;margin-top:22px;font:400 16.5px/1.5 var(--sans)}
+table.fields th,table.fields td{text-align:left;vertical-align:top;padding:12px 18px 12px 0;border-bottom:1px solid var(--rule)}
+table.fields thead th{font:600 14px/1.2 var(--sans);color:var(--muted);border-bottom:1px solid var(--ink);padding-top:0}
+table.fields tbody th{font:600 1.02rem/1.35 var(--display);letter-spacing:-.01em;color:var(--ink);width:34%}
+table.fields td{color:var(--body)}
+.filters{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin:26px 0 0}
+.fl{font:600 14px/1 var(--sans);color:var(--muted);margin-right:4px}
+.toggle{display:inline-flex;flex-wrap:wrap;border:1px solid var(--rule);border-radius:999px;padding:3px;background:var(--paper)}
+.toggle button{font:500 15px/1 var(--sans);padding:10px 14px;border-radius:999px;border:0;background:transparent;color:var(--muted);cursor:pointer;transition:background .3s,color .3s;min-height:40px}
+.toggle button[aria-pressed="true"]{background:var(--base);color:#fff}
+.mapwrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;margin-top:18px;align-items:start}
+.mapchart{position:relative}
+.mapchart svg{display:block;width:100%;height:auto;overflow:visible}
+.mapchart text{font-family:var(--sans);font-size:13px;fill:var(--muted)}
+.mapchart text.q{font:600 14px var(--sans);fill:var(--ink)}
+.mapchart text.ql{font:400 12.5px var(--sans);fill:var(--muted)}
+.mapchart text.bl{font:600 13px var(--sans);fill:#fff;pointer-events:none}
+.mapchart .bub{cursor:pointer;outline:none}
+.mapchart .bub circle{transition:opacity .3s,stroke-width .2s}
+.mapchart .bub:hover circle,.mapchart .bub:focus-visible circle{stroke:var(--ink);stroke-width:3}
+.mapchart .bub.sel circle{stroke:var(--ink);stroke-width:3.5}
+.mapchart .bub.dim{opacity:.14;pointer-events:none}
+.stamp{position:absolute;left:0;right:0;bottom:-2px;text-align:center;font:600 13px/1.3 var(--sans);color:var(--warm-ink);margin:0}
+.ask{background:var(--wash);border-radius:20px;padding:22px 24px;border-top:3px solid var(--accent)}
+.ask .k{font:600 14px/1.2 var(--sans);color:var(--warm-ink);margin:0 0 6px;letter-spacing:.01em}
+.ask h4{margin:0 0 4px;font-size:1.35rem}
+.ask .meta{font:400 15px/1.45 var(--sans);color:var(--muted);margin:0 0 14px}
+.ask h5{font:600 14px/1.25 var(--sans);color:var(--accent);margin:14px 0 6px}
+.ask p.q{font:400 18px/1.5 var(--serif);color:var(--ink);margin:0}
+.ask .vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0;border-top:1px solid var(--rule);padding-top:10px}
+.ask .vals div{font:400 13px/1.3 var(--sans);color:var(--muted)}
+.ask .vals b{display:block;font:600 17px/1.3 var(--sans);color:var(--ink);font-variant-numeric:tabular-nums}
+.pmlist{display:none}
+.sorter{display:none}
+@media (max-width:639px){
+  .mapchart{display:none}
+  .mapwrap{grid-template-columns:minmax(0,1fr);gap:14px}
+  .sorter{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px}
+  .pmlist{display:block;list-style:none;margin:6px 0 0;padding:0;border-top:1px solid var(--ink)}
+  .pmlist li.dim{display:none}
+  .pmlist .ask{margin:6px 0 14px}
+  .pmlist button{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;text-align:left;border:0;border-bottom:1px solid var(--rule);background:transparent;padding:12px 2px;font:600 16px/1.3 var(--sans);color:var(--ink);cursor:pointer}
+  .pmlist button small{grid-column:1;font:400 14px/1.35 var(--sans);color:var(--muted)}
+  .pmlist button .qd{grid-column:2;grid-row:1/span 2;font:600 13px/1.2 var(--sans);color:var(--accent);text-align:right;max-width:9em}
+  .pmlist button[aria-pressed="true"]{background:var(--wash)}
+}
+
+/* ---------- model ---------- */
+.tabs{display:flex;width:fit-content;max-width:100%;border:1px solid var(--rule);border-radius:999px;padding:3px;background:var(--paper);margin-top:24px}
+.tabs [role=tab]{font:500 16px/1 var(--sans);padding:12px 18px;border-radius:999px;border:0;background:transparent;color:var(--muted);cursor:pointer;min-height:44px}
+.tabs [role=tab][aria-selected="true"]{background:var(--base);color:#fff}
+.lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:40px;margin-top:20px;align-items:start}
+.ctl{padding:14px 0;border-bottom:1px solid var(--rule)}
+.ctl:first-of-type{border-top:2px solid var(--ink)}
+.ctl label{display:flex;justify-content:space-between;gap:12px;font:500 17px/1.35 var(--sans)}
+.ctl output{font:600 17px/1.35 var(--sans);font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--accent)}
+.ctl .why{font:400 14.5px/1.45 var(--sans);color:var(--muted);margin:4px 0 0}
+.ctl .why i{font-style:normal;font-weight:600;color:var(--warm-ink)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:40px;margin:2px 0 0;background:transparent;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:var(--rule);border-radius:2px}
+input[type=range]::-moz-range-track{height:4px;background:var(--rule);border-radius:2px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--accent);border:3px solid var(--paper);box-shadow:0 0 0 1px var(--accent);margin-top:-11px}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--accent);border:3px solid var(--paper);box-shadow:0 0 0 1px var(--accent)}
+input[type=range]:focus-visible{outline-offset:2px}
+.switch{display:flex;align-items:center;gap:14px;width:100%;margin-top:18px;padding:14px 16px;border:1px solid var(--rule);border-radius:14px;background:var(--paper);cursor:pointer;text-align:left;font:500 16.5px/1.35 var(--sans);color:var(--ink)}
+.switch .tr{flex:none;width:44px;height:26px;border-radius:999px;background:var(--rule);position:relative;transition:background .25s}
+.switch .tr::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .25s var(--ease)}
+.switch[aria-pressed="true"]{border-color:var(--warm)}
+.switch[aria-pressed="true"] .tr{background:var(--warm)}
+.switch[aria-pressed="true"] .tr::after{transform:translateX(18px)}
+.switch small{display:block;font:400 14px/1.4 var(--sans);color:var(--muted);margin-top:2px}
+.out-box{position:sticky;top:92px;background:var(--wash);border-radius:20px;padding:22px 24px 20px}
+.callout{font:600 clamp(1.2rem,1.7vw,1.45rem)/1.3 var(--display);letter-spacing:-.02em;color:var(--ink);margin:0 0 4px}
+.callout b{color:var(--accent);font-weight:600;font-variant-numeric:tabular-nums}
+.callout b.w{color:var(--warm-ink)}
+.callsub{font:400 15px/1.45 var(--sans);color:var(--muted);margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.stats div{border-top:2px solid var(--ink);padding-top:8px;font:400 13.5px/1.35 var(--sans);color:var(--muted)}
+.stats b{display:block;font:600 clamp(1.25rem,1.8vw,1.55rem)/1.15 var(--display);letter-spacing:-.02em;color:var(--ink);font-variant-numeric:tabular-nums;margin-bottom:4px}
+.stats b.w{color:var(--warm-ink)}
+.stats.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.stats.two div:first-child{grid-column:1/-1;border-top-color:var(--accent)}
+.stats.two div:first-child b{color:var(--accent);font-size:clamp(1.6rem,2.4vw,2rem)}
+.qrow{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:2px;margin-top:14px;border-top:1px solid var(--rule);padding-top:10px}
+.qrow div{font:400 12px/1.3 var(--sans);color:var(--muted);text-align:center}
+.qrow b{display:block;font:600 14px/1.3 var(--sans);color:var(--ink);font-variant-numeric:tabular-nums}
+.qcap{font:600 14.5px/1.3 var(--sans);color:var(--ink);margin:16px 0 0}
+.first{font:500 1.15rem/1.45 var(--serif);color:var(--ink);margin:0 0 14px;padding-left:14px;border-left:3px solid var(--accent)}
+details.how{margin-top:28px;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);max-width:var(--col)}
+details.how summary,details.mnote summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 2px;font:600 1.1rem/1.3 var(--display);letter-spacing:-.012em;min-height:44px}
+details.how summary::-webkit-details-marker,details.mnote summary::-webkit-details-marker{display:none}
+details.how summary::after,details.mnote summary::after{content:"+";font:300 26px/1 var(--sans);color:var(--muted);transition:transform .35s var(--ease)}
+details.how[open] summary::after,details.mnote[open] summary::after{transform:rotate(45deg)}
+details.how ul,details.mnote ul{margin:0 0 20px;padding-left:20px;font:400 16.5px/1.6 var(--sans);color:var(--body)}
+details.how li+li,details.mnote li+li{margin-top:8px}
+
+/* ---------- concept to launch gates ---------- */
+.gates{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-flow:row dense;gap:8px;counter-reset:g}
+.gates>li{display:contents}
+.gate{counter-increment:g;position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:4px;width:100%;text-align:left;padding:16px 14px 14px;border:1px solid var(--rule);border-radius:14px;background:var(--wash);color:var(--ink);cursor:pointer;font:600 16.5px/1.25 var(--sans);transition:border-color .25s,background .25s,color .25s;min-height:104px}
+.gate::before{content:counter(g);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--base);color:#fff;font:600 14px/1 var(--sans);margin-bottom:8px}
+.gate small{font:400 14px/1.35 var(--sans);color:var(--muted)}
+.gate:hover{border-color:var(--accent)}
+.gate[aria-expanded="true"]{background:var(--base);border-color:var(--base);color:#fff}
+.gate[aria-expanded="true"]::before{background:var(--accent-light);color:var(--base)}
+.gate[aria-expanded="true"] small{color:var(--mintmuted)}
+.gate .ind{display:none}
+.gates>li:not(:last-child) .gate::after{content:"";position:absolute;right:-9px;top:30px;width:10px;height:2px;background:var(--warm)}
+.gp{grid-column:1/-1;background:var(--paper);border:1px solid var(--rule);border-top:3px solid var(--accent);border-radius:16px;padding:20px 24px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 28px}
+.gp[hidden]{display:none}
+.gp h5{font:600 14px/1.25 var(--sans);color:var(--warm-ink);margin:0 0 6px;letter-spacing:.01em}
+.gp p{margin:0;font:400 17px/1.5 var(--serif);color:var(--ink)}
+.lessons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px}
+.lesson{border:1px solid var(--rule);border-left:4px solid var(--warm);border-radius:6px 18px 18px 6px;padding:20px 22px;background:var(--paper)}
+.lesson .k{font:600 14px/1.2 var(--sans);color:var(--warm-ink);margin:0 0 8px;letter-spacing:.02em}
+.lesson h4{margin:0 0 8px;font-size:1.2rem}
+.lesson p{font:400 17px/1.55 var(--serif);color:var(--body);margin:0}
+
+/* ---------- cards (employers, students) ---------- */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.cards.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{border:1px solid var(--rule);border-top:4px solid var(--accent);border-radius:6px 6px 18px 18px;padding:20px 20px 18px;background:var(--paper);display:flex;flex-direction:column}
+.card:nth-child(even){border-top-color:var(--warm)}
+.card .k{font:600 14px/1.2 var(--sans);color:var(--warm-ink);margin:0 0 8px;letter-spacing:.01em}
+.card h4{margin:0 0 10px;font-size:1.18rem}
+.card p{font:400 17px/1.5 var(--serif);color:var(--body);margin:0}
+.closer{margin-top:28px;font:500 clamp(1.2rem,1.7vw,1.4rem)/1.45 var(--serif);color:var(--ink);padding:4px 0 4px 22px;border-left:3px solid var(--accent);max-width:var(--col)}
+.voice{margin-top:24px;max-width:var(--col);background:var(--wash);border-radius:18px;padding:22px 26px}
+.voice .k{font:600 14px/1.2 var(--sans);color:var(--warm-ink);margin:0 0 8px}
+.voice p{font:400 19px/1.6 var(--serif);color:var(--ink);margin:0}
+
+/* ---------- approach ---------- */
+.commit{margin-top:8px;background:var(--base);color:#fff;border-radius:24px;padding:clamp(28px,4.4vw,56px);position:relative;overflow:hidden}
+.commit::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 90% at 100% 0%,#174A72 0%,rgba(23,74,114,0) 70%);pointer-events:none}
+.commit>*{position:relative}
+.commit .k{font:600 15px/1.2 var(--sans);color:var(--accent-light);margin:0 0 12px}
+.commit h3{color:#fff;margin:0 0 24px}
+.c4{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1px solid rgba(43,179,177,.45)}
+.c4 li{padding:22px 28px 22px 0;border-bottom:1px solid rgba(43,179,177,.22)}
+.c4 li:nth-child(even){padding-left:28px;padding-right:0;border-left:1px solid rgba(43,179,177,.22)}
+.c4 b{display:block;font:600 clamp(1.2rem,1.7vw,1.45rem)/1.2 var(--display);letter-spacing:-.02em;margin-bottom:8px}
+.c4 b i{font-style:normal;color:var(--accent-light);margin-right:10px}
+.c4 b em{display:block;font:600 13px/1.2 var(--sans);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--mintmuted);margin-bottom:6px}
+.c4 p{font:400 18px/1.55 var(--serif);color:var(--mint);margin:0}
+table.match{width:100%;border-collapse:collapse;margin-top:22px;font:400 16.5px/1.5 var(--sans)}
+table.match thead th{text-align:left;font:600 14px/1.2 var(--sans);color:var(--muted);padding:0 24px 12px 0;border-bottom:1px solid var(--ink)}
+table.match th[scope=row]{text-align:left;vertical-align:top;font:600 1.05rem/1.35 var(--display);letter-spacing:-.01em;color:var(--ink);padding:14px 24px 14px 0;border-bottom:1px solid var(--rule);width:32%}
+table.match td{vertical-align:top;padding:14px 0;border-bottom:1px solid var(--rule);color:var(--body);font:400 17.5px/1.55 var(--serif)}
+
+/* ---------- about ---------- */
+.about{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:56px;align-items:start;margin-top:12px}
+.career{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.career li{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:6px 24px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.career .org{font:600 1.05rem/1.3 var(--display);letter-spacing:-.01em}
+.career .org small{display:block;font:400 14.5px/1.4 var(--sans);color:var(--muted);letter-spacing:0;margin-top:4px}
+.career .what{font:400 17.5px/1.55 var(--serif);color:var(--body)}
+.career .what em{display:block;font:500 15.5px/1.4 var(--sans);font-style:normal;color:var(--accent);margin-bottom:4px}
+.aboutcard{background:var(--wash);border-radius:20px;padding:26px 28px}
+.ac-name{font:600 1.6rem/1.1 var(--display);letter-spacing:-.03em;margin:0 0 14px}
+.aboutcard h5{font:600 14px/1.2 var(--sans);color:var(--warm-ink);margin:18px 0 8px;letter-spacing:.01em}
+.aboutcard ul{list-style:none;margin:0;padding:0;font:400 15.5px/1.5 var(--sans);color:var(--body)}
+.aboutcard li{padding:8px 0;border-top:1px solid var(--rule)}
+.ac-contact{font:400 16.5px/1.75 var(--sans);margin:0}
+.ac-home{font:500 16px/1.5 var(--sans);color:var(--accent);margin:12px 0 0}
+
+/* ---------- sources ---------- */
+.sources{font:400 16px/1.55 var(--sans);margin:8px 0 0;padding-left:24px;color:var(--body);max-width:56rem}
+.sources li{margin-bottom:12px;scroll-margin-top:96px}
+.sources li:target{background:#E3F2F1;border-radius:6px;outline:4px solid #E3F2F1}
+.sources span{color:var(--muted)}
+details.mnote{margin-top:28px;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);max-width:56rem}
+.indep-b{margin-top:28px;font:500 16px/1.55 var(--sans);color:var(--ink);padding:14px 18px;border-left:3px solid var(--accent);background:var(--wash);border-radius:4px 14px 14px 4px;max-width:56rem}
+
+.foot{background:var(--base);color:var(--mint);margin-top:96px;padding:56px var(--gut) 64px;font:400 16.5px/1.6 var(--sans);border-top:4px solid var(--accent-light)}
+.foot-in{max-width:1360px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 56px}
+.foot b{color:#fff;font-weight:600}
+.foot a{color:var(--accent-light)}
+.foot p{margin:0 0 10px}
+a[href^="mailto:"]{overflow-wrap:anywhere}
+
+/* ---------- contents panel ---------- */
+dialog.toc{border:0;padding:0;margin:0;width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;background:var(--base);color:#fff;overflow:auto}
+dialog.toc[open]{display:flex;flex-direction:column;animation:tocin .5s var(--ease)}
+dialog.toc.closing{animation:tocout .26s ease forwards}
+dialog.toc::backdrop{background:rgba(14,42,71,.6)}
+@keyframes tocin{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
+@keyframes tocout{to{opacity:0;transform:translateY(-10px)}}
+.toc-top{height:64px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 var(--gut);border-bottom:1px solid rgba(43,179,177,.28)}
+.toc-top .brand{color:#fff}
+.toc-top .btn{background:transparent;border-color:rgba(255,255,255,.3);color:#fff}
+.toc-in{flex:1;max-width:1100px;width:100%;margin:0 auto;padding:clamp(28px,5vh,64px) var(--gut) 56px;align-content:center;display:grid}
+.toc-in ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 36px}
+.toc-in a{display:block;color:#fff;text-decoration:none;border-top:1px solid rgba(43,179,177,.32);padding-top:14px}
+.toc-in a b{display:block;font:600 clamp(1.3rem,1.9vw,1.7rem)/1.15 var(--display);letter-spacing:-.025em;transition:color .25s}
+.toc-in a b i{font-style:normal;color:var(--accent-light);margin-right:10px}
+.toc-in a span{display:block;font:400 15px/1.45 var(--sans);color:var(--mintmuted);margin-top:6px}
+.toc-in a:hover b{color:var(--accent-light)}
+.toc-in a.now b::after{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--accent-light);margin-left:12px;vertical-align:.25em}
+
+/* ---------- narrower screens ---------- */
+@media (max-width:1100px){
+  .cards.four{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .figs li:nth-child(3){padding-left:0;border-left:0}
+  .figs li:nth-child(n+3){border-top:1px solid rgba(43,179,177,.25)}
+  .toc-in ol{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gates{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .gates>li:nth-child(3) .gate::after{display:none}
+  .gp{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mapwrap{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:860px){
+  body{font-size:19px}
+  html{scroll-padding-top:70px}
+  .top{height:58px;gap:12px}
+  .brand{font-size:17px}
+  .btn{height:42px;padding:0 15px;font-size:15.5px}
+  .top:not(.dark) .brand{display:none}
+  .here{text-align:left;font-size:16.5px}
+  .open{padding-top:96px;min-height:auto}
+  .mults{grid-template-columns:minmax(0,1fr);gap:26px}
+  .lab,.about,.lessons{grid-template-columns:minmax(0,1fr)}
+  .out-box{position:static}
+  .c4{grid-template-columns:minmax(0,1fr)}
+  .c4 li:nth-child(even){padding-left:0;border-left:0}
+  .c4 li{padding-right:0}
+  .foot-in{grid-template-columns:minmax(0,1fr)}
+  .about{gap:28px}
+  .facts,.cards{grid-template-columns:minmax(0,1fr)}
+  .qrow{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:8px}
+  table.match,table.match tbody,table.match tr,table.match th,table.match td{display:block;width:auto}
+  table.match thead{display:none}
+  table.match th[scope=row]{border-bottom:0;padding:16px 0 4px;width:auto}
+  table.match td{padding:0 0 16px}
+}
+@media (max-width:700px){
+  .toc-in ol{grid-template-columns:minmax(0,1fr);gap:18px}
+  .career li{grid-template-columns:minmax(0,1fr)}
+  .cards.four{grid-template-columns:minmax(0,1fr)}
+  table.fields thead{display:none}
+  table.fields,table.fields tbody,table.fields tr,table.fields th,table.fields td{display:block;width:auto}
+  table.fields tbody th{border-bottom:0;padding:14px 0 2px;width:auto}
+  table.fields td{padding:0 0 14px}
+}
+@media (max-width:639px){
+  .gates{grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--ink)}
+  .gate{display:grid;grid-template-columns:30px minmax(0,1fr) 24px;align-items:center;gap:2px 14px;min-height:0;border:0;border-bottom:1px solid var(--rule);border-radius:0;padding:14px 2px;background:transparent}
+  .gate::before{grid-row:1/span 2;margin:0}
+  .gate small{grid-column:2}
+  .gate .ind{display:block;grid-column:3;grid-row:1/span 2;font:300 26px/1 var(--sans);color:var(--muted);transition:transform .35s var(--ease)}
+  .gates>li .gate::after{display:none}
+  .gate[aria-expanded="true"]{background:transparent;color:var(--ink);border-bottom-color:transparent}
+  .gate[aria-expanded="true"]::before{background:var(--base);color:#fff}
+  .gate[aria-expanded="true"] small{color:var(--muted)}
+  .gate[aria-expanded="true"] .ind{transform:rotate(45deg)}
+  .gp{grid-template-columns:minmax(0,1fr);border-radius:12px;margin:0 0 12px}
+  .stats{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
+@media (max-width:520px){
+  .figs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .figs li{padding-right:12px}
+  .figs li+li{padding-left:12px}
+  .figs li:nth-child(3){padding-left:0}
+  .figs b{font-size:clamp(1.9rem,9vw,2.4rem)}
+  .figs span{font-size:14.5px}
+  .open h1{font-size:clamp(2.8rem,13.5vw,4rem)}
+  .tabs{display:flex}
+  .tabs [role=tab]{flex:1;padding:12px 10px}
+}
+
+/* ---------- printing ---------- */
+@media print{
+  .top,.rail,.toc,.skip,.ctas,.filters,.sorter,.tabs,.switch,input[type=range],.pmlist{display:none!important}
+  .shell{display:block}
+  .open{min-height:0;padding-top:24px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .commit,.foot,.gate,.hbar span,.toggle button,.ask,.out-box{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .out-box{position:static}
+  [role=tabpanel][hidden]{display:block!important}
+  .gp[hidden]{display:grid!important}
+  .mapchart{display:block!important}
+  .card,.lesson,.c4 li,.career li,.mults>div,.chart,.gp,.fact,table.match tr{break-inside:avoid}
+  .sec{padding-top:40px}
+  a{color:inherit}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the analysis</a>
+
+<header class="top dark" id="top">
+  <a class="brand" href="#overview">Steve Vassallo</a>
+  <div class="here" id="here" aria-hidden="true"></div>
+  <div class="acts">
+    <a class="lnk" href="#about">About Steve</a>
+    <a class="lnk" href="#sources">Sources</a>
+    <a class="lnk" href="Steve-Vassallo-Cover-Letter.pdf">Cover letter</a>
+    <a class="lnk" href="Steve-Vassallo-Resume.pdf">Resume</a>
+    <button class="btn" id="tocBtn" type="button" aria-haspopup="dialog" aria-controls="toc">
+      <svg class="ring" viewBox="0 0 20 20" aria-hidden="true"><circle class="bg" cx="10" cy="10" r="8"/><circle class="fg" id="ringFg" cx="10" cy="10" r="8" stroke-dasharray="50.27" stroke-dashoffset="50.27"/></svg>
+      Contents
+    </button>
+  </div>
+  <div class="prog" id="prog" aria-hidden="true"></div>
+</header>
+
+<!-- 0. OPENING -->
+<section class="open" id="overview" data-title="Overview" aria-labelledby="h-open">
+  <div class="open-in">
+    <p class="kick">Vice President, Business, Technology and Professional Studies</p>
+    <h1 id="h-open">Every program, a clear decision.</h1>
+    <p class="stand">Capella, Strayer and the Jack Welch Management Institute exist to move working adults forward. This is how I would lead the business, technology and professional studies portfolio: built from SEI&rsquo;s public filings, interactive, and meant to be tested with the people who do the work.</p>
+    <ul class="figs" aria-label="U.S. Higher Education at a glance">
+      <li><b data-count="84725" data-fmt="int">84,725</b><span>U.S. Higher Education students, Q3 2026<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup></span></li>
+      <li><b data-count="39000" data-fmt="int">39,000</b><span>about this many in business, technology, education and other non-healthcare programs (estimate)<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup></span></li>
+      <li><b data-count="35" data-fmt="pct0">35%</b><span>of USHE students affiliated with an employer partner, Q3 2026<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup></span></li>
+      <li><b data-count="89.2" data-fmt="pct1">89.2%</b><span>USHE retention, an all-time high, Q3 2026<sup class="fn"><a href="#s4" aria-label="Source 4">4</a></sup></span></li>
+    </ul>
+    <p class="indep">Independent analysis from public sources by Steve Vassallo. Not affiliated with or endorsed by Strategic Education, Inc., Capella University, Strayer University or the Jack Welch Management Institute.</p>
+    <div class="ctas">
+      <a class="cta primary" href="#portfolio">Start <span aria-hidden="true">&darr;</span></a>
+      <a class="cta" href="#about">About Steve</a>
+    </div>
+  </div>
+</section>
+
+<div class="shell">
+<aside class="rail" aria-label="Sections">
+  <nav>
+    <ol>
+      <li><a href="#overview" data-for="overview"><b>0</b> Overview</a></li>
+      <li><a href="#portfolio" data-for="portfolio"><b>1</b> Portfolio</a></li>
+      <li><a href="#scorecard" data-for="scorecard"><b>2</b> Scorecard</a></li>
+      <li><a href="#model" data-for="model"><b>3</b> Model</a></li>
+      <li><a href="#launch" data-for="launch"><b>4</b> Launch</a></li>
+      <li><a href="#employers" data-for="employers"><b>5</b> Employers</a></li>
+      <li><a href="#students" data-for="students"><b>6</b> Students</a></li>
+      <li><a href="#approach" data-for="approach"><b>7</b> Approach</a></li>
+      <li><a href="#about" data-for="about"><b>8</b> About</a></li>
+      <li><a href="#sources" data-for="sources"><b>9</b> Sources</a></li>
+    </ol>
+  </nav>
+</aside>
+
+<main id="main" tabindex="-1">
+
+<!-- 1. PORTFOLIO -->
+<section class="sec" id="portfolio" data-title="The portfolio" aria-labelledby="h-port" tabindex="-1">
+  <p class="eyebrow"><b>1</b> Portfolio</p>
+  <h2 id="h-port">The portfolio</h2>
+  <p class="lead">Healthcare has become the growth engine. Business, technology and professional studies remain nearly half of the students SEI serves, and the base that funds what comes next.</p>
+
+  <h3>U.S. Higher Education enrollment by area</h3>
+  <p class="take">Healthcare grew from 46% to 54% of USHE enrollment between Q4 2024 and Q3 2026, while about 39,000 students remain in business, technology and other programs (estimate).</p>
+  <div class="chart" id="chMix" role="img" aria-label="Stacked bars of estimated USHE enrollment in healthcare and non-healthcare programs at Q4 2024, Q3 2025, Q4 2025 and Q3 2026. Non-healthcare: about 48,000, 43,700, 43,500 and 39,000. Healthcare: about 40,900, 42,000, 41,800 and 45,800."></div>
+  <p class="src">Estimates: total USHE enrollment times the reported healthcare share. SEI reports shares as rounded percentages. Sources: SEI quarterly results<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup><sup class="fn"><a href="#s5" aria-label="Source 5">5</a></sup>.</p>
+  <details class="data"><summary>Show the data</summary><div class="tblwrap" id="tblMix"></div></details>
+
+  <h3>What each university teaches</h3>
+  <p class="take">Strayer is, at its core, a business and technology university, so this portfolio is most of Strayer and a large part of Capella.</p>
+  <div class="mults" id="areas"></div>
+  <p class="src">Enrollment by program area at December 31, 2025, from the 2026 SEI Company Profile<sup class="fn"><a href="#s6" aria-label="Source 6">6</a></sup>. Capella enrolled 51,753 students at the same date, 37% of them in FlexPath.<sup class="fn"><a href="#s6" aria-label="Source 6">6</a></sup></p>
+
+  <div class="facts">
+    <div class="fact"><b>26%</b><p>of USHE enrollment is in FlexPath, the self-paced, competency-based format (Q3 2026).<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup></p></div>
+    <div class="fact"><b>$213.7M</b><p>USHE revenue in Q3 2026, flat with a year earlier: revenue per student rose while enrollment dipped about 1%.<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup></p></div>
+    <div class="fact"><b>About &minus;4%</b><p>unaffiliated enrollment in Q3 2026, as discussed on the earnings call; management said the decline moderated and expects it to keep moderating.<sup class="fn"><a href="#s4" aria-label="Source 4">4</a></sup></p></div>
+  </div>
+</section>
+
+<!-- 2. SCORECARD -->
+<section class="sec" id="scorecard" data-title="One view of every program" aria-labelledby="h-score" tabindex="-1">
+  <p class="eyebrow"><b>2</b> Scorecard</p>
+  <h2 id="h-score">One view of every program</h2>
+  <p class="lead">Every program gets the same scorecard, so decisions to invest, differentiate, fix, consolidate or sunset rest on the same facts.</p>
+
+  <h3>The scorecard</h3>
+  <table class="fields">
+    <thead><tr><th scope="col">Field</th><th scope="col">What it includes</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Demand</th><td>Search, employer and labor-market signals, read together so one noisy signal does not drive a decision.</td></tr>
+      <tr><th scope="row">Starts</th><td>New students by term, by institution and format, against plan.</td></tr>
+      <tr><th scope="row">Persistence and completion</th><td>Term-to-term persistence and the share of each cohort that finishes.</td></tr>
+      <tr><th scope="row">Price and discounting</th><td>List price and what students actually pay, including employer and Sophia pathways.</td></tr>
+      <tr><th scope="row">Contribution margin</th><td>Revenue after delivery cost and the acquisition cost of each new student.</td></tr>
+      <tr><th scope="row">Outcomes</th><td>Completion, career results and employer feedback.</td></tr>
+      <tr><th scope="row">Strategic fit</th><td>Mission, the institution&rsquo;s brand, and overlap with programs at the other institutions.</td></tr>
+    </tbody>
+  </table>
+
+  <h3>An illustrative portfolio map</h3>
+  <p class="take">Plotting every program on demand and margin sorts the portfolio into four plain choices. Select a program to see what I would ask about it.</p>
+  <p class="illus"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 7v4.5M8 4.3v.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Illustrative programs and values. SEI does not publish program-level data.</p>
+  <div class="filters">
+    <span class="fl" id="flInst">Institution</span>
+    <div class="toggle" role="group" aria-labelledby="flInst" id="fInst">
+      <button type="button" data-v="all" aria-pressed="true">All</button>
+      <button type="button" data-v="Capella" aria-pressed="false">Capella</button>
+      <button type="button" data-v="Strayer" aria-pressed="false">Strayer</button>
+      <button type="button" data-v="JWMI" aria-pressed="false">JWMI</button>
+    </div>
+    <span class="fl" id="flFmt">Format</span>
+    <div class="toggle" role="group" aria-labelledby="flFmt" id="fFmt">
+      <button type="button" data-v="all" aria-pressed="true">All</button>
+      <button type="button" data-v="GuidedPath" aria-pressed="false">GuidedPath</button>
+      <button type="button" data-v="FlexPath" aria-pressed="false">FlexPath</button>
+    </div>
+  </div>
+  <div class="sorter">
+    <span class="fl" id="flSort">Sort by</span>
+    <div class="toggle" role="group" aria-labelledby="flSort" id="fSort">
+      <button type="button" data-v="demand" aria-pressed="true">Demand</button>
+      <button type="button" data-v="margin" aria-pressed="false">Margin</button>
+      <button type="button" data-v="students" aria-pressed="false">Students</button>
+    </div>
+  </div>
+  <div class="mapwrap">
+    <div class="mapchart" id="chMap"></div>
+    <ul class="pmlist" id="pmList" aria-label="Illustrative programs"></ul>
+    <aside class="ask" id="ask" aria-live="polite"></aside>
+  </div>
+  <p class="src">Demand trend, contribution margin and enrollment are all assumptions, made up to show how the map works. Programs A to L are not real programs.</p>
+</section>
+
+<!-- 3. MODEL -->
+<section class="sec" id="model" data-title="Launch and sunset economics" aria-labelledby="h-model" tabindex="-1">
+  <p class="eyebrow"><b>3</b> Model</p>
+  <h2 id="h-model">Launch and sunset economics</h2>
+  <p class="lead">A program decision is a multi-year cash flow, not a single-year number. Here is the commercial model I would ask every proposal to pass.</p>
+  <p class="illus"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 7v4.5M8 4.3v.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Illustrative. Not SEI&rsquo;s model or data.</p>
+
+  <div class="tabs" role="tablist" aria-label="Model">
+    <button type="button" role="tab" id="tabL" aria-controls="panL" aria-selected="true">Launch</button>
+    <button type="button" role="tab" id="tabS" aria-controls="panS" aria-selected="false" tabindex="-1">Sunset or consolidate</button>
+  </div>
+
+  <div role="tabpanel" id="panL" aria-labelledby="tabL">
+    <div class="lab">
+      <div class="ctls" role="group" aria-label="Launch assumptions">
+        <div class="ctl"><label for="lS">New starts per quarter <output id="oS" for="lS"></output></label>
+          <input type="range" id="lS" min="20" max="200" step="5">
+          <p class="why">Assumption.</p></div>
+        <div class="ctl"><label for="lP">Quarter-to-quarter persistence <output id="oP" for="lP"></output></label>
+          <input type="range" id="lP" min="80" max="95" step="0.5">
+          <p class="why">Assumption. Students who continue from one quarter to the next. For reference, USHE reported retention of <i>89.2%</i> in Q3 2026.</p></div>
+        <div class="ctl"><label for="lR">Revenue per student per year <output id="oR" for="lR"></output></label>
+          <input type="range" id="lR" min="6000" max="16000" step="250">
+          <p class="why">Assumption, set near an estimate of about <i>$10,000</i> from SEI&rsquo;s reported USHE revenue and enrollment.</p></div>
+        <div class="ctl"><label for="lD">Delivery cost as a share of revenue <output id="oD" for="lD"></output></label>
+          <input type="range" id="lD" min="30" max="70" step="1">
+          <p class="why">Assumption. Faculty, courseware, support and services.</p></div>
+        <div class="ctl"><label for="lA">Acquisition cost per new start <output id="oA" for="lA"></output></label>
+          <input type="range" id="lA" min="500" max="6000" step="100">
+          <p class="why">Assumption. Marketing and enrollment cost for each new student.</p></div>
+        <div class="ctl"><label for="lB">One-time build cost <output id="oB" for="lB"></output></label>
+          <input type="range" id="lB" min="100000" max="1500000" step="25000">
+          <p class="why">Assumption. Curriculum, faculty, approvals and systems.</p></div>
+        <button type="button" class="switch" id="stress" aria-pressed="false"><span class="tr" aria-hidden="true"></span><span>Stress test<small>20% fewer starts and persistence 3 points lower, at once</small></span></button>
+      </div>
+      <div class="out-box panel-bg">
+        <p class="callout" id="lCall"></p>
+        <p class="callsub">Cumulative contribution after the build cost, by quarter.</p>
+        <div class="chart" id="chLaunch" role="img" aria-label="Line chart of cumulative contribution by quarter for 12 quarters, starting below zero at the build cost and crossing zero at the payback quarter."></div>
+        <div class="stats" id="lStats"></div>
+        <p class="qcap">Active students each quarter</p>
+        <div class="qrow" id="lQ"></div>
+      </div>
+    </div>
+  </div>
+
+  <div role="tabpanel" id="panS" aria-labelledby="tabS" hidden>
+    <div class="lab">
+      <div class="ctls" role="group" aria-label="Sunset assumptions">
+        <div class="ctl"><label for="sE">Students enrolled at decision <output id="oE" for="sE"></output></label>
+          <input type="range" id="sE" min="50" max="1500" step="10">
+          <p class="why">Assumption.</p></div>
+        <div class="ctl"><label for="sT">Months of teach-out <output id="oT" for="sT"></output></label>
+          <input type="range" id="sT" min="6" max="36" step="1">
+          <p class="why">Assumption. Time for the last enrolled student to finish.</p></div>
+        <div class="ctl"><label for="sM">Share who move to a related program <output id="oM" for="sM"></output></label>
+          <input type="range" id="sM" min="0" max="80" step="1">
+          <p class="why">Assumption. The rest finish in the program during the teach-out.</p></div>
+        <div class="ctl"><label for="sC">Delivery cost during teach-out <output id="oC" for="sC"></output></label>
+          <input type="range" id="sC" min="30" max="90" step="1">
+          <p class="why">Assumption, as a share of revenue. It tends to rise as sections get smaller.</p></div>
+      </div>
+      <div class="out-box panel-bg">
+        <p class="first">The first output is the one that matters most: every enrolled student gets a clear path to finish.</p>
+        <div class="stats two" id="sStats"></div>
+        <p class="callsub" style="margin-top:14px">Revenue uses the launch tab&rsquo;s revenue per student, and each student is assumed to remain for half the teach-out on average.</p>
+      </div>
+    </div>
+  </div>
+
+  <details class="how">
+    <summary>How this works</summary>
+    <ul>
+      <li><b>Every input is an assumption</b>, and revenue per student is set near an estimate from SEI&rsquo;s reported USHE revenue and enrollment. This is not SEI&rsquo;s model or data.</li>
+      <li><b>Launch:</b> each quarter, active students = last quarter&rsquo;s active students &times; persistence + new starts. Revenue = active students &times; revenue per student &divide; 4. Contribution = revenue &minus; delivery cost &minus; acquisition cost for that quarter&rsquo;s starts. The build cost is spent before the first start.</li>
+      <li><b>Payback</b> is the first quarter in which cumulative contribution reaches zero. The five-year figure is cumulative contribution after 20 quarters, net of the build cost.</li>
+      <li><b>Stress test:</b> starts 20% lower and persistence 3 points lower, at the same time.</li>
+      <li><b>Sunset:</b> students who move continue in a related program; the rest finish in the program. Both groups are assumed to remain, on average, for half of the teach-out. Fixed costs come off when the last student finishes.</li>
+    </ul>
+  </details>
+</section>
+
+<!-- 4. LAUNCH -->
+<section class="sec" id="launch" data-title="Concept to Launch" aria-labelledby="h-launch" tabindex="-1">
+  <p class="eyebrow"><b>4</b> Launch</p>
+  <h2 id="h-launch">Concept to Launch</h2>
+  <p class="lead">Most risk can be removed before the build begins. Stage gates are how weak ideas stop early and strong ones reach students sooner.</p>
+
+  <h3>Six gates</h3>
+  <ol class="gates" id="gates" aria-label="Six gates from signal to 12-month review">
+    <li><button class="gate" type="button" aria-expanded="false" aria-controls="g1">Signal<small>Is the demand real?</small><span class="ind" aria-hidden="true">+</span></button>
+      <div class="gp" id="g1" role="region" aria-label="Signal">
+        <div><h5>The question</h5><p>Is there lasting demand from students and employers?</p></div>
+        <div><h5>Evidence required</h5><p>Search, labor-market and employer signals, and trends in related programs.</p></div>
+        <div><h5>Who decides</h5><p>Commercialization, with Employer &amp; Market Strategy.</p></div>
+        <div><h5>What stops it here</h5><p>Demand rests on a hunch or a passing spike.</p></div>
+      </div></li>
+    <li><button class="gate" type="button" aria-expanded="false" aria-controls="g2">Concept<small>Does it fit?</small><span class="ind" aria-hidden="true">+</span></button>
+      <div class="gp" id="g2" role="region" aria-label="Concept">
+        <div><h5>The question</h5><p>Does it fit the mission, the institution and the portfolio?</p></div>
+        <div><h5>Evidence required</h5><p>Target students, a program outline and overlap with programs across Capella, Strayer and JWMI.</p></div>
+        <div><h5>Who decides</h5><p>Academic leadership, with commercialization.</p></div>
+        <div><h5>What stops it here</h5><p>An existing program already serves these students well.</p></div>
+      </div></li>
+    <li><button class="gate" type="button" aria-expanded="false" aria-controls="g3">Business case<small>Does it pay back?</small><span class="ind" aria-hidden="true">+</span></button>
+      <div class="gp" id="g3" role="region" aria-label="Business case">
+        <div><h5>The question</h5><p>Does it pay back, and what does it do for students?</p></div>
+        <div><h5>Evidence required</h5><p>Starts, persistence, price, delivery and acquisition cost, build cost and a stress test.</p></div>
+        <div><h5>Who decides</h5><p>The COO and presidents for investment asks, on commercialization&rsquo;s recommendation.</p></div>
+        <div><h5>What stops it here</h5><p>Payback does not survive the stress test.</p></div>
+      </div></li>
+    <li><button class="gate" type="button" aria-expanded="false" aria-controls="g4">Build<small>Can we deliver it well?</small><span class="ind" aria-hidden="true">+</span></button>
+      <div class="gp" id="g4" role="region" aria-label="Build">
+        <div><h5>The question</h5><p>Can we deliver it on time and at quality?</p></div>
+        <div><h5>Evidence required</h5><p>Curriculum, faculty, approvals and systems on one dated plan.</p></div>
+        <div><h5>Who decides</h5><p>Operations, with academic leadership.</p></div>
+        <div><h5>What stops it here</h5><p>Readiness slips past the launch window.</p></div>
+      </div></li>
+    <li><button class="gate" type="button" aria-expanded="false" aria-controls="g5">Launch<small>Is every team ready?</small><span class="ind" aria-hidden="true">+</span></button>
+      <div class="gp" id="g5" role="region" aria-label="Launch">
+        <div><h5>The question</h5><p>Is every team ready for the first student?</p></div>
+        <div><h5>Evidence required</h5><p>Sign-off from marketing, enrollment, financial aid and student support; first-term targets set.</p></div>
+        <div><h5>Who decides</h5><p>Operations, which runs Concept to Launch.</p></div>
+        <div><h5>What stops it here</h5><p>Any team that serves students is not ready.</p></div>
+      </div></li>
+    <li><button class="gate" type="button" aria-expanded="false" aria-controls="g6">12-month review<small>Did it deliver?</small><span class="ind" aria-hidden="true">+</span></button>
+      <div class="gp" id="g6" role="region" aria-label="12-month review">
+        <div><h5>The question</h5><p>Did it deliver what the business case promised?</p></div>
+        <div><h5>Evidence required</h5><p>Starts, persistence, satisfaction, margin and employer feedback against the case.</p></div>
+        <div><h5>Who decides</h5><p>Commercialization and academic leadership, reported to the COO.</p></div>
+        <div><h5>What it decides</h5><p>Invest, fix or sunset, on the same scorecard as every other program.</p></div>
+      </div></li>
+  </ol>
+  <p class="src">Gates and roles are my own outline, drawn from the responsibilities in the position posting<sup class="fn"><a href="#s1" aria-label="Source 1">1</a></sup>.</p>
+
+  <h3>Lessons from 21 renovations</h3>
+  <p class="take">At Foundation Housing, every renovation ran from underwriting through preconstruction, construction and lease-up. Four lessons carry straight to Concept to Launch.</p>
+  <div class="lessons">
+    <div class="lesson"><p class="k">Lesson 1</p><h4>Most risk is removed in preconstruction.</h4><p>Spend early effort on the evidence, not the build.</p></div>
+    <div class="lesson"><p class="k">Lesson 2</p><h4>Build for continuous improvement.</h4><p>Each launch should make the next one faster.</p></div>
+    <div class="lesson"><p class="k">Lesson 3</p><h4>Abandon what isn&rsquo;t working, even with sunk cost.</h4><p>A clear stop at each gate is a feature.</p></div>
+    <div class="lesson"><p class="k">Lesson 4</p><h4>Change management is the work.</h4><p>Win over every team one by one: academic, marketing, enrollment, financial aid and student support.</p></div>
+  </div>
+</section>
+
+<!-- 5. EMPLOYERS -->
+<section class="sec" id="employers" data-title="Growing with employers" aria-labelledby="h-emp" tabindex="-1">
+  <p class="eyebrow"><b>5</b> Employers</p>
+  <h2 id="h-emp">Growing with employers</h2>
+  <p class="lead">Employer partnerships are already reshaping USHE. The same playbook that is working in healthcare can lift business and technology.</p>
+
+  <h3>Employer-affiliated share of USHE enrollment</h3>
+  <p class="take">The share of USHE students affiliated with an employer partner rose from 30.2% to 34.7% in under two years.</p>
+  <div class="chart" id="chEmp" role="img" aria-label="Line chart of the employer-affiliated share of USHE enrollment: 30.2% at Q4 2024, 32.7% at Q3 2025, 33.5% at Q4 2025 and 34.7% at Q3 2026, with a dashed reference line at about 38%, the share of healthcare enrollment from employer partners in Q3 2026."></div>
+  <p class="src">Sources: SEI quarterly results<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup><sup class="fn"><a href="#s5" aria-label="Source 5">5</a></sup>; healthcare share from the Q3 2026 earnings call<sup class="fn"><a href="#s4" aria-label="Source 4">4</a></sup>.</p>
+
+  <div class="facts">
+    <div class="fact"><b>83</b><p>Workforce Edge corporate agreements, covering about 4 million employees (Q3 2026).<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup></p></div>
+    <div class="fact"><b>About 4,000</b><p>enrollments from Workforce Edge into Strayer or Capella, up about 4% (Q3 2026).<sup class="fn"><a href="#s4" aria-label="Source 4">4</a></sup></p></div>
+    <div class="fact"><b>+22%</b><p>growth in Sophia Learning&rsquo;s average subscribers, approximately (Q3 2026).<sup class="fn"><a href="#s2" aria-label="Source 2">2</a></sup></p></div>
+  </div>
+
+  <h3>Three ideas to test</h3>
+  <div class="cards">
+    <article class="card"><p class="k">Question to test</p><h4>Co-designed with employers</h4><p>Could programs and certificates built with employer partners, around the skills AI is reshaping in business and technology work, grow affiliated starts the way they have in healthcare?</p></article>
+    <article class="card"><p class="k">Question to test</p><h4>Sophia as the on-ramp</h4><p>Could Sophia courses become a low-cost on-ramp into business and technology degrees, with the pathway priced and tracked in the scorecard?</p></article>
+    <article class="card"><p class="k">Question to test</p><h4>JWMI as the capstone</h4><p>Could the Jack Welch Management Institute become the leadership capstone for employer partners&rsquo; managers?</p></article>
+  </div>
+</section>
+
+<!-- 6. STUDENTS -->
+<section class="sec" id="students" data-title="Students first" aria-labelledby="h-stu" tabindex="-1">
+  <p class="eyebrow"><b>6</b> Students</p>
+  <h2 id="h-stu">Students first</h2>
+  <p class="lead">Every portfolio change is a promise to a working adult. The plan starts with them.</p>
+  <div class="cards four">
+    <article class="card"><h4>Tell students early and plainly.</h4><p>No student learns about a change from a catalog.</p></article>
+    <article class="card"><h4>A path to finish for everyone enrolled.</h4><p>Every teach-out names the path, the timeline and who to call.</p></article>
+    <article class="card"><h4>Price changes protect current students.</h4><p>Grandfathering and clear notice by default, and the effect on persistence modeled before approval.</p></article>
+    <article class="card"><h4>Measure it.</h4><p>Persistence and satisfaction tracked for every cohort affected by a change, reported at the 12-month review gate.</p></article>
+  </div>
+  <p class="closer">USHE retention is at an all-time high of 89.2%.<sup class="fn"><a href="#s4" aria-label="Source 4">4</a></sup> Every portfolio change should protect it.</p>
+  <div class="voice">
+    <p class="k">From my own work</p>
+    <p>At CU Boulder and Syracuse, I managed the work of predicting which students were at risk of leaving and designing interventions to keep them on track. Before any pricing change, consolidation or teach-out is approved, I would want the same question answered: what does this do to persistence, and for whom?</p>
+  </div>
+</section>
+
+<!-- 7. APPROACH -->
+<section class="sec" id="approach" data-title="How I would lead it" aria-labelledby="h-appr" tabindex="-1">
+  <p class="eyebrow"><b>7</b> Approach</p>
+  <h2 id="h-appr">How I would lead it</h2>
+  <p class="lead">SEI is dedicated to advancing economic mobility through higher education, and it primarily serves working adults.<sup class="fn"><a href="#s6" aria-label="Source 6">6</a></sup> In this portfolio, that means every program earns its place, launches well and keeps its promise to the students in it.</p>
+
+  <div class="commit" aria-labelledby="h-commit">
+    <p class="k">In my first year</p>
+    <h3 id="h-commit">Four commitments</h3>
+    <ol class="c4">
+      <li><b><em>Decide</em><i>1</i>One view of every program.</b><p>A single scorecard for each program across Capella, Strayer and JWMI (demand, starts, persistence, price, margin and outcomes), so decisions to invest, differentiate, consolidate or sunset rest on the same facts for everyone at the table.</p></li>
+      <li><b><em>Launch</em><i>2</i>A Concept to Launch line that stops early and ships fast.</b><p>Clear evidence at each gate, with the same discipline that took the risk out of 21 renovations: most risk is removed before the build begins.</p></li>
+      <li><b><em>Grow</em><i>3</i>Bring the employer playbook to business and technology.</b><p>Programs built with employer partners around the skills AI is reshaping, with Sophia as an on-ramp and Workforce Edge as the channel.</p></li>
+      <li><b><em>Protect</em><i>4</i>Protect every student through every change.</b><p>Pricing changes, consolidations and teach-outs designed from the student&rsquo;s side first, with early, clear communication that protects SEI&rsquo;s record retention, drawing on my work predicting retention and designing interventions at CU Boulder and Syracuse.</p></li>
+    </ol>
+  </div>
+
+  <h3>The role, matched to my experience</h3>
+  <table class="match">
+    <thead><tr><th scope="col">What the role asks</th><th scope="col">Where I have done it</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Portfolio strategy and P&amp;L</th><td>Run the P&amp;L for 47 Foundation Housing properties in four university markets, and set where to acquire, renovate, reposition and invest by market demand, pricing and unit economics.</td></tr>
+      <tr><th scope="row">Launch and Concept to Launch operations</th><td>A stage-by-stage process from underwriting through preconstruction, construction and lease-up across 21 renovations, delivered by an in-house construction company.</td></tr>
+      <tr><th scope="row">Pricing and program economics</th><td>Rents, lease terms and utility policy set by property and market each leasing cycle; advised NYU Stern leadership on tuition and financial aid; modeled the financial effects of Colorado SB18-206, which reset the in-state and out-of-state enrollment mix.</td></tr>
+      <tr><th scope="row">Business cases for executives and presidents</th><td>The investment cases behind growth from $500K to $50M in assets; a term sheet with an institutional investor for a $100M joint venture; tuition revenue projections the Syracuse University Chancellor presented to the Board of Trustees.</td></tr>
+      <tr><th scope="row">Influencing academic leaders without authority</th><td>Led the design of CU Boulder&rsquo;s enrollment-based funding model and built consensus with the Deans&rsquo; Council and faculty committees; won over every office in Syracuse&rsquo;s move to Tableau.</td></tr>
+      <tr><th scope="row">Partnerships</th><td>A historic tax credit syndication with The Sherwin-Williams Company across three properties in three municipalities; a partnership with an upstate New York university to redevelop eight university-owned properties.</td></tr>
+      <tr><th scope="row">Persistence and student success</th><td>Managed the process for predicting student retention and designing interventions at both CU Boulder and Syracuse University; supported admissions modeling.</td></tr>
+      <tr><th scope="row">Data and analytics</th><td>Led the build of Foundation Housing&rsquo;s data platform on Google Cloud; led CU Boulder&rsquo;s data engineering team behind the campus data lake; doctoral training in econometrics and structural equation modeling.</td></tr>
+    </tbody>
+  </table>
+  <p class="src">Role responsibilities paraphrased from the position posting<sup class="fn"><a href="#s1" aria-label="Source 1">1</a></sup>.</p>
+</section>
+
+<!-- 8. ABOUT -->
+<section class="sec" id="about" data-title="About Steve" aria-labelledby="h-about" tabindex="-1">
+  <p class="eyebrow"><b>8</b> About</p>
+  <h2 id="h-about">About Steve</h2>
+  <p class="lead">I&rsquo;ve spent my career where programs, prices and people meet: more than fifteen years at four universities building the models leaders used to decide what to grow and fund, and eight years running a portfolio business of my own.</p>
+  <p class="after" style="margin:0 0 32px">My doctoral research at Steinhardt asked how digital learning environments shape the way students learn to weigh evidence and make judgments. In the AI era, that is a program design question, and design decides.</p>
+  <div class="about">
+    <ol class="career" aria-label="Career, newest first">
+      <li><div class="org">Foundation Housing<small>2018 to present</small></div><div class="what"><em>Chief Executive Officer</em>P&amp;L for 47 properties in four university markets; 21 renovations from concept to lease-up with an in-house construction company; growth from $500K to $50M in assets; partnerships with Sherwin-Williams and a university.</div></li>
+      <li><div class="org">Syracuse University<small>2019 to 2023</small></div><div class="what"><em>Assistant Vice President, Institutional Research</em>Enrollment projections behind tuition revenue presented to the Board of Trustees; retention prediction and interventions; national rankings strategy; COVID-19 response.</div></li>
+      <li><div class="org">University of Colorado Boulder<small>2015 to 2019</small></div><div class="what"><em>Assistant Vice Chancellor, Office of Data Analytics</em>In the division of the Vice Chancellor for Business, Finance and Infrastructure: led the design of an enrollment-based funding model; retention prediction and interventions; SB18-206 modeling with government relations.</div></li>
+      <li><div class="org">New York University<small>2012 to 2015</small></div><div class="what"><em>Founding Director, Decision Support Group</em>Reporting to the Vice President for Budget and Financial Planning.</div></li>
+      <li><div class="org">Columbia University Medical Center and NYU Stern<small>2007 to 2012</small></div><div class="what"><em>Budget and financial analysis</em>Columbia University Medical Center (2011 to 2012); NYU Stern budget office (2007 to 2011).</div></li>
+      <li><div class="org">Earlier<small>2005 to 2007</small></div><div class="what">Ernst &amp; Young and MHR Fund Management.</div></li>
+    </ol>
+    <div class="aboutcard">
+      <p class="ac-name">Steve Vassallo</p>
+      <h5>Education</h5>
+      <ul>
+        <li>Doctoral study in higher education, NYU Steinhardt (advanced to candidacy; candidacy paper on how digital learning environments shape students&rsquo; critical thinking; published in <i>The Journal of Higher Education</i>)</li>
+        <li>M.P.A., Nonprofit Financial Management, NYU Wagner</li>
+        <li>B.S., Finance and Accounting, Syracuse University</li>
+      </ul>
+      <h5>Contact</h5>
+      <p class="ac-contact"><a href="mailto:steve.vassallo@foundationhousing.co">steve.vassallo@foundationhousing.co</a><br><a href="https://www.linkedin.com/in/steve-vassallo-1895247/">LinkedIn</a><br><a href="Steve-Vassallo-Cover-Letter.pdf">Cover letter (PDF)</a><br><a href="Steve-Vassallo-Resume.pdf">Resume (PDF)</a></p>
+      <p class="ac-home">Based in New York. Works remotely and travels to Minneapolis and Herndon as the work needs.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9. SOURCES -->
+<section class="sec" id="sources" data-title="Sources" aria-labelledby="h-src" tabindex="-1">
+  <p class="eyebrow"><b>9</b> Sources</p>
+  <h2 id="h-src">Sources</h2>
+  <p class="note">Data as of December 2026 (SEI results through Q3 2026). Figures come from the public sources below; derived figures are labeled estimates and model inputs are labeled assumptions.</p>
+  <ol class="sources">
+    <li id="s1"><a href="https://strayer.wd1.myworkdayjobs.com/SEI/job/Minneapolis-MN/Vice-President--Business--Technology-and-Professional-Studies_R31638">SEI position posting: Vice President, Business, Technology and Professional Studies</a>. <span>Role scope, reporting line and responsibilities (paraphrased).</span></li>
+    <li id="s2"><a href="https://www.sec.gov/Archives/edgar/data/0001013934/000101393426000022/stra-20261105xexhibit991.htm">Strategic Education, Inc. Reports Third Quarter 2026 Results (Form 8-K, Exhibit 99.1)</a>. <span>USHE enrollment; healthcare, employer and FlexPath shares; segment revenue and operating income; Workforce Edge and Sophia.</span></li>
+    <li id="s3"><a href="https://www.sec.gov/Archives/edgar/data/0001013934/000101393426000025/stra-20260930.htm">Strategic Education, Inc. Form 10-Q, quarter ended September 30, 2026</a>. <span>Segment description and nine-month figures.</span></li>
+    <li id="s4"><a href="https://www.earningswhispers.com/transcript/STRA/Q32026">Q3 2026 earnings call transcript (Earnings Whispers)</a>. <span>Retention of 89.2%, the unaffiliated enrollment trend, healthcare enrollment from employer partners and Workforce Edge enrollments.</span></li>
+    <li id="s5"><a href="https://seekingalpha.com/pr/20416560">Strategic Education, Inc. Reports Fourth Quarter 2025 Results</a>. <span>Q4 2025 and Q4 2024 enrollment and shares; fiscal 2024 and 2025 USHE revenue and operating income.</span></li>
+    <li id="s6"><a href="https://s203.q4cdn.com/245423802/files/doc_downloads/2026/08/2026-SEI-Company-Profile.pdf">2026 SEI Company Profile</a>. <span>Enrollment by institution, program-area mix and mission.</span></li>
+    <li id="s7"><a href="https://www.sec.gov/Archives/edgar/data/1013934/000101393426000006/stra-20251231.htm">Strategic Education, Inc. Form 10-K, fiscal 2025</a>. <span>Business description of Capella, Strayer and JWMI (context).</span></li>
+  </ol>
+  <details class="mnote">
+    <summary>Method notes</summary>
+    <ul>
+      <li><b>Enrollment mix (estimates):</b> SEI reports total USHE enrollment and the healthcare share as a rounded percentage. Healthcare and non-healthcare counts are total &times; share, so they carry rounding error of several hundred students.</li>
+      <li><b>Revenue per student (estimate):</b> fiscal 2025 USHE revenue ($868.2M) divided by average enrollment of roughly 86,000 gives about $10,000 per student per year. Used only to set the model&rsquo;s default.</li>
+      <li><b>Unaffiliated enrollment:</b> the decline of about 4% in Q3 2026 was put to management by an analyst on the earnings call; management said the rate of decline moderated and expects it to keep moderating.</li>
+      <li><b>Model:</b> every input is an assumption. The model is illustrative; it is not SEI&rsquo;s model, data or plan.</li>
+      <li><b>Portfolio map:</b> programs and values are illustrative. SEI does not publish program-level enrollment or margin.</li>
+    </ul>
+  </details>
+  <p class="indep-b">Independent analysis from public sources by Steve Vassallo. Not affiliated with or endorsed by Strategic Education, Inc., Capella University, Strayer University or the Jack Welch Management Institute.</p>
+</section>
+
+</main>
+</div>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div><p><b>Independent analysis from public sources by Steve Vassallo.</b> Not affiliated with or endorsed by Strategic Education, Inc., Capella University, Strayer University or the Jack Welch Management Institute. Prepared in December 2026.</p></div>
+    <div><p>Steve Vassallo, New York<br><a href="mailto:steve.vassallo@foundationhousing.co">steve.vassallo@foundationhousing.co</a><br><a href="https://www.linkedin.com/in/steve-vassallo-1895247/">LinkedIn</a><br><a href="Steve-Vassallo-Cover-Letter.pdf">Cover letter (PDF)</a> &nbsp; <a href="Steve-Vassallo-Resume.pdf">Resume (PDF)</a></p></div>
+  </div>
+</footer>
+
+<dialog class="toc" id="toc" aria-label="Contents">
+  <div class="toc-top"><span class="brand">Contents</span><button class="btn" type="button" id="tocClose">Close <span aria-hidden="true">&times;</span></button></div>
+  <div class="toc-in">
+    <ol>
+      <li><a href="#overview"><b><i>0</i>Overview</b><span>USHE at a glance</span></a></li>
+      <li><a href="#portfolio"><b><i>1</i>Portfolio</b><span>Enrollment mix and what each university teaches</span></a></li>
+      <li><a href="#scorecard"><b><i>2</i>Scorecard</b><span>One view of every program</span></a></li>
+      <li><a href="#model"><b><i>3</i>Model</b><span>Launch and sunset economics to adjust</span></a></li>
+      <li><a href="#launch"><b><i>4</i>Launch</b><span>Concept to Launch gates</span></a></li>
+      <li><a href="#employers"><b><i>5</i>Employers</b><span>Workforce Edge, Sophia and three ideas</span></a></li>
+      <li><a href="#students"><b><i>6</i>Students</b><span>Four principles for every change</span></a></li>
+      <li><a href="#approach"><b><i>7</i>Approach</b><span>Four commitments and the role matched</span></a></li>
+      <li><a href="#about"><b><i>8</i>About</b><span>Career, education, contact</span></a></li>
+      <li><a href="#sources"><b><i>9</i>Sources</b><span>Sources and method notes</span></a></li>
+      <li><a href="Steve-Vassallo-Cover-Letter.pdf"><b>Cover letter</b><span>PDF</span></a></li>
+      <li><a href="Steve-Vassallo-Resume.pdf"><b>Resume</b><span>PDF</span></a></li>
+    </ol>
+  </div>
+</dialog>
+
+<script>
+(function(){
+"use strict";
+
+/* ======================= DATA: every figure on the page ======================= */
+const DATA = {
+  asOf: "December 2026 (SEI results through Q3 2026)",
+  headline: { usheStudentsQ3_2026: 84725, nonHealthcareEstQ3_2026: 39000, employerAffiliatedShare: 0.347, retention: 0.892 },
+
+  // USHE enrollment and mix (SEI quarterly results)
+  enrollment: [
+    { period: "Q4 2024", total: 88860, healthcareShare: 0.46, employerShare: 0.302, flexPathShare: 0.24 },
+    { period: "Q3 2025", total: 85640, healthcareShare: 0.49, employerShare: 0.327, flexPathShare: 0.24 },
+    { period: "Q4 2025", total: 85306, healthcareShare: 0.49, employerShare: 0.335, flexPathShare: 0.23 },
+    { period: "Q3 2026", total: 84725, healthcareShare: 0.54, employerShare: 0.347, flexPathShare: 0.26 }
+  ],
+  // derived estimates (total x share, rounded): healthcare 40,900 / 42,000 / 41,800 / 45,800;
+  // non-healthcare 48,000 / 43,700 / 43,500 / 39,000
+
+  // Dec 31, 2025 (2026 SEI Company Profile)
+  institutions: {
+    capella: { students: 51753, flexPathShare: 0.37, guidedPathShare: 0.63, avgAge: 37 },
+    strayer: { students: 33553, businessTech: 0.82, publicServiceEducation: 0.14, healthcare: 0.04, campuses: 32, avgAge: 37 },
+    ushe: { students: 85306 },
+    usheMix: { healthcare: 0.49, businessTech: 0.43, publicServiceEducation: 0.08 },
+    usheDegrees: { bachelors: 0.52, masters: 0.34, doctoral: 0.09, associate: 0.03, certificateOther: 0.02 }
+  },
+
+  // USHE financials, $ millions
+  ushe: {
+    fy2024: { revenue: 857.9, operatingIncome: 77.2 },
+    fy2025: { revenue: 868.2, operatingIncome: 101.9 },
+    q3_2025: { revenue: 213.1, operatingIncome: 22.9 },
+    q3_2026: { revenue: 213.7, operatingIncome: 22.0, operatingMargin: 0.103 },
+    unaffiliatedEnrollmentChangeQ3_2026: -0.04,
+    healthcareEnrollmentChangeQ3_2026: 0.09,
+    healthcareFromEmployers: 0.38
+  },
+
+  // Employer and pathway channels (Q3 2026)
+  employers: { workforceEdgeAgreements: 83, employeesCovered: 4030000, workforceEdgeEnrollments: 4000, workforceEdgeEnrollmentChange: 0.04, sophiaSubscriberGrowth: 0.22 },
+
+  // Illustrative portfolio map (all assumptions; not real programs)
+  programs: [
+    { id: "A", inst: "Capella", fmt: "GuidedPath", demand: 9,  margin: 38, students: 3200 },
+    { id: "B", inst: "Strayer", fmt: "GuidedPath", demand: 6,  margin: 31, students: 4100 },
+    { id: "C", inst: "Capella", fmt: "FlexPath",   demand: 12, margin: 34, students: 2100 },
+    { id: "D", inst: "Strayer", fmt: "GuidedPath", demand: 7,  margin: 16, students: 1800 },
+    { id: "E", inst: "Capella", fmt: "FlexPath",   demand: 4,  margin: 19, students: 900 },
+    { id: "F", inst: "JWMI",    fmt: "GuidedPath", demand: 3,  margin: 21, students: 1100 },
+    { id: "G", inst: "Capella", fmt: "GuidedPath", demand: -4, margin: 36, students: 2600 },
+    { id: "H", inst: "Strayer", fmt: "GuidedPath", demand: -6, margin: 29, students: 2900 },
+    { id: "I", inst: "JWMI",    fmt: "GuidedPath", demand: -2, margin: 33, students: 700 },
+    { id: "J", inst: "Capella", fmt: "GuidedPath", demand: -9, margin: 12, students: 450 },
+    { id: "K", inst: "Strayer", fmt: "GuidedPath", demand: -7, margin: 9,  students: 600 },
+    { id: "L", inst: "Capella", fmt: "FlexPath",   demand: -5, margin: 17, students: 800 }
+  ],
+  mapSplit: { demand: 0, margin: 25 },
+
+  // Illustrative model defaults (all assumptions)
+  model: {
+    launch: { startsPerQuarter: 60, persistence: 0.89, revenuePerStudentYear: 10000, deliveryCostShare: 0.45, acquisitionCostPerStart: 2500, buildCost: 400000, quarters: 12 },
+    stress: { startsChange: -0.20, persistenceChange: -0.03 },
+    sunset: { enrolled: 300, teachOutMonths: 18, shareMoving: 0.40, deliveryCostShare: 0.55 }
+  }
+};
+
+const reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const $=id=>document.getElementById(id);
+const nf=new Intl.NumberFormat("en-US");
+const f0=n=>nf.format(Math.round(n));
+const f1=n=>(Math.round(n*10)/10).toFixed(1);
+const MINUS="−";
+const C={accent:"#0F7C80",warm:"#C47F2C",warmInk:"#8A5612",slate:"#5E8794",ink:"#0F1D2B",muted:"#51606C",rule:"#D3DCE1"};
+const r100=v=>Math.round(v/100)*100;
+const money=(v,spoken)=>{const a=Math.abs(v), s=v<0?(spoken?"minus ":MINUS):"";
+  if(a>=1e6) return s+"$"+(a/1e6).toFixed(1)+(spoken?" million":"M");
+  if(a>=1e3) return s+"$"+Math.round(a/1e3)+(spoken?" thousand":"K");
+  return s+"$"+Math.round(a);};
+
+/* ---------- count-up: the one orchestrated moment ---------- */
+(function(){
+  const els=[...document.querySelectorAll(".figs b[data-count]")];
+  const fmt=(el,v)=>{const t=el.dataset.fmt;
+    if(t==="int") return f0(v);
+    if(t==="pct1") return f1(v)+"%";
+    return Math.round(v)+"%";};
+  if(reduce) return;
+  const t0=performance.now(), dur=1400;
+  els.forEach(el=>{el.style.minWidth=el.getBoundingClientRect().width+"px";el.textContent=fmt(el,0);});
+  function step(t){const k=Math.min(1,Math.max(0,(t-t0)/dur)), e=1-Math.pow(1-k,3);
+    els.forEach(el=>{el.textContent=fmt(el,Number(el.dataset.count)*e);});
+    if(k<1) requestAnimationFrame(step); else els.forEach(el=>{el.textContent=fmt(el,Number(el.dataset.count));el.style.minWidth="";});}
+  requestAnimationFrame(step);
+})();
+
+/* ---------- chart helpers (hand-written SVG) ---------- */
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
+function svgOpen(W,H,extra){return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"${extra||' aria-hidden="true" focusable="false"'}>`;}
+function txt(x,y,s,cls,anchor,extra){return `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}"${cls?` class="${cls}"`:""}${anchor?` text-anchor="${anchor}"`:""}${extra||""}>${esc(s)}</text>`;}
+function table(head,rows){return `<table class="dt"><thead><tr>${head.map(h=>`<th scope="col">${h}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>i?`<td>${c}</td>`:`<th scope="row" style="font-weight:500;color:var(--ink);text-align:left;border-bottom:1px solid var(--faint)">${c}</th>`).join("")}</tr>`).join("")}</tbody></table>`;}
+
+/* ---------- 1A: enrollment mix, stacked bars ---------- */
+const MIX=DATA.enrollment.map(d=>({period:d.period,total:d.total,hc:r100(d.total*d.healthcareShare),non:r100(d.total*(1-d.healthcareShare)),share:d.healthcareShare}));
+function drawMix(){
+  const el=$("chMix"), W=Math.max(280,Math.round(el.clientWidth)), narrow=W<560;
+  const H=narrow?330:380, m={t:30,r:narrow?92:200,b:34,l:4};
+  const n=MIX.length, pw=W-m.l-m.r, ph=H-m.t-m.b, max=95000;
+  const step=pw/n, bw=Math.min(96,step*0.64);
+  const Y=v=>m.t+ph-(v/max)*ph, cx=i=>m.l+step*i+step/2;
+  let s=svgOpen(W,H);
+  MIX.forEach((d,i)=>{const x=cx(i)-bw/2, yN=Y(d.non), yT=Y(d.non+d.hc);
+    s+=`<rect x="${x}" y="${yN}" width="${bw}" height="${Y(0)-yN}" fill="${C.accent}"/>`;
+    s+=`<rect x="${x}" y="${yT}" width="${bw}" height="${yN-yT-2}" fill="${C.warm}"/>`;
+    s+=txt(cx(i),yT-9,f0(d.total),"v","middle");
+    const fs=narrow?` style="font-size:12px"`:"";
+    s+=txt(cx(i),(yN+Y(0))/2+4,narrow?f1(d.non/1000)+"k":f0(d.non),"vw","middle",fs);
+    s+=txt(cx(i),(yT+yN)/2-3,narrow?f1(d.hc/1000)+"k":f0(d.hc),"vw","middle",fs);
+    s+=txt(cx(i),(yT+yN)/2+13,Math.round(d.share*100)+"%","vw","middle",` style="font-weight:500;font-size:12px"`);
+    s+=txt(cx(i),H-10,d.period,"","middle",narrow?` style="font-size:12px"`:"");
+  });
+  s+=`<line class="base" x1="${m.l}" x2="${m.l+pw}" y1="${Y(0)}" y2="${Y(0)}"/>`;
+  const last=MIX[n-1], lx=cx(n-1)+bw/2+12;
+  if(narrow){
+    s+=txt(lx,(Y(last.non)+Y(0))/2,"Non-","lab","start",` style="fill:${C.accent}"`);
+    s+=txt(lx,(Y(last.non)+Y(0))/2+16,"healthcare","lab","start",` style="fill:${C.accent}"`);
+    s+=txt(lx,(Y(last.non+last.hc)+Y(last.non))/2+4,"Healthcare","lab","start",` style="fill:${C.warmInk}"`);
+  } else {
+    s+=txt(lx,(Y(last.non)+Y(0))/2-6,"Business, technology,","lab","start",` style="fill:${C.accent}"`);
+    s+=txt(lx,(Y(last.non)+Y(0))/2+11,"education and other","lab","start",` style="fill:${C.accent}"`);
+    s+=txt(lx,(Y(last.non+last.hc)+Y(last.non))/2+4,"Healthcare","lab","start",` style="fill:${C.warmInk}"`);
+  }
+  el.innerHTML=s+"</svg>";
+}
+$("tblMix").innerHTML=table(["Period","USHE total","Healthcare share","Healthcare (estimate)","Non-healthcare (estimate)"],
+  MIX.map(d=>[d.period,f0(d.total),Math.round(d.share*100)+"%",f0(d.hc),f0(d.non)]));
+
+/* ---------- 1B: what each university teaches ---------- */
+(function(){
+  const I=DATA.institutions;
+  const panels=[
+    {h:"Strayer University",sub:f0(I.strayer.students)+" students, December 2025",parts:[[I.strayer.businessTech,"Business and technology",C.accent],[I.strayer.publicServiceEducation,"Public service and education",C.slate],[I.strayer.healthcare,"Healthcare",C.warm]]},
+    {h:"U.S. Higher Education overall",sub:f0(I.ushe.students)+" students, December 2025",parts:[[I.usheMix.businessTech,"Business and technology",C.accent],[I.usheMix.publicServiceEducation,"Public service and education",C.slate],[I.usheMix.healthcare,"Healthcare",C.warm]]}
+  ];
+  $("areas").innerHTML=panels.map(p=>{
+    const lab=p.parts.map(([v,l])=>`${Math.round(v*100)}% ${l.toLowerCase()}`).join(", ");
+    return `<div><h4>${p.h}<small>${p.sub}</small></h4>
+      <div class="hbar" role="img" aria-label="${p.h}: ${lab}">${p.parts.map(([v,,c])=>`<span style="flex:${v};background:${c}">${v>=.1?Math.round(v*100)+"%":""}</span>`).join("")}</div>
+      <ul class="hkey">${p.parts.map(([v,l,c])=>`<li><i style="background:${c}"></i><b>${Math.round(v*100)}%</b> ${l}</li>`).join("")}</ul></div>`;
+  }).join("");
+})();
+
+/* ---------- 2: illustrative portfolio map ---------- */
+const QUAD={
+  invest:{name:"Invest",desc:"High demand, high margin",ask:"What limits growth here: faculty, sections, enrollment capacity or the market itself? What would one more start per section be worth, and could a FlexPath version or an employer pathway reach students we are missing?"},
+  diff:{name:"Differentiate",desc:"High demand, low margin",ask:"Students want this program, so why is the margin thin: price, discounting, delivery cost or acquisition cost? What would make ours the clear choice, and could a shared core across institutions lower the cost to deliver it?"},
+  fix:{name:"Fix or reprice",desc:"Low demand, high margin",ask:"Is demand falling for the field, or for our version of it? Would a new name, format or price bring starts back, and what does the scorecard say about outcomes before we invest in a refresh?"},
+  sun:{name:"Consolidate or sunset",desc:"Low demand, low margin",ask:"Who are the students in it now, which program could serve them better, and what does a teach-out cost them and us?"}
+};
+const quadOf=p=>p.demand>=DATA.mapSplit.demand?(p.margin>=DATA.mapSplit.margin?"invest":"diff"):(p.margin>=DATA.mapSplit.margin?"fix":"sun");
+let fInst="all", fFmt="all", sortBy="demand", selId="A";
+const visible=p=>(fInst==="all"||p.inst===fInst)&&(fFmt==="all"||p.fmt===fFmt);
+const sgnPct=v=>(v<0?MINUS:v>0?"+":"")+Math.abs(v)+"%";
+function showAsk(){
+  const p=DATA.programs.find(x=>x.id===selId), q=QUAD[quadOf(p)];
+  $("ask").innerHTML=`<p class="k">Illustrative program</p><h4>Program ${p.id}</h4>
+    <p class="meta">${p.inst} &middot; ${p.fmt} &middot; <b style="color:var(--accent)">${q.name}</b> (${q.desc.toLowerCase()})</p>
+    <div class="vals"><div><b>${sgnPct(p.demand)}</b>demand trend a year</div><div><b>${p.margin}%</b>contribution margin</div><div><b>${f0(p.students)}</b>students</div></div>
+    <p class="meta" style="margin:6px 0 0;font-size:13.5px">All three values are assumptions.</p>
+    <h5>What I&rsquo;d ask</h5><p class="q">${q.ask}</p>`;
+}
+function select(id){selId=id; drawMap(); drawList(); showAsk();}
+function drawMap(){
+  const el=$("chMap"); if(getComputedStyle(el).display==="none") return;
+  const W=Math.max(320,Math.round(el.clientWidth)), H=Math.round(Math.min(480,Math.max(360,W*0.72)));
+  const m={t:52,r:16,b:66,l:62}, pw=W-m.l-m.r, ph=H-m.t-m.b;
+  const x0=-12,x1=15,y0=0,y1=45;
+  const X=v=>m.l+(v-x0)/(x1-x0)*pw, Y=v=>m.t+ph-(v-y0)/(y1-y0)*ph;
+  const R=n=>Math.max(11,Math.sqrt(n/4100)*30);
+  const sx=X(DATA.mapSplit.demand), sy=Y(DATA.mapSplit.margin);
+  let s=svgOpen(W,H,' role="group" aria-label="Illustrative portfolio map. Horizontal axis: demand trend, an assumption. Vertical axis: contribution margin, an assumption. Bubble size: enrollment, an assumption."');
+  s+=`<rect x="${sx}" y="${m.t}" width="${m.l+pw-sx}" height="${sy-m.t}" fill="${C.accent}" fill-opacity=".07"/>`;
+  s+=`<rect x="${m.l}" y="${sy}" width="${sx-m.l}" height="${m.t+ph-sy}" fill="${C.warm}" fill-opacity=".08"/>`;
+  [0,15,30,45].forEach(t=>{s+=`<line x1="${m.l}" x2="${m.l+pw}" y1="${Y(t)}" y2="${Y(t)}" stroke="#E6EDF0"/>`;s+=txt(m.l-8,Y(t)+4,t+"%","","end");});
+  [-10,-5,0,5,10,15].forEach(t=>s+=txt(X(t),m.t+ph+18,sgnPct(t),"","middle"));
+  s+=`<line x1="${sx}" x2="${sx}" y1="${m.t}" y2="${m.t+ph}" stroke="${C.ink}" stroke-width="1" stroke-dasharray="4 4"/>`;
+  s+=`<line x1="${m.l}" x2="${m.l+pw}" y1="${sy}" y2="${sy}" stroke="${C.ink}" stroke-width="1" stroke-dasharray="4 4"/>`;
+  s+=`<line x1="${m.l}" x2="${m.l+pw}" y1="${Y(0)}" y2="${Y(0)}" stroke="${C.ink}"/>`;
+  s+=txt(m.l+pw/2,m.t+ph+38,"Demand trend, change in starts a year (assumption)","","middle",` style="font-weight:500;fill:${C.ink}"`);
+  s+=txt(12,m.t+ph/2,"Contribution margin (assumption)","","middle",` transform="rotate(-90 12 ${m.t+ph/2})" style="font-weight:500;fill:${C.ink}"`);
+  const corners=[["invest",m.l+pw,m.t-26,"end"],["diff",m.l+pw-8,m.t+ph-24,"end"],["fix",m.l,m.t-26,"start"],["sun",m.l+8,m.t+ph-24,"start"]];
+  corners.forEach(([k,x,y,a])=>{s+=txt(x,y,QUAD[k].name,"q",a);s+=txt(x,y+15,QUAD[k].desc,"ql",a);});
+  const ps=[...DATA.programs].sort((a,b)=>b.students-a.students);
+  ps.forEach(p=>{const on=visible(p), q=quadOf(p), col=(q==="invest"||q==="fix")?C.accent:C.warm, sel=p.id===selId;
+    const lbl=`Program ${p.id}, ${p.inst}, ${p.fmt}: demand trend ${sgnPct(p.demand)} a year, contribution margin ${p.margin}%, ${f0(p.students)} students. ${QUAD[q].name}.`;
+    s+=`<g class="bub${on?"":" dim"}${sel?" sel":""}" data-id="${p.id}" role="button" tabindex="${on?0:-1}" aria-pressed="${sel}" aria-label="${esc(lbl)}"${on?"":' aria-hidden="true"'}>`+
+       `<circle cx="${X(p.demand)}" cy="${Y(p.margin)}" r="${R(p.students)}" fill="${col}" fill-opacity=".9" stroke="#fff" stroke-width="2"/>`+
+       txt(X(p.demand),Y(p.margin)+4.5,p.id,"bl","middle")+`</g>`;});
+  el.innerHTML=s+"</svg>"+`<p class="stamp">Illustrative programs and values. SEI does not publish program-level data.</p>`;
+  el.style.paddingBottom="22px";
+  el.querySelectorAll(".bub").forEach(g=>{
+    const go=()=>{const id=g.dataset.id; select(id); const n=$("chMap").querySelector(`.bub[data-id="${id}"]`); if(n) n.focus();};
+    g.addEventListener("click",go);
+    g.addEventListener("keydown",ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();go();}});
+  });
+}
+function drawList(){
+  const key={demand:p=>p.demand,margin:p=>p.margin,students:p=>p.students}[sortBy];
+  const ps=[...DATA.programs].sort((a,b)=>key(b)-key(a));
+  const ask=$("ask"), wrap=$("chMap").parentNode; wrap.appendChild(ask);
+  $("pmList").innerHTML=ps.map(p=>`<li class="${visible(p)?"":"dim"}"><button type="button" data-id="${p.id}" aria-pressed="${p.id===selId}">Program ${p.id}<small>${p.inst} &middot; ${p.fmt} &middot; ${sgnPct(p.demand)} demand, ${p.margin}% margin, ${f0(p.students)} students</small><span class="qd">${QUAD[quadOf(p)].name}</span></button></li>`).join("");
+  const selLi=$("pmList").querySelector(`button[data-id="${selId}"]`);
+  if(window.matchMedia("(max-width:639px)").matches&&selLi) selLi.parentNode.appendChild(ask);
+  $("pmList").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.id; select(id); const n=$("pmList").querySelector(`button[data-id="${id}"]`); if(n) n.focus();}));
+}
+function bindToggle(id,set){const bs=[...$(id).querySelectorAll("button")];
+  bs.forEach(b=>b.addEventListener("click",()=>{bs.forEach(x=>x.setAttribute("aria-pressed",String(x===b))); set(b.dataset.v);
+    const cur=DATA.programs.find(p=>p.id===selId); if(!visible(cur)){const first=DATA.programs.find(visible); if(first) selId=first.id;}
+    drawMap(); drawList(); showAsk();}));}
+bindToggle("fInst",v=>fInst=v); bindToggle("fFmt",v=>fFmt=v); bindToggle("fSort",v=>sortBy=v);
+
+/* ---------- 3: launch and sunset model ---------- */
+const L=DATA.model.launch, ST=DATA.model.stress, SU=DATA.model.sunset;
+const li={s:$("lS"),p:$("lP"),r:$("lR"),d:$("lD"),a:$("lA"),b:$("lB")};
+li.s.value=L.startsPerQuarter; li.p.value=L.persistence*100; li.r.value=L.revenuePerStudentYear; li.d.value=L.deliveryCostShare*100; li.a.value=L.acquisitionCostPerStart; li.b.value=L.buildCost;
+const si={e:$("sE"),t:$("sT"),m:$("sM"),c:$("sC")};
+si.e.value=SU.enrolled; si.t.value=SU.teachOutMonths; si.m.value=SU.shareMoving*100; si.c.value=SU.deliveryCostShare*100;
+let stressOn=false;
+function runLaunch(a){let act=0,cum=-a.b; const rows=[];
+  for(let q=1;q<=20;q++){act=act*a.p+a.s; const rev=act*a.r/4, con=rev*(1-a.d)-a.s*a.a; cum+=con; rows.push({q,act,rev,con,cum});}
+  const pb=rows.find(r=>r.cum>=0); return {rows,payback:pb?pb.q:null};}
+const qName=q=>q?"quarter "+q:"more than five years";
+function chartLaunch(base,stress){
+  const el=$("chLaunch"), W=Math.max(260,Math.round(el.clientWidth)), narrow=W<480, H=narrow?230:260;
+  const m={t:20,r:stress?(narrow?96:110):(narrow?62:72),b:30,l:narrow?50:58}, pw=W-m.l-m.r, ph=H-m.t-m.b, N=12;
+  const series=[{rows:base.rows.slice(0,N),c:C.accent,name:"Base",pb:base.payback}];
+  if(stress) series.push({rows:stress.rows.slice(0,N),c:C.warm,ink:C.warmInk,name:"Stress",pb:stress.payback,dash:"7 5"});
+  const all=series.flatMap(s=>s.rows.map(r=>r.cum)).concat([0]);
+  let lo=Math.min(...all), hi=Math.max(...all); const span=hi-lo||1;
+  const raw=span/4, mag=Math.pow(10,Math.floor(Math.log10(raw))), st=[1,2,2.5,5,10].map(k=>k*mag).find(k=>k>=raw);
+  lo=Math.floor(lo/st)*st; hi=Math.ceil(hi/st)*st;
+  const X=i=>m.l+i*pw/(N-1), Y=v=>m.t+ph-(v-lo)/(hi-lo)*ph;
+  let s=svgOpen(W,H);
+  for(let v=lo;v<=hi+st/2;v+=st){s+=`<line class="grid" x1="${m.l}" x2="${m.l+pw}" y1="${Y(v)}" y2="${Y(v)}"/>`;s+=txt(m.l-8,Y(v)+4,Math.abs(v)<1?"$0":money(v),"","end");}
+  s+=`<line x1="${m.l}" x2="${m.l+pw}" y1="${Y(0)}" y2="${Y(0)}" stroke="${C.ink}" stroke-width="1.25"/>`;
+  for(let i=0;i<N;i++) if(!narrow||i%2===1) s+=txt(X(i),H-9,"Q"+(i+1),"","middle");
+  const ends=[];
+  series.forEach(sr=>{
+    const d=sr.rows.map((r,i)=>`${i?"L":"M"}${X(i).toFixed(1)},${Y(r.cum).toFixed(1)}`).join("");
+    s+=`<path d="${d}" fill="none" stroke="${sr.c}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"${sr.dash?` stroke-dasharray="${sr.dash}"`:""}/>`;
+    if(sr.pb&&sr.pb<=N){const r=sr.rows[sr.pb-1]; s+=`<circle cx="${X(sr.pb-1)}" cy="${Y(r.cum)}" r="5.5" fill="#fff" stroke="${sr.c}" stroke-width="3"/>`;
+      s+=txt(X(sr.pb-1)+(sr.name==="Base"?-8:8),Y(r.cum)+(sr.name==="Base"?-12:22),"Payback Q"+sr.pb,"lab",sr.name==="Base"?"end":"start",` style="fill:${sr.ink||sr.c}"`);}
+    const lr=sr.rows[N-1]; ends.push({y:Y(lr.cum),name:sr.name,val:money(lr.cum),c:sr.ink||sr.c});
+  });
+  ends.sort((a,b)=>a.y-b.y); if(ends.length===2&&ends[1].y-ends[0].y<17) ends[1].y=ends[0].y+17;
+  ends.forEach(e=>s+=txt(m.l+pw+8,e.y+4.5,stress?e.name+" "+e.val:e.val,"lab","start",` style="fill:${e.c}"`));
+  el.innerHTML=s+"</svg>";
+}
+let liveT=null,lastLive="";
+function announce(t){clearTimeout(liveT); liveT=setTimeout(()=>{if(t!==lastLive){lastLive=t;$("live").textContent=t;}},600);}
+function setOut(inp,out,shown,spoken){$(out).textContent=shown; inp.setAttribute("aria-valuetext",spoken);}
+function updateLaunch(){
+  const a={s:+li.s.value,p:+li.p.value/100,r:+li.r.value,d:+li.d.value/100,a:+li.a.value,b:+li.b.value};
+  setOut(li.s,"oS",f0(a.s),f0(a.s)+" new starts per quarter");
+  setOut(li.p,"oP",(+li.p.value).toFixed(1)+"%",(+li.p.value).toFixed(1)+" percent");
+  setOut(li.r,"oR","$"+f0(a.r),f0(a.r)+" dollars a year");
+  setOut(li.d,"oD",li.d.value+"%",li.d.value+" percent of revenue");
+  setOut(li.a,"oA","$"+f0(a.a),f0(a.a)+" dollars per start");
+  setOut(li.b,"oB",money(a.b),money(a.b,true));
+  const base=runLaunch(a);
+  const stress=stressOn?runLaunch(Object.assign({},a,{s:a.s*(1+ST.startsChange),p:Math.max(0,a.p+ST.persistenceChange)})):null;
+  chartLaunch(base,stress);
+  const five=base.rows[19].cum;
+  let call=`Under these assumptions, the program pays back in <b>${qName(base.payback)}</b> and contributes <b>${money(five)}</b> over five years, after the build cost.`;
+  if(stress){
+    const moved=stress.payback===base.payback?"stays at":"moves to";
+    call=`Under the stress test, payback ${moved} <b class="w">${qName(stress.payback)}</b> (from ${qName(base.payback)}), and five-year contribution falls to <b class="w">${money(stress.rows[19].cum)}</b>.`;}
+  $("lCall").innerHTML=call;
+  const pick=stress||base, w=stress?' class="w"':"";
+  $("lStats").innerHTML=`<div><b${w}>${pick.payback?"Q"+pick.payback:"After Q20"}</b>Payback quarter${stress?" (stress)":""}</div>`+
+    `<div><b${w}>${money(pick.rows[11].cum)}</b>Cumulative contribution, Q12</div>`+
+    `<div><b${w}>${money(pick.rows[19].cum)}</b>Five-year contribution</div>`;
+  $("lQ").innerHTML=pick.rows.slice(0,12).map(r=>`<div>Q${r.q}<b>${f0(r.act)}</b></div>`).join("");
+  announce($("lCall").textContent);
+}
+Object.values(li).forEach(i=>i.addEventListener("input",updateLaunch));
+$("stress").addEventListener("click",()=>{stressOn=!stressOn; $("stress").setAttribute("aria-pressed",String(stressOn)); updateLaunch();});
+
+function updateSunset(){
+  const E=+si.e.value, T=+si.t.value, mv=+si.m.value/100, d=+si.c.value/100, R=+li.r.value;
+  setOut(si.e,"oE",f0(E),f0(E)+" students");
+  setOut(si.t,"oT",T+" months",T+" months");
+  setOut(si.m,"oM",si.m.value+"%",si.m.value+" percent");
+  setOut(si.c,"oC",si.c.value+"%",si.c.value+" percent of revenue");
+  const movers=Math.round(E*mv), stay=E-movers, yrs=(T/2)/12;
+  const retained=movers*R*yrs, stayRev=stay*R*yrs, cost=stayRev*d;
+  $("sStats").innerHTML=`<div><b>${f0(E)} of ${f0(E)}</b>students served through completion: ${f0(stay)} finish in the program, ${f0(movers)} move to a related program</div>`+
+    `<div><b>${money(retained)}</b>revenue retained through the related program</div>`+
+    `<div><b class="w">${money(cost)}</b>teach-out delivery cost, against ${money(stayRev)} in revenue from students finishing in the program</div>`+
+    `<div><b>${T} months</b>until the program&rsquo;s fixed costs come off</div>`;
+  if(!$("panS").hidden) announce(`All ${f0(E)} students have a path to finish. Revenue retained through the related program: ${money(retained,true)}. Teach-out delivery cost: ${money(cost,true)}. Fixed costs come off after ${T} months.`);
+}
+Object.values(si).forEach(i=>i.addEventListener("input",updateSunset));
+li.r.addEventListener("input",updateSunset);
+
+/* tabs */
+const tabs=[$("tabL"),$("tabS")];
+function pickTab(t,focus){tabs.forEach(x=>{const on=x===t; x.setAttribute("aria-selected",String(on)); x.tabIndex=on?0:-1; $(x.getAttribute("aria-controls")).hidden=!on;}); if(focus) t.focus(); if(t===tabs[0]) updateLaunch(); else updateSunset();}
+tabs.forEach((t,i)=>{t.addEventListener("click",()=>pickTab(t));
+  t.addEventListener("keydown",ev=>{let j=null; if(ev.key==="ArrowRight"||ev.key==="ArrowLeft") j=(i+1)%2; if(ev.key==="Home") j=0; if(ev.key==="End") j=1; if(j!==null){ev.preventDefault();pickTab(tabs[j],true);}});});
+
+/* ---------- 4: Concept to Launch gates (one open at a time) ---------- */
+const gates=[...document.querySelectorAll("#gates .gate")];
+function openGate(g,on){g.setAttribute("aria-expanded",String(on)); $(g.getAttribute("aria-controls")).hidden=!on;}
+gates.forEach(g=>{openGate(g,false); g.addEventListener("click",()=>{const on=g.getAttribute("aria-expanded")!=="true"; gates.forEach(x=>openGate(x,false)); if(on) openGate(g,true);});});
+if(window.matchMedia("(min-width:640px)").matches) openGate(gates[0],true);
+
+/* ---------- 5: employer-affiliated share ---------- */
+function drawEmp(){
+  const el=$("chEmp"), W=Math.max(280,Math.round(el.clientWidth)), narrow=W<560, H=narrow?250:290;
+  const E=DATA.enrollment, n=E.length, m={t:30,r:narrow?20:40,b:34,l:44};
+  const pw=W-m.l-m.r, ph=H-m.t-m.b, lo=25, hi=40;
+  const X=i=>m.l+(i+.5)*pw/n, Y=v=>m.t+ph-(v-lo)/(hi-lo)*ph;
+  let s=svgOpen(W,H);
+  [25,30,35,40].forEach(t=>{s+=`<line class="grid" x1="${m.l}" x2="${m.l+pw}" y1="${Y(t)}" y2="${Y(t)}"/>`;s+=txt(m.l-8,Y(t)+4,t+"%","","end");});
+  const hc=DATA.ushe.healthcareFromEmployers*100;
+  s+=`<line x1="${m.l}" x2="${m.l+pw}" y1="${Y(hc)}" y2="${Y(hc)}" stroke="${C.warmInk}" stroke-width="1.5" stroke-dasharray="6 5"/>`;
+  s+=txt(m.l+4,Y(hc)-8,narrow?"Healthcare: about 38% from employers, Q3 2026":"About 38% of healthcare enrollment comes from employer partners (Q3 2026)","ann","start");
+  const d=E.map((e,i)=>`${i?"L":"M"}${X(i).toFixed(1)},${Y(e.employerShare*100).toFixed(1)}`).join("");
+  s+=`<path d="${d}" fill="none" stroke="${C.accent}" stroke-width="3" stroke-linejoin="round"/>`;
+  E.forEach((e,i)=>{s+=`<circle cx="${X(i)}" cy="${Y(e.employerShare*100)}" r="${i===n-1?6:4.5}" fill="${C.accent}"/>`;
+    s+=txt(X(i),Y(e.employerShare*100)+22,f1(e.employerShare*100)+"%","v","middle");
+    s+=txt(X(i),H-10,e.period,"","middle",narrow?` style="font-size:12px"`:"");});
+  s+=`<line class="base" x1="${m.l}" x2="${m.l+pw}" y1="${Y(lo)}" y2="${Y(lo)}"/>`;
+  s+=txt(X(0),Y(E[0].employerShare*100)+40,narrow?"All USHE":"All USHE students","lab","middle",` style="fill:${C.accent}"`);
+  el.innerHTML=s+"</svg>";
+}
+
+/* ---------- draw, and redraw on resize ---------- */
+function drawAll(){drawMix();drawMap();drawList();showAsk();drawEmp();updateLaunch();updateSunset();}
+drawAll();
+let rz, lastW=innerWidth; addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{if(innerWidth!==lastW){lastW=innerWidth;drawAll();}},150);});
+if(document.fonts&&document.fonts.ready) document.fonts.ready.then(()=>drawAll());
+
+/* ---------- header, rail, progress, contents ---------- */
+const topBar=$("top"), here=$("here"), ringFg=$("ringFg"), prog=$("prog"), opening=$("overview");
+const marks=[...document.querySelectorAll("main section.sec[data-title]")];
+const railLinks=[...document.querySelectorAll(".rail a")];
+const tocLinks=[...document.querySelectorAll(".toc-in a")];
+let last="", ticking=false;
+function setHere(text){
+  here.querySelectorAll("span:not(.out)").forEach(old=>{old.classList.add("out");setTimeout(()=>old.remove(),600);});
+  if(!text) return;
+  const s=document.createElement("span"); s.className="pre"; s.textContent=text; here.appendChild(s);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>s.classList.remove("pre")));
+}
+function spy(){
+  ticking=false;
+  const d=document.documentElement, k=Math.min(1,Math.max(0,d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight)));
+  ringFg.setAttribute("stroke-dashoffset",(50.27*(1-k)).toFixed(2));
+  prog.style.transform=`scaleX(${k.toFixed(4)})`;
+  topBar.classList.toggle("dark",opening.getBoundingClientRect().bottom>64); topBar.classList.toggle("lift",scrollY>4);
+  let cur=null; for(const m of marks){ if(m.getBoundingClientRect().top<=innerHeight*.35) cur=m; }
+  const id=cur?cur.id:"overview";
+  if(id!==last){
+    last=id;
+    railLinks.forEach(a=>a.classList.toggle("on",a.dataset.for===id));
+    setHere(cur?cur.dataset.title:"");
+    tocLinks.forEach(a=>a.classList.toggle("now",a.getAttribute("href")==="#"+id));
+  }
+}
+addEventListener("scroll",()=>{if(!ticking){ticking=true;requestAnimationFrame(spy);}},{passive:true});
+const toc=$("toc"), tocBtn=$("tocBtn");
+tocBtn.addEventListener("click",()=>{toc.classList.remove("closing");toc.showModal();});
+function closeToc(restore){
+  return new Promise(res=>{ if(reduce){toc.close();if(restore)tocBtn.focus();res();return;}
+    toc.classList.add("closing"); setTimeout(()=>{toc.close();toc.classList.remove("closing");if(restore)tocBtn.focus();res();},240);});
+}
+$("tocClose").addEventListener("click",()=>closeToc(true));
+toc.addEventListener("cancel",ev=>{ev.preventDefault();closeToc(true);});
+toc.addEventListener("click",ev=>{const a=ev.target.closest("a[href^='#']"); if(!a) return; ev.preventDefault();
+  const el=document.getElementById(a.getAttribute("href").slice(1));
+  closeToc(false).then(()=>{ if(el){ el.scrollIntoView({behavior:reduce?"auto":"smooth"}); el.focus({preventScroll:true}); }});});
+
+/* printing: open every disclosure */
+addEventListener("beforeprint",()=>{document.querySelectorAll("details").forEach(d=>{d.dataset.wasOpen=d.open;d.open=true;});});
+addEventListener("afterprint",()=>{document.querySelectorAll("details").forEach(d=>{d.open=d.dataset.wasOpen==="true";});});
+
+spy();
+})();
+</script>
+<div id="live" class="sr" aria-live="polite"></div>
+<!-- Cloudflare Web Analytics --><script>if(!(function(){try{var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0],q=location.search+"&"+((n&&n.name)||"").split("#")[0].replace(/^[^?]*\??/,""),k="umami.disabled";if(/[?&]notrack(&|=|$)/.test(q))localStorage.setItem(k,"1");if(/[?&]track(&|=|$)/.test(q))localStorage.removeItem(k);return !!localStorage.getItem(k);}catch(e){return false;}})()){(function(){var s=document.createElement("script");s.defer=true;s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon",'{"token": "303a0c7b43f749b695584abc5d080c18"}');document.head.appendChild(s);})();}</script><!-- End Cloudflare Web Analytics -->
+<!-- Umami --><script>(function(){try{var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0],q=location.search+"&"+((n&&n.name)||"").split("#")[0].replace(/^[^?]*\??/,""),k="umami.disabled";if(/[?&]notrack(&|=|$)/.test(q))localStorage.setItem(k,"1");if(/[?&]track(&|=|$)/.test(q))localStorage.removeItem(k);return !!localStorage.getItem(k);}catch(e){return false;}})();</script><script defer src="https://cloud.umami.is/script.js" data-website-id="abb9fc33-2d0d-4e67-9dfa-d57c6bc0f0c1" data-domains="sjvassallo.com"></script><script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href$=".pdf"]');if(a&&window.umami)umami.track("PDF",{file:a.getAttribute("href"),page:location.pathname});});</script><!-- End Umami -->
+<!-- Opt-out notice --><script data-notice="on">(function(){try{var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0],q=location.search+"&"+((n&&n.name)||"").split("#")[0].replace(/^[^?]*\??/,""),off=/[?&]notrack(&|=|$)/.test(q),on=/[?&]track(&|=|$)/.test(q);if(!off&&!on)return;var d=document.createElement("div");d.id="sjv-optout-note";d.setAttribute("role","status");d.textContent=off?"Tracking is off in this browser. Your visits will not be counted.":"Tracking is back on in this browser.";d.style.cssText="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:2147483647;background:#fff;color:#0F1D28;border:1px solid #C8D0D6;font:500 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:12px 18px;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.25);max-width:90vw;text-align:center;transition:opacity .6s";document.body.appendChild(d);setTimeout(function(){d.style.opacity="0";setTimeout(function(){d.remove()},700)},5000);}catch(e){}})();</script><!-- End Opt-out notice -->
+<!-- Microsoft Clarity --><script>if(location.hostname==="sjvassallo.com"&&!(function(){try{var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0],q=location.search+"&"+((n&&n.name)||"").split("#")[0].replace(/^[^?]*\??/,""),k="umami.disabled";if(/[?&]notrack(&|=|$)/.test(q))localStorage.setItem(k,"1");if(/[?&]track(&|=|$)/.test(q))localStorage.removeItem(k);return !!localStorage.getItem(k);}catch(e){return false;}})()){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","ztkoq0f26i");}</script><!-- End Microsoft Clarity -->
+</body>
+</html>
